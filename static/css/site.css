@@ -245,3 +245,4 @@ footer.site a:hover { color: #fff; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .plans-list .plan { aspect-ratio: 2 / 1; }
+.side .btn, .side .btn:hover { color: #fff; text-decoration: none; }

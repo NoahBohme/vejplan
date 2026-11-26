@@ -1,0 +1,62 @@
+[
+  {
+    "q": "Hvad er en skilteplan?",
+    "a": "En skilteplan er en plantegning af den midlertidige afmærkning ved et vejarbejde: færdselstavler, kegler, spærrebomme, lygter, signalanlæg og ændret kørebaneafmærkning. I bekendtgørelsen om afmærkning af vejarbejder hedder den en afmærkningsplan, og mange kommuner kalder den også en afspærringsplan."
+  },
+  {
+    "q": "Hvornår skal jeg bruge en skilteplan?",
+    "a": "Før ethvert vejarbejde går i gang, skal der foreligge en afmærkningsplan. Det gælder arbejde i kørebane, cykelsti, fortov og rabat. Planen skal typisk også vedlægges, når du søger gravetilladelse eller tilladelse til råden over vejareal, fx til container, stillads eller lift."
+  },
+  {
+    "q": "Hvem godkender skilteplanen?",
+    "a": "Vejmyndigheden: kommunen for kommuneveje og private fællesveje og Vejdirektoratet for statsveje. Indeholder planen fx hastighedsbegrænsning, ensretning eller signalregulering, indhenter vejmyndigheden også politiets samtykke."
+  },
+  {
+    "q": "Godkender kommunen planer, der er lavet i {{ brand }}?",
+    "a": "Kommunen godkender planens indhold, ikke programmet den er tegnet i. Planen skal følge vejreglerne og bekendtgørelsen om afmærkning af vejarbejder, og det er vejmyndigheden, der godkender den. {{ brand }} hjælper dig med at lave en tydelig plan med de korrekte, officielle danske færdselstavler og et tegningshoved med de oplysninger, sagsbehandleren skal bruge."
+  },
+  {
+    "q": "Hvad skal en skilteplan indeholde?",
+    "a": "Adresse og strækning, bygherre, entreprenør og kontaktperson, periode og arbejdstider, arbejdsområdet med mål, alle midlertidige tavler med tavlenummer og afstande, afspærringsmateriel, fri bredde, løsninger for gående og cyklister og en stedfæstelse af første og sidste tavlesnit."
+  },
+  {
+    "q": "Hvad kan jeg lave i {{ brand }}?",
+    "a": "Du søger en adresse frem, trækker officielle danske færdselstavler ind på kortet og tegner afspærring, kegler, tekst og mål. Du kan starte fra en standardplan for de mest almindelige situationer og tilpasse den til stedet. Det hele foregår i browseren, så der er intet at installere."
+  },
+  {
+    "q": "Hvilke formater kan jeg eksportere til?",
+    "a": "Planen eksporteres som PDF eller PNG med tegningshoved. PDF-filen kan vedhæftes direkte i ansøgningen om gravetilladelse eller råden over vejareal og printes til pladsen."
+  },
+  {
+    "q": "Hvad koster {{ brand }}?",
+    "a": "Fra 1.495 kr. om året ekskl. moms for den første bruger. Vælger du en treårig aftale, er prisen 1.245 kr. om året. Ekstra brugere koster fra 595 kr. om året. Se alle detaljer på prissiden."
+  },
+  {
+    "q": "Kan jeg prøve {{ brand }} gratis?",
+    "a": "Ja. Du kan bruge {{ brand }} gratis i 14 dage, og der kræves ikke kreditkort for at komme i gang."
+  },
+  {
+    "q": "Kan flere i firmaet bruge samme konto?",
+    "a": "Ja. Abonnementet starter med én bruger, og du kan tilføje kolleger fra 595 kr. om året pr. ekstra bruger."
+  },
+  {
+    "q": "Skal jeg have et kursus for at lave en skilteplan?",
+    "a": "Det afhænger af vejmyndighedens krav. Vejdirektoratet stiller krav om kurserne i Vejen som arbejdsplads på statsveje, og mange kommuner har lignende krav i vilkårene for tilladelser. Kurset VSA Trin II handler specifikt om at udarbejde afmærkningsplaner. Spørg din vejmyndighed, hvilke krav der gælder."
+  },
+  {
+    "q": "Hvor lang tid tager det at få en skilteplan godkendt?",
+    "a": "Der er ingen fast landsdækkende frist, og sagsbehandlingstiden varierer fra kommune til kommune. Planer med hastighedsbegrænsning, signalregulering eller lukning af vejen tager typisk længere tid, fordi politiet skal give samtykke. Søg i god tid, og tjek vejmyndighedens egne frister."
+  },
+  {
+    "q": "Hvad er forskellen på en skilteplan og en gravetilladelse?",
+    "a": "Gravetilladelsen er vejmyndighedens tilladelse til at grave i eller ændre vejarealet. Skilteplanen viser, hvordan arbejdet afmærkes over for trafikken. Ved de fleste gravearbejder skal du bruge begge dele, og skilteplanen vedhæftes ansøgningen."
+  },
+  {
+    "q": "Skal skilteplanen være med ude på arbejdsstedet?",
+    "a": "Ja. Den, der forestår arbejdet, skal kunne vise den godkendte plan på stedet, hvis vejmyndigheden, politiet eller Arbejdstilsynet beder om den. En PDF på telefonen eller en printet udgave i bilen er en god løsning."
+  },
+  {
+    "q": "Hvad sker der, hvis afmærkningen ikke følger planen?",
+    "a": "Det kan straffes med bøde at gå i gang uden vejmyndighedens godkendelse eller at afmærke i strid med den. Politiet kan desuden forlange afmærkningen ændret eller fjernet af hensyn til færdselssikkerheden."
+  }
+]

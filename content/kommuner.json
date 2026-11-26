@@ -1,0 +1,1579 @@
+[
+  {
+    "slug": "koebenhavn",
+    "name": "Københavns Kommune",
+    "short": "København",
+    "kode": "0101",
+    "region": "Region Hovedstaden",
+    "website": "https://www.kk.dk/",
+    "towns": [
+      "København",
+      "Valby",
+      "Vanløse",
+      "Brønshøj",
+      "Amager"
+    ],
+    "intro": "Københavns Kommune er landets tætteste byområde, og vejarbejde her handler sjældent om meget plads. Smalle gader, cykelstier i begge sider, busbaner og mange fodgængere betyder, at selv et lille hul i fortovet kræver en gennemtænkt afspærring. Metroen, S-togene og en stor havn præger trafikken, og mange gader har stort set ingen alternative ruter i myldretiden. Typiske arbejder er fjernvarme, el og fiber, kloakarbejde og de mange skybrudsprojekter, der skal klimasikre byen. Kommunen beder om en afspærringsplan sammen med ansøgningen om gravetilladelse, så planen skal være klar, før der søges."
+  },
+  {
+    "slug": "frederiksberg",
+    "name": "Frederiksberg Kommune",
+    "short": "Frederiksberg",
+    "kode": "0147",
+    "region": "Region Hovedstaden",
+    "website": "https://www.frederiksberg.dk/",
+    "towns": [
+      "Frederiksberg",
+      "Frederiksberg C",
+      "Solbjerg",
+      "Lindevang"
+    ],
+    "intro": "Frederiksberg ligger som en selvstændig kommune midt i København og er en af landets tættest bebyggede. Vejnettet består af boliggader, travle indfaldsveje som Falkoner Allé, Godthåbsvej og Gammel Kongevej og et tæt net af cykelstier. Flere metrostationer ligger i kommunen, og busser og cyklister fylder meget i gadebilledet. Når et fortov eller en cykelsti spærres, er der kort afstand til næste kryds, så tavler og gangbaner skal planlægges præcist. Ledningsarbejde, fjernvarme, klimatilpasning og vedligehold af belægninger er blandt de arbejder, man oftest møder på Frederiksbergs veje."
+  },
+  {
+    "slug": "ballerup",
+    "name": "Ballerup Kommune",
+    "short": "Ballerup",
+    "kode": "0151",
+    "region": "Region Hovedstaden",
+    "website": "https://www.ballerup.dk/",
+    "towns": [
+      "Ballerup",
+      "Skovlunde",
+      "Måløv",
+      "Egebjerg"
+    ],
+    "intro": "Ballerup Kommune ligger i den vestlige del af hovedstadsområdet med S-togsforbindelse og større erhvervsområder, hvor lastbiler og varebiler kører dagligt. Ring 4 og de store indfaldsveje mod København bærer meget pendlertrafik, mens boligområderne i Ballerup, Skovlunde og Måløv har roligere lokalveje med cykelstier og skoleveje. Vejarbejde i kommunen er ofte ledningsarbejde, fjernvarme og fiber i villakvarterer eller renovering af veje i erhvervsområderne. Ved arbejde tæt på skoler og stationer er det særligt vigtigt at sikre gående og cyklister en tydelig vej forbi."
+  },
+  {
+    "slug": "broendby",
+    "name": "Brøndby Kommune",
+    "short": "Brøndby",
+    "kode": "0153",
+    "region": "Region Hovedstaden",
+    "website": "https://www.brondby.dk/",
+    "towns": [
+      "Brøndby Strand",
+      "Brøndbyvester",
+      "Brøndbyøster"
+    ],
+    "intro": "Brøndby er en forstadskommune syd for København, hvor Køge Bugt Motorvejen og Ring 3 skærer gennem kommunen. Trafikken er præget af pendlere, erhvervsområder og busser, og letbanen langs Ring 3 har ændret flere af de store vejforløb. Mellem de store veje ligger boligområder med stier, skoler og institutioner, hvor fodgængere og cyklister fylder meget. Vejarbejder i Brøndby spænder fra ledningsarbejde og fjernvarme i boligkvartererne til arbejder på de tungt belastede trafikveje, hvor indsnævringer og vognbanespærringer skal planlægges, så kø og omkørsel holdes nede."
+  },
+  {
+    "slug": "dragoer",
+    "name": "Dragør Kommune",
+    "short": "Dragør",
+    "kode": "0155",
+    "region": "Region Hovedstaden",
+    "website": "https://www.dragoer.dk/",
+    "towns": [
+      "Dragør",
+      "Store Magleby",
+      "Søvang"
+    ],
+    "intro": "Dragør Kommune ligger på den sydøstlige del af Amager tæt på Københavns Lufthavn. Den gamle bydel i Dragør har smalle, brostensbelagte gader og lave huse, hvor der næsten ikke er plads til både arbejdsområde og passage. Uden for bykernen er vejnettet mere åbent med villaveje, landbrugsarealer og kystveje mod Øresund. Gravearbejde i den gamle by kræver derfor omhyggelig planlægning af adgang for beboere, renovation og udrykning. Kloak, vand, el og fiber er typiske arbejder, og om sommeren øger turister og sejlere trafikken omkring havnen."
+  },
+  {
+    "slug": "gentofte",
+    "name": "Gentofte Kommune",
+    "short": "Gentofte",
+    "kode": "0157",
+    "region": "Region Hovedstaden",
+    "website": "https://www.gentofte.dk/",
+    "towns": [
+      "Gentofte",
+      "Hellerup",
+      "Charlottenlund",
+      "Ordrup",
+      "Klampenborg",
+      "Jægersborg"
+    ],
+    "intro": "Gentofte Kommune strækker sig fra Øresundskysten ved Hellerup og Klampenborg ind mod Lyngbyvejen og Helsingørmotorvejen. Strandvejen er en af de mest kendte veje i kommunen og har meget trafik af både biler, busser og cyklister, især i sommerhalvåret. Mellem hovedvejene ligger store villakvarterer med smalle boligveje og mange skoleveje. Vejarbejder handler typisk om ledninger, fjernvarme, kloakfornyelse og klimatilpasning i villaområderne. Fordi parkering og passage på boligvejene ofte er begrænset, skal en skilteplan tage højde for både beboernes adgang og cyklisternes sikkerhed."
+  },
+  {
+    "slug": "gladsaxe",
+    "name": "Gladsaxe Kommune",
+    "short": "Gladsaxe",
+    "kode": "0159",
+    "region": "Region Hovedstaden",
+    "website": "https://www.gladsaxe.dk/",
+    "towns": [
+      "Søborg",
+      "Bagsværd",
+      "Buddinge",
+      "Gladsaxe",
+      "Mørkhøj"
+    ],
+    "intro": "Gladsaxe Kommune ligger nordvest for København og gennemskæres af Hillerødmotorvejen og Ring 3, hvor letbanen nu løber i midten af vejen. Kommunen har både tætte boligområder, store erhvervsarealer og grønne områder ved Bagsværd Sø. På de store veje er der mange vognbaner, signalregulerede kryds og busser, så arbejde der kræver nøje planlægning af vognbanespærringer. I villakvartererne i Søborg og Bagsværd er det oftere ledningsarbejde, fjernvarme og fiber, hvor fortove og boligveje spærres for en periode."
+  },
+  {
+    "slug": "glostrup",
+    "name": "Glostrup Kommune",
+    "short": "Glostrup",
+    "kode": "0161",
+    "region": "Region Hovedstaden",
+    "website": "https://www.glostrup.dk/",
+    "towns": [
+      "Glostrup",
+      "Hvissinge",
+      "Ejby"
+    ],
+    "intro": "Glostrup er en lille kommune med en central placering i Københavns vestegn. Motorring 3, Roskildevej og Ring 3 møder hinanden her, og kommunen har en S-togsstation, Rigshospitalet Glostrup og store erhvervsområder. Det giver meget gennemkørende trafik og mange tunge køretøjer på få kvadratkilometer. Letbanen langs Ring 3 har en station i Glostrup. Vejarbejder i kommunen omfatter alt fra ledningsomlægninger på de store trafikveje til mindre arbejder i boligområderne, og arbejde nær kryds og stationer kræver ofte afstemning med busdriften."
+  },
+  {
+    "slug": "herlev",
+    "name": "Herlev Kommune",
+    "short": "Herlev",
+    "kode": "0163",
+    "region": "Region Hovedstaden",
+    "website": "https://www.herlev.dk/",
+    "towns": [
+      "Herlev",
+      "Hjortespring",
+      "Elverhøj"
+    ],
+    "intro": "Herlev Kommune ligger mellem Ring 3 og Motorring 4 nordvest for København og er kendt for Herlev Hospital, der har en central plads i det regionale sygehusvæsen. Trafikken til hospitalet, pendlere på Herlev Ringvej og letbanen langs Ring 3 gør flere af kommunens veje til tungt belastede trafikveje. Resten af kommunen består især af villa- og rækkehuskvarterer med lokalveje og stier. Ved vejarbejde nær hospitalet er fremkommelighed for ambulancer og busser særligt vigtig, mens arbejder i boligområderne typisk er ledningsarbejde og fjernvarme."
+  },
+  {
+    "slug": "albertslund",
+    "name": "Albertslund Kommune",
+    "short": "Albertslund",
+    "kode": "0165",
+    "region": "Region Hovedstaden",
+    "website": "https://www.albertslund.dk/",
+    "towns": [
+      "Albertslund",
+      "Herstedvester",
+      "Herstedøster"
+    ],
+    "intro": "Albertslund blev i høj grad planlagt i 1960'erne og 70'erne med et omfattende stinet, hvor gående og cyklister i store dele af byen er adskilt fra biltrafikken. Holbækmotorvejen og Roskildevej forbinder kommunen med resten af hovedstadsområdet, og der er større erhvervsområder med lastbiltrafik. Fordi stierne er så vigtige for hverdagstrafikken, er det ved vejarbejde afgørende at sikre en sammenhængende alternativ rute for cyklister og gående. Renovering af ledninger, fjernvarme og de ældre boligområders infrastruktur er typiske opgaver."
+  },
+  {
+    "slug": "hvidovre",
+    "name": "Hvidovre Kommune",
+    "short": "Hvidovre",
+    "kode": "0167",
+    "region": "Region Hovedstaden",
+    "website": "https://www.hvidovre.dk/",
+    "towns": [
+      "Hvidovre",
+      "Avedøre",
+      "Friheden",
+      "Rebæk"
+    ],
+    "intro": "Hvidovre ligger lige syd for København langs Kalveboderne, og Køge Bugt Motorvejen begynder her. Kommunen rummer Hvidovre Hospital, erhvervsområdet Avedøre Holme og store boligområder med både villaer og etageboliger. Trafikken på de store veje mod København er tæt i myldretiden, og flere buslinjer kører gennem kommunen. Typiske vejarbejder er ledningsarbejde og fjernvarme i villakvartererne, arbejde i erhvervsområderne med tung trafik og vedligehold af de store indfaldsveje, hvor vognbaner skal spærres med omtanke for at undgå lange køer."
+  },
+  {
+    "slug": "hoeje-taastrup",
+    "name": "Høje-Taastrup Kommune",
+    "short": "Høje-Taastrup",
+    "kode": "0169",
+    "region": "Region Hovedstaden",
+    "website": "https://www.htk.dk/",
+    "towns": [
+      "Taastrup",
+      "Hedehusene",
+      "Fløng",
+      "Reerslev",
+      "Sengeløse"
+    ],
+    "intro": "Høje-Taastrup Kommune er et trafikknudepunkt vest for København. Holbækmotorvejen og Roskildevej løber gennem kommunen, og Høje Taastrup Station betjener både S-tog og regionaltog. Kommunen har store erhvervs- og logistikområder med mange lastbiler, og samtidig ligger der landsbyer og landeveje i den vestlige del. Det giver vidt forskellige vejarbejder: tung trafik og vognbanespærringer ved erhvervsområderne, ledningsarbejde i boligområderne i Taastrup og Hedehusene og arbejde på smalle landeveje omkring Reerslev og Sengeløse, hvor der skal skiltes omkørsel."
+  },
+  {
+    "slug": "lyngby-taarbaek",
+    "name": "Lyngby-Taarbæk Kommune",
+    "short": "Lyngby-Taarbæk",
+    "kode": "0173",
+    "region": "Region Hovedstaden",
+    "website": "https://www.ltk.dk/",
+    "towns": [
+      "Kongens Lyngby",
+      "Virum",
+      "Lundtofte",
+      "Sorgenfri",
+      "Taarbæk"
+    ],
+    "intro": "Lyngby-Taarbæk Kommune rummer både Kongens Lyngbys handelsbykerne, DTU i Lundtofte og grønne områder som Dyrehaven og Mølleåen. Helsingørmotorvejen, Lyngby Omfartsvej og Ring 3 bærer meget trafik, og letbanen langs Ring 3 har sin nordlige endestation i Lundtofte. Trafikken til uddannelsesinstitutioner og erhverv giver mange cyklister og busser. Vejarbejder i kommunen omfatter ledningsarbejde og fjernvarme i villakvartererne i Virum og Sorgenfri og arbejde på de travle trafikveje, hvor fremkommeligheden for busser og cyklister skal sikres."
+  },
+  {
+    "slug": "roedovre",
+    "name": "Rødovre Kommune",
+    "short": "Rødovre",
+    "kode": "0175",
+    "region": "Region Hovedstaden",
+    "website": "https://www.rk.dk/",
+    "towns": [
+      "Rødovre",
+      "Islev",
+      "Valhøj"
+    ],
+    "intro": "Rødovre er en tæt forstadskommune vest for København, hvor Motorring 3, Roskildevej, Jyllingevej og Slotsherrensvej bærer meget trafik. Letbanen langs Ring 3 har stationer i kommunen, og Rødovre Centrum trækker trafik fra et stort opland. Mellem de store veje ligger villakvarterer og boligområder med lokalveje og stier. Vejarbejder i Rødovre er ofte ledningsarbejde, fjernvarme og kloakfornyelse i boligområderne og arbejde på trafikvejene, hvor indsnævringer kræver tydelig skiltning og opmærksomhed på busser og cyklister."
+  },
+  {
+    "slug": "ishoej",
+    "name": "Ishøj Kommune",
+    "short": "Ishøj",
+    "kode": "0183",
+    "region": "Region Hovedstaden",
+    "website": "https://www.ishoj.dk/",
+    "towns": [
+      "Ishøj",
+      "Ishøj Strand",
+      "Torslunde"
+    ],
+    "intro": "Ishøj Kommune ligger ved Køge Bugt med Køge Bugt Motorvejen og S-togslinjen langs kysten. Kommunen har store boligområder, et erhvervsområde, strandparken og landområder omkring Torslunde. Letbanen langs Ring 3 har sin sydlige endestation ved Ishøj Station. Kunstmuseet Arken og stranden trækker besøgende i sommerhalvåret. Vejarbejder i kommunen omfatter ledningsarbejde i boligområderne, arbejde på de store veje mod motorvejen og mindre arbejder på landevejene, hvor hastigheden er højere og afmærkningen skal stå længere fra arbejdsstedet."
+  },
+  {
+    "slug": "taarnby",
+    "name": "Tårnby Kommune",
+    "short": "Tårnby",
+    "kode": "0185",
+    "region": "Region Hovedstaden",
+    "website": "https://www.taarnby.dk/",
+    "towns": [
+      "Kastrup",
+      "Tårnby",
+      "Korsvejen",
+      "Ullerup"
+    ],
+    "intro": "Tårnby Kommune dækker den midterste del af Amager og huser Københavns Lufthavn i Kastrup. Øresundsmotorvejen mod Øresundsbroen og metrolinjen til lufthavnen gør kommunen til et vigtigt trafikknudepunkt. Ud over lufthavnen består kommunen af villakvarterer, etageboliger og erhvervsområder med mange varebiler og lastbiler. Ved vejarbejde tæt på lufthavnen og de store tilkørselsveje er fremkommeligheden kritisk, mens arbejder i boligområderne typisk er ledningsarbejde, fjernvarme og kloakarbejde med spærrede fortove og indsnævrede boligveje."
+  },
+  {
+    "slug": "vallensbaek",
+    "name": "Vallensbæk Kommune",
+    "short": "Vallensbæk",
+    "kode": "0187",
+    "region": "Region Hovedstaden",
+    "website": "https://www.vallensbaek.dk/",
+    "towns": [
+      "Vallensbæk",
+      "Vallensbæk Strand"
+    ],
+    "intro": "Vallensbæk er en af landets mindste kommuner målt på areal og ligger ved Køge Bugt mellem Brøndby og Ishøj. Køge Bugt Motorvejen løber gennem kommunen, og der er S-togsstation ved Vallensbæk Strand. Kommunen består især af villakvarterer, rækkehuse og en strandpark mod bugten. Vejarbejde her er ofte ledningsarbejde, fjernvarme og fiber på boligveje, hvor der skal tages hensyn til skoleveje og beboernes adgang, samt arbejde ved de større veje ud mod motorvejene."
+  },
+  {
+    "slug": "furesoe",
+    "name": "Furesø Kommune",
+    "short": "Furesø",
+    "kode": "0190",
+    "region": "Region Hovedstaden",
+    "website": "https://www.furesoe.dk/",
+    "towns": [
+      "Farum",
+      "Værløse",
+      "Hareskov",
+      "Kirke Værløse",
+      "Stavnsholt"
+    ],
+    "intro": "Furesø Kommune ligger i Nordsjælland omkring Furesø og Farum Sø, med Hillerødmotorvejen gennem Farum og S-togslinjen mod Hillerød. Kommunen har bymidter i Farum og Værløse, store villakvarterer og meget natur med skove og søer. Mange veje går gennem grønne områder, hvor der også færdes motionister og cyklister. Vejarbejder er typisk ledningsarbejde, fjernvarme og fiber i boligområderne og vedligehold af veje omkring søerne. På de smalle veje gennem skovene skal skilteplanen ofte tage højde for begrænset oversigt og rabatter."
+  },
+  {
+    "slug": "alleroed",
+    "name": "Allerød Kommune",
+    "short": "Allerød",
+    "kode": "0201",
+    "region": "Region Hovedstaden",
+    "website": "https://www.alleroed.dk/",
+    "towns": [
+      "Lillerød",
+      "Blovstrød",
+      "Lynge",
+      "Ny Hammersholt"
+    ],
+    "intro": "Allerød Kommune ligger i Nordsjælland mellem Hillerød og storkøbenhavn. Hillerødmotorvejen og S-togslinjen gennem Allerød Station forbinder kommunen med hovedstaden, mens resten af vejnettet består af boligveje i Lillerød og Blovstrød og landeveje omkring Lynge. Kommunen har mange skove og åbne landskaber. Vejarbejder i Allerød er ofte ledningsarbejde og fiber i villaområder, udbygning af stier og arbejde på landeveje, hvor hastigheden er højere, og hvor en lukning kræver en skiltet omkørsel ad forholdsvis lange ruter."
+  },
+  {
+    "slug": "fredensborg",
+    "name": "Fredensborg Kommune",
+    "short": "Fredensborg",
+    "kode": "0210",
+    "region": "Region Hovedstaden",
+    "website": "https://www.fredensborg.dk/",
+    "towns": [
+      "Fredensborg",
+      "Humlebæk",
+      "Kokkedal",
+      "Nivå"
+    ],
+    "intro": "Fredensborg Kommune strækker sig fra Esrum Sø og Fredensborg Slot til Øresundskysten ved Humlebæk og Nivå. Helsingørmotorvejen og Kystbanen løber gennem kommunen, og Kystvejen er populær blandt både bilister og cyklister. Louisiana i Humlebæk og slottet giver turisttrafik, især om sommeren. Vejarbejder omfatter ledningsarbejde, fjernvarme og kloak i boligområderne i Kokkedal og Nivå og arbejde på de smalle veje ved kysten, hvor der ofte er lidt plads til afspærring og mange cyklister."
+  },
+  {
+    "slug": "helsingoer",
+    "name": "Helsingør Kommune",
+    "short": "Helsingør",
+    "kode": "0217",
+    "region": "Region Hovedstaden",
+    "website": "https://www.helsingor.dk/",
+    "towns": [
+      "Helsingør",
+      "Espergærde",
+      "Snekkersten",
+      "Hornbæk",
+      "Ålsgårde",
+      "Tikøb"
+    ],
+    "intro": "Helsingør Kommune ligger ved Øresunds smalleste sted, hvor færgerne til Helsingborg sejler hele døgnet. Færgetrafikken, Helsingørmotorvejen og Kronborg, der er på UNESCO's verdensarvsliste, giver meget trafik i og omkring bymidten. Langs kysten ligger Snekkersten, Espergærde og Hornbæk med smalle kystveje og sommerhusområder, mens Tikøb og indlandet har landeveje. Vejarbejder i den gamle bykerne kræver omhyggelig planlægning på grund af smalle gader, og ved havnen skal færgetrafikken kunne komme frem uden forsinkelser."
+  },
+  {
+    "slug": "hilleroed",
+    "name": "Hillerød Kommune",
+    "short": "Hillerød",
+    "kode": "0219",
+    "region": "Region Hovedstaden",
+    "website": "https://www.hillerod.dk/",
+    "towns": [
+      "Hillerød",
+      "Skævinge",
+      "Gørløse",
+      "Ullerød",
+      "Nødebo"
+    ],
+    "intro": "Hillerød er Nordsjællands største handels- og uddannelsesby med Frederiksborg Slot i centrum. Hillerødmotorvejen ender ved byen, og S-tog og lokalbaner mødes på stationen. Kommunen har både et byområde i vækst og store skov- og landområder omkring Gribskov og Skævinge. Udbygningen af nye boligområder og det nye hospital betyder meget anlægsarbejde på vejene. Typiske arbejder er ledninger, fjernvarme og nye vejforbindelser i byen samt vedligehold af landeveje, hvor en skilteplan skal tage højde for højere hastigheder."
+  },
+  {
+    "slug": "hoersholm",
+    "name": "Hørsholm Kommune",
+    "short": "Hørsholm",
+    "kode": "0223",
+    "region": "Region Hovedstaden",
+    "website": "https://www.horsholm.dk/",
+    "towns": [
+      "Hørsholm",
+      "Rungsted",
+      "Vallerød",
+      "Usserød"
+    ],
+    "intro": "Hørsholm er en lille nordsjællandsk kommune mellem Helsingørmotorvejen og Øresundskysten. Rungsted Havn og Strandvejen trækker mange besøgende, og Kystbanen har station i Rungsted. Kommunen består mest af villakvarterer og grønne områder, og mange veje er smalle boligveje med skoleveje og cykeltrafik. Vejarbejde i Hørsholm handler ofte om ledningsarbejde, fjernvarme og vedligehold af boligveje. På Strandvejen og de travle veje mod motorvejen kræver arbejdet en plan, der holder cyklister og busser i gang."
+  },
+  {
+    "slug": "rudersdal",
+    "name": "Rudersdal Kommune",
+    "short": "Rudersdal",
+    "kode": "0230",
+    "region": "Region Hovedstaden",
+    "website": "https://www.rudersdal.dk/",
+    "towns": [
+      "Holte",
+      "Birkerød",
+      "Nærum",
+      "Vedbæk",
+      "Trørød"
+    ],
+    "intro": "Rudersdal Kommune ligger i Nordsjælland med Holte, Birkerød, Nærum og Vedbæk som de største byer. Helsingørmotorvejen, Kongevejen og Hillerødvejen bærer meget pendlertrafik, og både S-togslinjen og Kystbanen har stationer i kommunen. Store dele af kommunen består af villakvarterer omgivet af skove og søer. Det giver mange smalle boligveje, hvor ledningsarbejde, fjernvarme og fiber er de typiske arbejder. Ved arbejde på Kongevejen og vejene mod stationerne skal busser og cyklister kunne passere sikkert."
+  },
+  {
+    "slug": "egedal",
+    "name": "Egedal Kommune",
+    "short": "Egedal",
+    "kode": "0240",
+    "region": "Region Hovedstaden",
+    "website": "https://www.egedalkommune.dk/",
+    "towns": [
+      "Ølstykke",
+      "Stenløse",
+      "Smørumnedre",
+      "Ganløse",
+      "Veksø",
+      "Slagslunde"
+    ],
+    "intro": "Egedal Kommune ligger nordvest for København og er vokset kraftigt med nye boligområder i Stenløse, Ølstykke og Smørum. S-togslinjen mod Frederikssund har stationer i kommunen, og Frederikssundmotorvejen er ført gennem området. Mellem byerne ligger landsbyer og landeveje. Byudviklingen betyder mange nye veje, kloakker og ledninger, og der graves ofte i nye udstykninger. Ved arbejde på landevejene mellem byerne er hastigheden højere, og en skilteplan skal både sikre vejarbejderne og give trafikanterne en tydelig omkørsel."
+  },
+  {
+    "slug": "frederikssund",
+    "name": "Frederikssund Kommune",
+    "short": "Frederikssund",
+    "kode": "0250",
+    "region": "Region Hovedstaden",
+    "website": "https://www.frederikssund.dk/",
+    "towns": [
+      "Frederikssund",
+      "Jægerspris",
+      "Slangerup",
+      "Skibby"
+    ],
+    "intro": "Frederikssund Kommune ligger på begge sider af Roskilde Fjord, forbundet af den gamle bro og Kronprinsesse Marys Bro. Frederikssundmotorvejen og S-togets endestation forbinder byen med hovedstaden, mens Hornsherred med Jægerspris og Skibby har mange landeveje og sommerhusområder ved fjorden. Om sommeren øges trafikken mod kysterne og sommerhusene. Vejarbejder omfatter ledningsarbejde og byudvikling i Frederikssund og Slangerup samt arbejde på de lange landeveje, hvor en spærring kan kræve omkørsel over flere kilometer."
+  },
+  {
+    "slug": "greve",
+    "name": "Greve Kommune",
+    "short": "Greve",
+    "kode": "0253",
+    "region": "Region Sjælland",
+    "website": "https://www.greve.dk/",
+    "towns": [
+      "Greve Strand",
+      "Karlslunde",
+      "Tune",
+      "Hundige",
+      "Greve Landsby"
+    ],
+    "intro": "Greve Kommune ligger ved Køge Bugt med Køge Bugt Motorvejen og S-togslinjen langs kysten. Byerne Hundige, Greve Strand og Karlslunde består især af villa- og rækkehuskvarterer, mens Tune og landsbyerne i baglandet ligger i et mere åbent landskab. Kommunen har lange strande, der giver sommertrafik. Typiske vejarbejder er ledningsarbejde, fjernvarme og fiber i boligområderne og vedligehold af veje mellem byerne. Ved arbejde nær stationer og skoler er det vigtigt at sikre en tydelig rute for cyklister og gående."
+  },
+  {
+    "slug": "koege",
+    "name": "Køge Kommune",
+    "short": "Køge",
+    "kode": "0259",
+    "region": "Region Sjælland",
+    "website": "https://www.koege.dk/",
+    "towns": [
+      "Køge",
+      "Herfølge",
+      "Borup",
+      "Ølby",
+      "Bjæverskov"
+    ],
+    "intro": "Køge Kommune er et trafikknudepunkt syd for hovedstaden. Ved Køge deler Køge Bugt Motorvejen sig i Vestmotorvejen og Sydmotorvejen, og Køge Nord Station ligger på jernbanen mellem København og Ringsted. Køge har en aktiv erhvervshavn og et nyt universitetshospital, og byen er i stor udvikling. Den middelalderlige bykerne har smalle gader, mens Borup, Herfølge og Bjæverskov har landeveje omkring sig. Vejarbejder spænder derfor fra byudvikling og havnetrafik til ledningsarbejde i boligområder og landeveje med højere hastighed."
+  },
+  {
+    "slug": "halsnaes",
+    "name": "Halsnæs Kommune",
+    "short": "Halsnæs",
+    "kode": "0260",
+    "region": "Region Hovedstaden",
+    "website": "https://www.halsnaes.dk/",
+    "towns": [
+      "Frederiksværk",
+      "Hundested",
+      "Ølsted",
+      "Kregme",
+      "Melby"
+    ],
+    "intro": "Halsnæs Kommune ligger på halvøen mellem Isefjorden, Roskilde Fjord og Kattegat. Frederiksværk har en lang industrihistorie, og Hundested Havn har færge til Rørvig. Kommunen har mange sommerhusområder, og trafikken stiger mærkbart om sommeren. Vejnettet består af en hovedforbindelse mod Hillerød og København og mange mindre veje ud mod kysterne. Vejarbejder i Halsnæs er ofte ledningsarbejde, kloak og vandforsyning i sommerhusområder og byer, hvor smalle grusveje og private fællesveje stiller krav til afspærringen."
+  },
+  {
+    "slug": "roskilde",
+    "name": "Roskilde Kommune",
+    "short": "Roskilde",
+    "kode": "0265",
+    "region": "Region Sjælland",
+    "website": "https://www.roskilde.dk/",
+    "towns": [
+      "Roskilde",
+      "Jyllinge",
+      "Viby Sjælland",
+      "Gundsømagle",
+      "Svogerslev"
+    ],
+    "intro": "Roskilde er en gammel domkirkeby, hvor Roskilde Domkirke er på UNESCO's verdensarvsliste. Holbækmotorvejen og Køgevej forbinder byen med hovedstaden, og Roskilde Station er et vigtigt jernbaneknudepunkt. Bymidten har smalle gader og gågader, mens Jyllinge og Gundsømagle ligger ved Roskilde Fjord. Hver sommer giver Roskilde Festival en markant trafikbelastning. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Roskilde og vedligehold af veje i de mindre byer, hvor arbejdet ofte skal planlægges uden om events og spidsbelastninger."
+  },
+  {
+    "slug": "solroed",
+    "name": "Solrød Kommune",
+    "short": "Solrød",
+    "kode": "0269",
+    "region": "Region Sjælland",
+    "website": "https://www.solrod.dk/",
+    "towns": [
+      "Solrød Strand",
+      "Havdrup",
+      "Jersie",
+      "Solrød Landsby"
+    ],
+    "intro": "Solrød Kommune ligger ved Køge Bugt mellem Greve og Køge. Køge Bugt Motorvejen og S-togslinjen løber gennem kommunen, og Solrød Strand er et populært badeområde. Kommunen består især af villakvarterer langs kysten og landsbyer som Havdrup og Jersie længere inde i landet. Vejarbejder er ofte ledningsarbejde, fiber og vedligehold af boligveje samt arbejde på landevejene mod Havdrup. Fordi mange pendler med S-tog, kører mange cyklister til og fra stationerne, og det skal en skilteplan tage hensyn til."
+  },
+  {
+    "slug": "gribskov",
+    "name": "Gribskov Kommune",
+    "short": "Gribskov",
+    "kode": "0270",
+    "region": "Region Hovedstaden",
+    "website": "https://www.gribskov.dk/",
+    "towns": [
+      "Helsinge",
+      "Gilleleje",
+      "Græsted",
+      "Vejby",
+      "Tisvildeleje",
+      "Ramløse"
+    ],
+    "intro": "Gribskov Kommune ligger ved Nordsjællands nordkyst og rummer store skovområder, herunder selve Gribskov. Gilleleje, Tisvildeleje og de mange sommerhusområder ved Kattegat får meget trafik om sommeren, mens Helsinge og Græsted fungerer som handelsbyer i indlandet. Lokalbanerne betjener flere af byerne. Vejnettet består især af landeveje og smalle veje i sommerhusområderne. Typiske arbejder er ledningsarbejde, vand og kloak, fiber og vejvedligehold, og om sommeren skal en lukning planlægges med ekstra opmærksomhed på turisttrafikken."
+  },
+  {
+    "slug": "odsherred",
+    "name": "Odsherred Kommune",
+    "short": "Odsherred",
+    "kode": "0306",
+    "region": "Region Sjælland",
+    "website": "https://www.odsherred.dk/",
+    "towns": [
+      "Nykøbing Sjælland",
+      "Asnæs",
+      "Vig",
+      "Hørve",
+      "Rørvig",
+      "Fårevejle"
+    ],
+    "intro": "Odsherred ligger på den nordvestlige spids af Sjælland og er kendt for sine mange sommerhuse og for Geopark Odsherred. Om sommeren mangedobles antallet af mennesker i området, og trafikken på hovedvejene mod Nykøbing Sjælland og Rørvig stiger tilsvarende. Fra Rørvig sejler færgen til Hundested. Vejnettet består af landeveje og mange smalle veje i sommerhusområderne, ofte private fællesveje. Ledningsarbejde, vand og kloak samt vejvedligehold planlægges ofte uden for højsæsonen, og en skilteplan skal tage højde for smalle veje og begrænset plads."
+  },
+  {
+    "slug": "holbaek",
+    "name": "Holbæk Kommune",
+    "short": "Holbæk",
+    "kode": "0316",
+    "region": "Region Sjælland",
+    "website": "https://www.holbaek.dk/",
+    "towns": [
+      "Holbæk",
+      "Tølløse",
+      "Jyderup",
+      "Svinninge",
+      "Mørkøv",
+      "Vipperød"
+    ],
+    "intro": "Holbæk Kommune ligger ved Holbæk Fjord, hvor Holbækmotorvejen fra København slutter og fortsætter som Rute 21 mod Odsherred. Byen er handels- og uddannelsescentrum for et stort opland med mindre byer og mange landsbyer. Det betyder et vejnet med både bygader, landeveje og strækninger med højere hastighed. Typiske vejarbejder er ledningsarbejde og byudvikling i Holbæk, kloak og vandforsyning i landsbyerne og vedligehold af landeveje, hvor afmærkningen skal stå længere fra arbejdsstedet på grund af hastigheden."
+  },
+  {
+    "slug": "faxe",
+    "name": "Faxe Kommune",
+    "short": "Faxe",
+    "kode": "0320",
+    "region": "Region Sjælland",
+    "website": "https://www.faxekommune.dk/",
+    "towns": [
+      "Faxe",
+      "Haslev",
+      "Faxe Ladeplads",
+      "Karise",
+      "Rønnede"
+    ],
+    "intro": "Faxe Kommune ligger i Østsjælland og er kendt for kalkbruddet ved Faxe. Sydmotorvejen passerer ved Rønnede, og kommunen har både mindre købstæder som Haslev og Faxe og kystbyen Faxe Ladeplads ved Faxe Bugt. Store dele af kommunen er landbrugsland med mange landeveje og landsbyer. Vejarbejder i Faxe omfatter ledningsarbejde og kloakfornyelse i byerne, arbejde på landeveje med højere hastighed og arbejder, der påvirker tung trafik til og fra erhvervsområder og råstofindvinding."
+  },
+  {
+    "slug": "kalundborg",
+    "name": "Kalundborg Kommune",
+    "short": "Kalundborg",
+    "kode": "0326",
+    "region": "Region Sjælland",
+    "website": "https://www.kalundborg.dk/",
+    "towns": [
+      "Kalundborg",
+      "Høng",
+      "Gørlev",
+      "Svebølle",
+      "Ubby"
+    ],
+    "intro": "Kalundborg Kommune ligger på Vestsjælland med en af landets dybeste erhvervshavne og store industrivirksomheder. Fra Kalundborg sejler færgen til Samsø, og Rute 23 forbinder byen med Holbæk og motorvejsnettet. Resten af kommunen er præget af landbrugsland, kyststrækninger og mindre byer som Høng og Gørlev. Tung trafik til industri og havn betyder, at vejarbejder på de store veje kræver nøje planlægning. I landdistrikterne handler arbejdet oftere om ledninger, fiber og vedligehold af landeveje."
+  },
+  {
+    "slug": "ringsted",
+    "name": "Ringsted Kommune",
+    "short": "Ringsted",
+    "kode": "0329",
+    "region": "Region Sjælland",
+    "website": "https://www.ringsted.dk/",
+    "towns": [
+      "Ringsted",
+      "Benløse",
+      "Jystrup",
+      "Vetterslev",
+      "Kværkeby"
+    ],
+    "intro": "Ringsted ligger midt på Sjælland ved Vestmotorvejen, og her forgrener jernbanerne mod Fyn og Lolland-Falster sig. Den centrale placering har givet store logistik- og erhvervsområder med meget lastbiltrafik. Byen har en historisk bykerne omkring Sankt Bendts Kirke, og uden for byen ligger landsbyer og landeveje. Vejarbejder i Ringsted spænder fra arbejde ved motorvejstilslutninger og erhvervsområder til ledningsarbejde i boligområder og vedligehold af landeveje. Arbejde nær motorvejstilslutningerne og erhvervsområderne kræver, at skilteplanen tager højde for mange lastbiler og pendlere i myldretiden."
+  },
+  {
+    "slug": "slagelse",
+    "name": "Slagelse Kommune",
+    "short": "Slagelse",
+    "kode": "0330",
+    "region": "Region Sjælland",
+    "website": "https://www.slagelse.dk/",
+    "towns": [
+      "Slagelse",
+      "Korsør",
+      "Skælskør",
+      "Vemmelev",
+      "Dalmose"
+    ],
+    "intro": "Slagelse Kommune strækker sig fra Vestsjællands indland til Storebælt, hvor Storebæltsforbindelsen går i land ved Korsør. Vestmotorvejen løber gennem kommunen og bærer en stor del af trafikken mellem Sjælland og resten af landet. Slagelse er handelsby, Korsør er havne- og stationsby, og Skælskør ligger ved fjorden. Vejarbejder omfatter ledningsarbejde i byerne, arbejde på veje med meget gennemkørende trafik og vedligehold af landeveje i de store landområder. Ved arbejde tæt på motorvejstilslutninger skal køer planlægges væk."
+  },
+  {
+    "slug": "stevns",
+    "name": "Stevns Kommune",
+    "short": "Stevns",
+    "kode": "0336",
+    "region": "Region Sjælland",
+    "website": "https://www.stevns.dk/",
+    "towns": [
+      "Store Heddinge",
+      "Hårlev",
+      "Strøby Egede",
+      "Rødvig",
+      "Klippinge"
+    ],
+    "intro": "Stevns Kommune ligger på halvøen syd for Køge, og Stevns Klint er optaget på UNESCO's verdensarvsliste. Kommunen er præget af landbrugsland, kystbyer og mindre byer som Store Heddinge og Hårlev, mens Strøby Egede ligger tæt på Køge. Vejnettet består især af landeveje og lokalveje gennem landsbyer. Turister til klinten giver mere trafik om sommeren. Vejarbejder handler typisk om ledninger, fiber, kloak og vedligehold af landeveje, hvor en lukning ofte kræver omkørsel ad mindre veje."
+  },
+  {
+    "slug": "soroe",
+    "name": "Sorø Kommune",
+    "short": "Sorø",
+    "kode": "0340",
+    "region": "Region Sjælland",
+    "website": "https://www.soroe.dk/",
+    "towns": [
+      "Sorø",
+      "Dianalund",
+      "Ruds Vedby",
+      "Pedersborg",
+      "Stenlille"
+    ],
+    "intro": "Sorø Kommune ligger midt på Vestsjælland ved Sorø Sø og de omkringliggende skove. Vestmotorvejen passerer syd for byen, og Sorø Akademi er en kendt uddannelsesinstitution. Byen har en historisk kerne, mens Dianalund, Stenlille og Ruds Vedby ligger i et landligt opland med mange landeveje. Vejarbejder omfatter ledningsarbejde og vedligehold af bygader i Sorø og arbejde på landeveje mellem byerne. På veje gennem skov og langs søerne er der ofte begrænset oversigt, som skal indgå i skilteplanen."
+  },
+  {
+    "slug": "lejre",
+    "name": "Lejre Kommune",
+    "short": "Lejre",
+    "kode": "0350",
+    "region": "Region Sjælland",
+    "website": "https://www.lejre.dk/",
+    "towns": [
+      "Hvalsø",
+      "Kirke Hyllinge",
+      "Kirke Saaby",
+      "Lejre",
+      "Osted",
+      "Gevninge"
+    ],
+    "intro": "Lejre Kommune ligger mellem Roskilde og Holbæk ved Isefjorden og Roskilde Fjord. Kommunen har ingen store byer, men mange landsbyer og mindre stationsbyer som Hvalsø og Lejre, forbundet af landeveje gennem et kuperet landskab. Mange borgere pendler mod Roskilde og København. Vejarbejder i Lejre er ofte ledningsarbejde, fiber, vandforsyning og vedligehold af landeveje. Fordi vejene er smalle og bakkede med begrænset oversigt, skal tavlerne på en skilteplan placeres, så trafikanterne ser dem i god tid."
+  },
+  {
+    "slug": "lolland",
+    "name": "Lolland Kommune",
+    "short": "Lolland",
+    "kode": "0360",
+    "region": "Region Sjælland",
+    "website": "https://www.lolland.dk/",
+    "towns": [
+      "Nakskov",
+      "Maribo",
+      "Rødby",
+      "Rødbyhavn",
+      "Søllested",
+      "Holeby"
+    ],
+    "intro": "Lolland Kommune dækker det meste af øen Lolland samt flere småøer. Ved Rødbyhavn bygges Femern Bælt-tunnelen, som giver omfattende anlægsarbejde og tung trafik i området, og fra Rødby sejler færgerne til Puttgarden. Sydmotorvejen ender ved Rødbyhavn. Resten af kommunen er fladt landbrugsland med mange landeveje, mindre byer og lave kystområder. Vejarbejder omfatter projekter ved Femern-byggeriet, ledningsarbejde i Nakskov og Maribo og vedligehold af lange landevejsstrækninger, hvor hastigheden er høj. Landbrugskøretøjer på vejene er en del af hverdagen og skal kunne passere arbejdsstedet."
+  },
+  {
+    "slug": "naestved",
+    "name": "Næstved Kommune",
+    "short": "Næstved",
+    "kode": "0370",
+    "region": "Region Sjælland",
+    "website": "https://www.naestved.dk/",
+    "towns": [
+      "Næstved",
+      "Fensmark",
+      "Holme-Olstrup",
+      "Glumsø",
+      "Fuglebjerg",
+      "Herlufmagle"
+    ],
+    "intro": "Næstved er den største by på Sydsjælland og handelscentrum for et stort opland. Kommunen har en erhvervshavn, kaserne og flere uddannelsesinstitutioner, og Sydmotorvejen passerer øst for kommunen. Byens ringveje og indfaldsveje bærer meget trafik, mens oplandet med Fensmark, Glumsø og Fuglebjerg er præget af landeveje og landsbyer. Typiske arbejder er ledningsarbejde, fjernvarme og byudvikling i Næstved samt vedligehold af landeveje, hvor der skal tages hensyn til landbrugskøretøjer og tung trafik."
+  },
+  {
+    "slug": "guldborgsund",
+    "name": "Guldborgsund Kommune",
+    "short": "Guldborgsund",
+    "kode": "0376",
+    "region": "Region Sjælland",
+    "website": "https://www.guldborgsund.dk/",
+    "towns": [
+      "Nykøbing Falster",
+      "Nysted",
+      "Stubbekøbing",
+      "Sakskøbing",
+      "Gedser",
+      "Marielyst"
+    ],
+    "intro": "Guldborgsund Kommune omfatter Falster og den østlige del af Lolland. Sydmotorvejen går over Falster, og fra Gedser sejler færgen til Rostock. Nykøbing Falster er kommunens største by og regionalt centrum, mens Marielyst er et stort sommerhusområde med markant sommertrafik. Vejnettet består ellers af landeveje gennem landbrugsland og mindre byer. Vejarbejder omfatter ledningsarbejde i Nykøbing, arbejde nær færgehavnen og vedligehold af landeveje, hvor sommerhøjsæsonen ofte bestemmer, hvornår der kan arbejdes. På broerne over Guldborgsund er der kun få alternative ruter."
+  },
+  {
+    "slug": "vordingborg",
+    "name": "Vordingborg Kommune",
+    "short": "Vordingborg",
+    "kode": "0390",
+    "region": "Region Sjælland",
+    "website": "https://www.vordingborg.dk/",
+    "towns": [
+      "Vordingborg",
+      "Stege",
+      "Præstø",
+      "Kalvehave",
+      "Nyråd",
+      "Stensved"
+    ],
+    "intro": "Vordingborg Kommune omfatter den sydligste del af Sjælland samt Møn, Bogø og Nyord. Sydmotorvejen krydser Storstrømmen over Farøbroerne, og den nye Storstrømsbro mellem Masnedø og Falster åbnede for vejtrafik i 2026. Dronning Alexandrines Bro fører trafikken til Møn, hvor Møns Klint trækker mange turister. Kommunen har mange landeveje, kystveje og små øsamfund. Vejarbejder omfatter ledningsarbejde i Vordingborg, Stege og Præstø og arbejde på de lange landevejsstrækninger, hvor broer og få alternative ruter gør omkørsler lange."
+  },
+  {
+    "slug": "bornholm",
+    "name": "Bornholms Regionskommune",
+    "short": "Bornholm",
+    "kode": "0400",
+    "region": "Region Hovedstaden",
+    "website": "https://www.brk.dk/",
+    "towns": [
+      "Rønne",
+      "Nexø",
+      "Aakirkeby",
+      "Hasle",
+      "Allinge",
+      "Svaneke"
+    ],
+    "intro": "Bornholms Regionskommune dækker hele øen, og al trafik til og fra resten af landet går med færge eller fly. Færgerne lægger til i Rønne, som også er kommunens største by. Øen har et tæt net af landeveje, kystveje og små byer med smalle, ofte brolagte gader, og om sommeren stiger trafikken kraftigt med turister, campister og cyklister. Vejarbejder omfatter ledningsarbejde, vand og kloak og vedligehold af kystvejene. Da materiel skal sejles til øen, er planlægning af afmærkningsmateriel og tavler ekstra vigtig."
+  },
+  {
+    "slug": "middelfart",
+    "name": "Middelfart Kommune",
+    "short": "Middelfart",
+    "kode": "0410",
+    "region": "Region Syddanmark",
+    "website": "https://www.middelfart.dk/",
+    "towns": [
+      "Middelfart",
+      "Ejby",
+      "Nørre Aaby",
+      "Strib",
+      "Gelsted"
+    ],
+    "intro": "Middelfart Kommune ligger ved Lillebælt, hvor både den gamle Lillebæltsbro og motorvejsbroen forbinder Fyn med Jylland. Den fynske motorvej løber gennem kommunen og bærer meget gennemkørende trafik. Middelfart by ligger ved bæltet med en ældre bykerne, mens Ejby, Nørre Aaby og Gelsted ligger i et landbrugsopland. Vejarbejder omfatter ledningsarbejde og klimatilpasning i Middelfart, arbejde nær motorvejstilslutningerne og vedligehold af landeveje, hvor afmærkningen skal tilpasses højere hastigheder. Om sommeren giver turister og campister ved bæltet ekstra trafik på vejene mod kysten."
+  },
+  {
+    "slug": "assens",
+    "name": "Assens Kommune",
+    "short": "Assens",
+    "kode": "0420",
+    "region": "Region Syddanmark",
+    "website": "https://www.assens.dk/",
+    "towns": [
+      "Assens",
+      "Aarup",
+      "Glamsbjerg",
+      "Vissenbjerg",
+      "Haarby",
+      "Tommerup"
+    ],
+    "intro": "Assens Kommune ligger på Vestfyn mellem Lillebælt og Odense. Den fynske motorvej passerer kommunens nordlige del ved Aarup og Vissenbjerg, mens resten af kommunen er landbrugsland med mange mindre byer og landsbyer. Assens by ligger ved kysten med havn og en ældre bykerne. Vejnettet består overvejende af landeveje og lokalveje. Vejarbejder handler typisk om ledninger, fiber, kloak og vejvedligehold, og ved lukninger af landeveje skal der ofte skiltes omkørsel ad smalle lokalveje."
+  },
+  {
+    "slug": "faaborg-midtfyn",
+    "name": "Faaborg-Midtfyn Kommune",
+    "short": "Faaborg-Midtfyn",
+    "kode": "0430",
+    "region": "Region Syddanmark",
+    "website": "https://www.fmk.dk/",
+    "towns": [
+      "Faaborg",
+      "Ringe",
+      "Årslev",
+      "Nørre Lyndelse",
+      "Broby",
+      "Ryslinge"
+    ],
+    "intro": "Faaborg-Midtfyn Kommune strækker sig fra Midtfyn til det sydfynske øhav. Svendborgmotorvejen går gennem kommunen ved Årslev og Ringe, og fra Faaborg sejler færger til de små øer i øhavet. Landskabet er kuperet med bakker, skove og mange landeveje, og Faaborgs gamle bykerne har smalle gader. Vejarbejder omfatter ledningsarbejde i byerne, arbejde ved motorvejens tilslutninger og vedligehold af landeveje, hvor bakker og sving begrænser oversigten. Det kræver ekstra omtanke ved placeringen af tavler."
+  },
+  {
+    "slug": "kerteminde",
+    "name": "Kerteminde Kommune",
+    "short": "Kerteminde",
+    "kode": "0440",
+    "region": "Region Syddanmark",
+    "website": "https://www.kerteminde.dk/",
+    "towns": [
+      "Kerteminde",
+      "Munkebo",
+      "Langeskov",
+      "Marslev",
+      "Dalby"
+    ],
+    "intro": "Kerteminde Kommune ligger på det nordøstlige Fyn ud mod Storebælt og omfatter halvøen Hindsholm. Kerteminde er en gammel havne- og fiskerby, Munkebo ligger ved Kerteminde Fjord, og Langeskov ligger ved den fynske motorvej. Store dele af kommunen er landbrugsland med landeveje og landsbyer, og kysten tiltrækker sommergæster. Vejarbejder omfatter ledningsarbejde og kloak i byerne, vejvedligehold på Hindsholm og arbejde nær motorvejen. Smalle landeveje og få alternative ruter kan gøre omkørsler lange."
+  },
+  {
+    "slug": "nyborg",
+    "name": "Nyborg Kommune",
+    "short": "Nyborg",
+    "kode": "0450",
+    "region": "Region Syddanmark",
+    "website": "https://www.nyborg.dk/",
+    "towns": [
+      "Nyborg",
+      "Ullerslev",
+      "Ørbæk",
+      "Aunslev",
+      "Skalkendrup"
+    ],
+    "intro": "Nyborg ligger ved Storebælt, hvor Storebæltsforbindelsen går i land på Fyn, og den fynske motorvej fortsætter mod Odense. Det gør kommunen til et trafikknudepunkt med meget gennemkørende trafik. Nyborg by har en historisk bykerne med Nyborg Slot og en havn, mens Ullerslev og Ørbæk ligger i et landligt opland. Vejarbejder omfatter ledningsarbejde og byudvikling i Nyborg, arbejde ved motorvejstilslutningerne og vedligehold af landeveje. Ved arbejde nær broens tilkørsler er fremkommeligheden særlig vigtig."
+  },
+  {
+    "slug": "odense",
+    "name": "Odense Kommune",
+    "short": "Odense",
+    "kode": "0461",
+    "region": "Region Syddanmark",
+    "website": "https://www.odense.dk/",
+    "towns": [
+      "Odense",
+      "Bellinge",
+      "Tarup",
+      "Højby",
+      "Holluf Pile",
+      "Stige"
+    ],
+    "intro": "Odense er Danmarks tredjestørste by og har gennem de seneste år været en stor byggeplads. Letbanen kører på tværs af byen, Thomas B. Thriges Gade er omdannet fra firesporet vej til bykvarter, og det nye universitetshospital er bygget syd for centrum. Den fynske motorvej løber syd om byen, og Ring 2 og Ring 3 bærer trafikken rundt om centrum. Odense har mange cyklister og et udbygget cykelstinet. Vejarbejder spænder fra ledningsarbejde og fjernvarme til store byudviklingsprojekter, hvor letbane, busser og cyklister skal holdes i gang."
+  },
+  {
+    "slug": "svendborg",
+    "name": "Svendborg Kommune",
+    "short": "Svendborg",
+    "kode": "0479",
+    "region": "Region Syddanmark",
+    "website": "https://www.svendborg.dk/",
+    "towns": [
+      "Svendborg",
+      "Tåsinge",
+      "Thurø",
+      "Stenstrup",
+      "Vester Skerninge"
+    ],
+    "intro": "Svendborg er Sydfyns største by og porten til øhavet. Svendborgmotorvejen forbinder byen med Odense, og Svendborgsundbroen fører trafikken til Tåsinge og videre mod Langeland. Fra havnen sejler færger til Ærø og de små øer. Byen ligger i et kuperet terræn med stejle gader, og om sommeren giver turister og sejlere meget trafik. Vejarbejder omfatter ledningsarbejde, kloak og klimatilpasning i byen og vedligehold af landeveje på Tåsinge og Thurø, hvor smalle veje og bakker stiller krav til afmærkningen."
+  },
+  {
+    "slug": "nordfyn",
+    "name": "Nordfyns Kommune",
+    "short": "Nordfyn",
+    "kode": "0480",
+    "region": "Region Syddanmark",
+    "website": "https://www.nordfynskommune.dk/",
+    "towns": [
+      "Bogense",
+      "Søndersø",
+      "Otterup",
+      "Morud",
+      "Skamby"
+    ],
+    "intro": "Nordfyns Kommune ligger nord for Odense ud mod Kattegat og Lillebælt. Kommunen har ingen motorvej, og vejnettet består af landeveje mellem mindre byer som Bogense, Søndersø og Otterup og et stort antal landsbyer. Bogense er en gammel købstad med havn, og kystområderne tiltrækker sommerhusgæster. Mange borgere pendler mod Odense ad landevejene. Vejarbejder handler typisk om ledninger, fiber, vandforsyning og vedligehold af landeveje, hvor landbrugstrafik og høje hastigheder skal indgå i planlægningen."
+  },
+  {
+    "slug": "langeland",
+    "name": "Langeland Kommune",
+    "short": "Langeland",
+    "kode": "0482",
+    "region": "Region Syddanmark",
+    "website": "https://www.langelandkommune.dk/",
+    "towns": [
+      "Rudkøbing",
+      "Tranekær",
+      "Humble",
+      "Bagenkop",
+      "Lohals",
+      "Spodsbjerg"
+    ],
+    "intro": "Langeland Kommune dækker den lange, smalle ø syd for Fyn samt Strynø. Langelandsbroen og dæmningen forbinder øen med Tåsinge og Svendborg, og fra Spodsbjerg sejler færgen til Tårs på Lolland. Øens hovedlandevej løber i nord-sydgående retning, og resten af vejnettet er landeveje og smalle veje mellem landsbyer og kyster. Turismen giver mere trafik om sommeren. Vejarbejder handler ofte om ledninger, kloak og vejvedligehold, og fordi der er få alternative ruter, skal lukninger planlægges omhyggeligt."
+  },
+  {
+    "slug": "aeroe",
+    "name": "Ærø Kommune",
+    "short": "Ærø",
+    "kode": "0492",
+    "region": "Region Syddanmark",
+    "website": "https://www.aeroekommune.dk/",
+    "towns": [
+      "Ærøskøbing",
+      "Marstal",
+      "Søby"
+    ],
+    "intro": "Ærø Kommune er en ø i det sydfynske øhav, som kun kan nås med færge, blandt andet fra Svendborg til Ærøskøbing. Ærøskøbing er kendt for sine velbevarede, brolagte gader, og Marstal har en lang søfartshistorie. Vejnettet er lille og består af landeveje mellem byerne og smalle gader i bykernerne. Om sommeren kommer mange turister, cyklister og sejlere. Vejarbejder handler om ledninger, vand, kloak og vejvedligehold. Materiel og afspærringsudstyr skal sejles til øen, så det kræver god planlægning."
+  },
+  {
+    "slug": "haderslev",
+    "name": "Haderslev Kommune",
+    "short": "Haderslev",
+    "kode": "0510",
+    "region": "Region Syddanmark",
+    "website": "https://www.haderslev.dk/",
+    "towns": [
+      "Haderslev",
+      "Vojens",
+      "Gram",
+      "Hammelev",
+      "Sommersted",
+      "Skrydstrup"
+    ],
+    "intro": "Haderslev Kommune ligger i Sønderjylland med Haderslev Fjord og Haderslev Dam omkring den gamle domkirkeby. Den sønderjyske motorvej E45 løber gennem kommunen vest for Haderslev, og Flyvestation Skrydstrup ligger ved Vojens. Uden for byerne er landskabet præget af landbrug, skove og mange landeveje. Vejarbejder omfatter ledningsarbejde, fjernvarme og byfornyelse i Haderslev og Vojens samt vedligehold af landeveje mellem landsbyerne, hvor landbrugskøretøjer og tung trafik skal kunne komme forbi arbejdsstedet. I Haderslevs gamle bykerne er gaderne smalle, så afspærringen skal planlægges præcist."
+  },
+  {
+    "slug": "billund",
+    "name": "Billund Kommune",
+    "short": "Billund",
+    "kode": "0530",
+    "region": "Region Syddanmark",
+    "website": "https://www.billund.dk/",
+    "towns": [
+      "Billund",
+      "Grindsted",
+      "Vorbasse",
+      "Hejnsvig",
+      "Filskov"
+    ],
+    "intro": "Billund Kommune er kendt for Billund Lufthavn, LEGO og LEGOLAND, der tilsammen trækker meget trafik til et ellers landligt område. Vejene mod Vejle og motorvejsnettet bærer både pendlere, turister og godstrafik til lufthavnen. Grindsted er kommunens anden store by, og resten af kommunen består af hede, plantager og landsbyer. Vejarbejder omfatter byudvikling og ledningsarbejde i Billund og Grindsted og vedligehold af landeveje. I turistsæsonen kræver arbejde ved lufthavnen og forlystelsesparkerne særlig planlægning af fremkommeligheden."
+  },
+  {
+    "slug": "soenderborg",
+    "name": "Sønderborg Kommune",
+    "short": "Sønderborg",
+    "kode": "0540",
+    "region": "Region Syddanmark",
+    "website": "https://www.sonderborgkommune.dk/",
+    "towns": [
+      "Sønderborg",
+      "Nordborg",
+      "Augustenborg",
+      "Gråsten",
+      "Broager",
+      "Guderup"
+    ],
+    "intro": "Sønderborg Kommune omfatter øen Als og Sundeved på fastlandet. To broer over Alssund forbinder Sønderborg med Jylland, og Sønderborgmotorvejen fører trafikken mod E45. Fra Fynshav sejler færgen til Bøjden på Fyn. Nordborg har store industrivirksomheder med mange pendlere og lastbiler, mens Gråsten og Broager ligger ved Flensborg Fjord. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Sønderborg samt arbejde på landevejene på Als, hvor få alternative ruter kan gøre en lukning besværlig."
+  },
+  {
+    "slug": "toender",
+    "name": "Tønder Kommune",
+    "short": "Tønder",
+    "kode": "0550",
+    "region": "Region Syddanmark",
+    "website": "https://www.toender.dk/",
+    "towns": [
+      "Tønder",
+      "Skærbæk",
+      "Toftlund",
+      "Løgumkloster",
+      "Bredebro",
+      "Højer"
+    ],
+    "intro": "Tønder Kommune ligger i det sydvestlige Sønderjylland ved Vadehavet og den tyske grænse. Vadehavet er nationalpark og optaget på UNESCO's verdensarvsliste, og Rømødæmningen fører trafikken ud til Rømø, hvor turister og strandgæster giver meget trafik om sommeren. Marsken er lavtliggende og beskyttet af diger. Vejnettet består især af lange landeveje, grænseovergange og veje gennem små byer. Vejarbejder omfatter ledninger, kloak, digearbejde og klimasikring samt vedligehold af landeveje i et fladt og vindomsust landskab."
+  },
+  {
+    "slug": "esbjerg",
+    "name": "Esbjerg Kommune",
+    "short": "Esbjerg",
+    "kode": "0561",
+    "region": "Region Syddanmark",
+    "website": "https://www.esbjerg.dk/",
+    "towns": [
+      "Esbjerg",
+      "Ribe",
+      "Bramming",
+      "Gredstedbro",
+      "Tjæreborg",
+      "Hjerting"
+    ],
+    "intro": "Esbjerg Kommune ligger ved Vadehavet og rummer både Esbjerg, Danmarks femtestørste by, og Ribe, landets ældste by. Esbjerg Havn er et centrum for offshore-vind, og motorvej E20 begynder i byen. Havnen og erhvervsområderne giver meget tung trafik, mens Ribes bykerne har smalle, brolagte gader. Fra Esbjerg sejler færgen til Fanø. Vejarbejder spænder fra ledningsarbejde, fjernvarme og byudvikling i Esbjerg til arbejde i Ribes historiske gader og vedligehold af landeveje i oplandet."
+  },
+  {
+    "slug": "fanoe",
+    "name": "Fanø Kommune",
+    "short": "Fanø",
+    "kode": "0563",
+    "region": "Region Syddanmark",
+    "website": "https://www.fanoe.dk/",
+    "towns": [
+      "Nordby",
+      "Sønderho",
+      "Rindby"
+    ],
+    "intro": "Fanø Kommune er en ø i Vadehavet ud for Esbjerg, forbundet med fastlandet med færge mellem Esbjerg og Nordby. Øen har to byer, Nordby og Sønderho, med smalle gader og bevaringsværdige huse, og en lang vestvendt strand, hvor man på dele af stranden må køre i bil. Om sommeren mangedobles trafikken med turister. Vejnettet er lille, og vejarbejder handler om ledninger, vand, kloak og vejvedligehold. Fordi materiel kommer med færgen, skal afmærkning og tavler planlægges i god tid."
+  },
+  {
+    "slug": "varde",
+    "name": "Varde Kommune",
+    "short": "Varde",
+    "kode": "0573",
+    "region": "Region Syddanmark",
+    "website": "https://www.vardekommune.dk/",
+    "towns": [
+      "Varde",
+      "Oksbøl",
+      "Blåvand",
+      "Ølgod",
+      "Nørre Nebel",
+      "Tistrup"
+    ],
+    "intro": "Varde Kommune strækker sig fra Varde by til Vestkysten med Blåvand, Henne Strand og store sommerhusområder. Om sommeren er trafikken mod kysten markant højere end resten af året. Indlandet består af landbrugsland, plantager og mindre byer som Ølgod og Tistrup, mens militærets øvelsesterræn ligger ved Oksbøl. Vejnettet er domineret af landeveje med høje hastigheder. Vejarbejder omfatter ledningsarbejde i byerne, vand og kloak i sommerhusområderne og vedligehold af landeveje, ofte planlagt uden for højsæsonen."
+  },
+  {
+    "slug": "vejen",
+    "name": "Vejen Kommune",
+    "short": "Vejen",
+    "kode": "0575",
+    "region": "Region Syddanmark",
+    "website": "https://www.vejen.dk/",
+    "towns": [
+      "Vejen",
+      "Rødding",
+      "Brørup",
+      "Holsted",
+      "Askov"
+    ],
+    "intro": "Vejen Kommune ligger i Sydjylland, og motorvej E20 mellem Esbjerg og Kolding løber gennem kommunen med flere tilslutninger. Kommunen består af mindre byer, landsbyer og et omfattende landbrugsland med mange landeveje. Askov er kendt for sin højskole og forsøgsstation. Vejarbejder omfatter ledningsarbejde og fjernvarme i byerne, fiber i landdistrikterne og vedligehold af landeveje. Ved arbejde nær motorvejens tilslutninger skal skilteplanen sikre, at køer ikke bygger op ud på motorvejsrampen. Landbrugskøretøjer og lastbiler er almindelige på vejene mellem byerne."
+  },
+  {
+    "slug": "aabenraa",
+    "name": "Aabenraa Kommune",
+    "short": "Aabenraa",
+    "kode": "0580",
+    "region": "Region Syddanmark",
+    "website": "https://www.aabenraa.dk/",
+    "towns": [
+      "Aabenraa",
+      "Rødekro",
+      "Padborg",
+      "Kruså",
+      "Tinglev",
+      "Bov"
+    ],
+    "intro": "Aabenraa Kommune ligger i Sønderjylland ved den tyske grænse. Motorvej E45 krydser grænsen ved Frøslev nær Padborg, der er et af landets store transport- og logistikcentre, så der er meget lastbiltrafik. Aabenraa by ligger ved Aabenraa Fjord med en dybvandshavn. Resten af kommunen er landbrugsland med landeveje og mindre byer. Vejarbejder omfatter ledningsarbejde og fjernvarme i Aabenraa og Rødekro, arbejde i erhvervsområderne ved grænsen og vedligehold af landeveje, hvor tung trafik er en vigtig faktor."
+  },
+  {
+    "slug": "fredericia",
+    "name": "Fredericia Kommune",
+    "short": "Fredericia",
+    "kode": "0607",
+    "region": "Region Syddanmark",
+    "website": "https://www.fredericia.dk/",
+    "towns": [
+      "Fredericia",
+      "Taulov",
+      "Erritsø",
+      "Snoghøj",
+      "Pjedsted"
+    ],
+    "intro": "Fredericia er et af landets vigtigste trafikknudepunkter. Her mødes motorvejene E20 og E45, Lillebæltsbroerne fører trafikken til Fyn, og byen er både jernbaneknudepunkt og havneby med en stor erhvervshavn. Den gamle fæstningsby har et regelmæssigt gadenet omkranset af voldene. Erhvervs- og logistikområderne ved Taulov giver mange lastbiler. Vejarbejder omfatter ledningsarbejde og fjernvarme i byen, arbejde med tung trafik ved havnen og erhvervsområderne og vedligehold af veje tæt på motorvejsnettet. Inden for voldene er gaderne smalle, så afspærringen skal planlægges med omtanke for beboere og varelevering."
+  },
+  {
+    "slug": "horsens",
+    "name": "Horsens Kommune",
+    "short": "Horsens",
+    "kode": "0615",
+    "region": "Region Midtjylland",
+    "website": "https://www.horsens.dk/",
+    "towns": [
+      "Horsens",
+      "Brædstrup",
+      "Hovedgård",
+      "Gedved",
+      "Østbirk",
+      "Lund"
+    ],
+    "intro": "Horsens Kommune ligger ved Horsens Fjord i Østjylland, og motorvej E45 passerer vest for byen. Horsens er en voksende by med nye boligområder, erhvervsområder og et stort uddannelsesmiljø, mens Brædstrup, Østbirk og Gedved ligger i et bakket opland mod Silkeborg og Skanderborg. Byvæksten giver mange anlægsarbejder med nye veje, kloakker og ledninger. Vejarbejder omfatter også fjernvarme og klimatilpasning i Horsens og vedligehold af landeveje, hvor hastigheden er højere og oversigten flere steder begrænset."
+  },
+  {
+    "slug": "kolding",
+    "name": "Kolding Kommune",
+    "short": "Kolding",
+    "kode": "0621",
+    "region": "Region Syddanmark",
+    "website": "https://www.kolding.dk/",
+    "towns": [
+      "Kolding",
+      "Christiansfeld",
+      "Vamdrup",
+      "Lunderskov",
+      "Sjølund",
+      "Bramdrupdam"
+    ],
+    "intro": "Kolding Kommune ligger ved Kolding Fjord, hvor motorvejene E45 og E20 mødes vest for byen. Kolding er en stor handels- og uddannelsesby med erhvervsområder langs motorvejen og meget pendlertrafik. Christiansfeld, der er optaget på UNESCO's verdensarvsliste, ligger i den sydlige del af kommunen. Uden for byerne er landskabet præget af landbrug og landeveje. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Kolding, arbejde nær motorvejstilslutninger og vedligehold af landeveje mellem de mindre byer."
+  },
+  {
+    "slug": "vejle",
+    "name": "Vejle Kommune",
+    "short": "Vejle",
+    "kode": "0630",
+    "region": "Region Syddanmark",
+    "website": "https://www.vejle.dk/",
+    "towns": [
+      "Vejle",
+      "Jelling",
+      "Give",
+      "Børkop",
+      "Egtved",
+      "Bredsten"
+    ],
+    "intro": "Vejle Kommune ligger for enden af Vejle Fjord, hvor Vejlefjordbroen fører motorvej E45 over fjorden. Byen ligger i en ådal med stejle skrænter, og vejene ind til centrum er derfor få og travle. Jelling med kongehøjene og runestenene er på UNESCO's verdensarvsliste, og Give og Egtved ligger i et landligt opland. Vejarbejder omfatter klimatilpasning mod oversvømmelser, ledningsarbejde og byudvikling i Vejle samt arbejde på bakkede landeveje, hvor sving og stigninger stiller krav til tavlernes placering."
+  },
+  {
+    "slug": "herning",
+    "name": "Herning Kommune",
+    "short": "Herning",
+    "kode": "0657",
+    "region": "Region Midtjylland",
+    "website": "https://www.herning.dk/",
+    "towns": [
+      "Herning",
+      "Sunds",
+      "Aulum",
+      "Vildbjerg",
+      "Kibæk",
+      "Lind"
+    ],
+    "intro": "Herning Kommune er handels- og erhvervscentrum i Midtvestjylland. MCH Messecenter Herning og arenaen trækker store arrangementer, der giver kraftige trafikspidser. Motorvejene mod Aarhus og Vejle mødes ved byen, og flere erhvervsområder ligger langs de store veje. Uden for Herning ligger mindre byer som Sunds, Aulum og Vildbjerg og et omfattende landbrugsland. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Herning og vedligehold af landeveje. Arbejde nær messecentret skal tilpasses kalenderen for større events."
+  },
+  {
+    "slug": "holstebro",
+    "name": "Holstebro Kommune",
+    "short": "Holstebro",
+    "kode": "0661",
+    "region": "Region Midtjylland",
+    "website": "https://www.holstebro.dk/",
+    "towns": [
+      "Holstebro",
+      "Vinderup",
+      "Ulfborg",
+      "Tvis",
+      "Sevel"
+    ],
+    "intro": "Holstebro Kommune ligger i Vestjylland omkring Storå, og motorvejen fra Herning fører trafikken til byen. Holstebro er et regionalt centrum med uddannelsesinstitutioner og erhverv, og Regionshospitalet Gødstrup ligger mellem Herning og Holstebro. Vinderup og Ulfborg ligger i et landligt opland med landeveje og plantager, og den vestlige del af kommunen grænser op til Vesterhavet. Vejarbejder omfatter ledningsarbejde og fjernvarme i Holstebro, arbejde på de store indfaldsveje og vedligehold af landeveje med højere hastighed."
+  },
+  {
+    "slug": "lemvig",
+    "name": "Lemvig Kommune",
+    "short": "Lemvig",
+    "kode": "0665",
+    "region": "Region Midtjylland",
+    "website": "https://www.lemvig.dk/",
+    "towns": [
+      "Lemvig",
+      "Harboøre",
+      "Thyborøn",
+      "Bøvlingbjerg",
+      "Klinkby"
+    ],
+    "intro": "Lemvig Kommune ligger mellem Vesterhavet og Limfjorden i det nordvestlige Jylland. Lemvig by ligger lavt ved Limfjorden og arbejder med klimasikring mod stigende vandstand, og Thyborøn har en vigtig fiskerihavn og færge over Thyborøn Kanal til Agger. Store dele af kommunen er landbrugsland og klitter med lange landeveje. Vejarbejder omfatter klimatilpasning, ledninger og kloak i byerne og vedligehold af landeveje, hvor vestenvinden stiller krav til, at tavler og afspærring er solidt fastgjort."
+  },
+  {
+    "slug": "struer",
+    "name": "Struer Kommune",
+    "short": "Struer",
+    "kode": "0671",
+    "region": "Region Midtjylland",
+    "website": "https://www.struer.dk/",
+    "towns": [
+      "Struer",
+      "Hjerm",
+      "Asp",
+      "Humlum",
+      "Venø"
+    ],
+    "intro": "Struer Kommune ligger ved Limfjorden, hvor Oddesundbroen forbinder kommunen med Thy. Struer er en havne- og stationsby med en lang industrihistorie, og Venø er forbundet med fastlandet med en kort færgeoverfart. Resten af kommunen er præget af landbrug, fjordkyster og landsbyer som Hjerm og Asp. Vejnettet består af landeveje og veje langs fjorden. Vejarbejder omfatter ledningsarbejde og klimatilpasning i Struer og vedligehold af landeveje, hvor broen og få alternative ruter kan gøre en omkørsel lang."
+  },
+  {
+    "slug": "syddjurs",
+    "name": "Syddjurs Kommune",
+    "short": "Syddjurs",
+    "kode": "0706",
+    "region": "Region Midtjylland",
+    "website": "https://www.syddjurs.dk/",
+    "towns": [
+      "Ebeltoft",
+      "Rønde",
+      "Hornslet",
+      "Kolind",
+      "Ryomgård",
+      "Tranbjerg Djurs"
+    ],
+    "intro": "Syddjurs Kommune ligger på det sydlige Djursland og rummer Nationalpark Mols Bjerge, Ebeltoft med Fregatten Jylland og mange sommerhusområder ved Kattegat. Om sommeren stiger trafikken mod kysterne og attraktionerne markant. Hornslet og Rønde er pendlerbyer for Aarhus, og letbanen kører gennem kommunen mod Grenaa. Landskabet er kuperet med mange landeveje. Vejarbejder omfatter ledningsarbejde i byerne, vand og kloak i sommerhusområderne og vedligehold af bakkede landeveje, hvor oversigten ofte er begrænset."
+  },
+  {
+    "slug": "norddjurs",
+    "name": "Norddjurs Kommune",
+    "short": "Norddjurs",
+    "kode": "0707",
+    "region": "Region Midtjylland",
+    "website": "https://www.norddjurs.dk/",
+    "towns": [
+      "Grenaa",
+      "Auning",
+      "Ørum",
+      "Allingåbro",
+      "Glesborg",
+      "Trustrup"
+    ],
+    "intro": "Norddjurs Kommune dækker den nordlige del af Djursland og øen Anholt. Grenaa er kommunens største by med havn, færge til Anholt og Kattegatcentret, og letbanen fra Aarhus ender i Grenaa. Kommunen har mange sommerhuse ved kysten og store landbrugsområder med lange landeveje. Om sommeren øges trafikken markant mod strandene. Vejarbejder omfatter ledningsarbejde og byudvikling i Grenaa, arbejder i sommerhusområderne og vedligehold af landeveje, hvor landbrugskøretøjer og turisttrafik mødes. Arbejde nær letbanens overkørsler skal afstemmes med letbanens drift."
+  },
+  {
+    "slug": "favrskov",
+    "name": "Favrskov Kommune",
+    "short": "Favrskov",
+    "kode": "0710",
+    "region": "Region Midtjylland",
+    "website": "https://www.favrskov.dk/",
+    "towns": [
+      "Hinnerup",
+      "Hadsten",
+      "Hammel",
+      "Ulstrup",
+      "Søften"
+    ],
+    "intro": "Favrskov Kommune ligger nordvest for Aarhus, og motorvej E45 løber gennem kommunen ved Hadsten og Hinnerup. Mange borgere pendler til Aarhus, og byerne har vokset sig store med nye boligområder. Hammel og Ulstrup ligger i et mere landligt område mod vest med landeveje og Gudenådalen. Byudviklingen giver mange anlægsarbejder med nye veje, kloakker og ledninger, og fjernvarme og fiber er hyppige gravearbejder. På landevejene mellem byerne skal en skilteplan tage højde for høj hastighed og pendlertrafik."
+  },
+  {
+    "slug": "odder",
+    "name": "Odder Kommune",
+    "short": "Odder",
+    "kode": "0727",
+    "region": "Region Midtjylland",
+    "website": "https://www.odder.dk/",
+    "towns": [
+      "Odder",
+      "Hou",
+      "Saksild",
+      "Hundslund",
+      "Gylling"
+    ],
+    "intro": "Odder Kommune ligger syd for Aarhus ud mod Kattegat og omfatter øen Tunø. Letbanen forbinder Odder med Aarhus, og fra Hou sejler færger til Tunø og Samsø. Kommunen har en stor andel landbrugsland og en kyst med sommerhuse og strande, der giver sommertrafik. Odder by er vokset med nye boligområder for pendlere til Aarhus. Vejarbejder omfatter ledningsarbejde og byudvikling i Odder og vedligehold af landeveje. Ved arbejde nær letbanens overkørsler skal skilteplanen afstemmes med letbanens drift."
+  },
+  {
+    "slug": "randers",
+    "name": "Randers Kommune",
+    "short": "Randers",
+    "kode": "0730",
+    "region": "Region Midtjylland",
+    "website": "https://www.randers.dk/",
+    "towns": [
+      "Randers",
+      "Langå",
+      "Assentoft",
+      "Spentrup",
+      "Havndal",
+      "Harridslev"
+    ],
+    "intro": "Randers ligger ved Gudenåens udløb i Randers Fjord og er en af Jyllands største byer. Motorvej E45 passerer vest for byen, og en motorvej fører videre mod Djursland. Byen har et stort centrum, erhvervshavn og en lang ådal, hvor klimatilpasning mod oversvømmelser er et vigtigt emne. Oplandet med Langå, Spentrup og Havndal er præget af landbrug og landeveje. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Randers samt vedligehold af landeveje, hvor landbrugstrafik og pendlere skal kunne passere."
+  },
+  {
+    "slug": "silkeborg",
+    "name": "Silkeborg Kommune",
+    "short": "Silkeborg",
+    "kode": "0740",
+    "region": "Region Midtjylland",
+    "website": "https://www.silkeborg.dk/",
+    "towns": [
+      "Silkeborg",
+      "Kjellerup",
+      "Them",
+      "Gjern",
+      "Virklund",
+      "Sejs-Svejbæk"
+    ],
+    "intro": "Silkeborg Kommune ligger midt i Søhøjlandet med Gudenåen, søer og store skove. Motorvejen mellem Aarhus og Herning er ført gennem Silkeborg i en nedgravet strækning, og byen er en stor handels- og erhvervsby. Uden for byen ligger Kjellerup, Them og en række mindre byer med veje gennem kuperet terræn. Turister og friluftsliv giver mere trafik om sommeren. Vejarbejder omfatter ledningsarbejde og fjernvarme i Silkeborg og vedligehold af bakkede landeveje langs søerne, hvor begrænset oversigt er en vigtig del af afmærkningen."
+  },
+  {
+    "slug": "samsoe",
+    "name": "Samsø Kommune",
+    "short": "Samsø",
+    "kode": "0741",
+    "region": "Region Midtjylland",
+    "website": "https://www.samsoe.dk/",
+    "towns": [
+      "Tranebjerg",
+      "Ballen",
+      "Nordby",
+      "Onsbjerg",
+      "Kolby Kås"
+    ],
+    "intro": "Samsø Kommune er en ø i Kattegat med færgeforbindelser til Hou og Kalundborg. Øen er kendt for sin satsning på vedvarende energi og for sine kartofler og jordbær. Vejnettet består af landeveje mellem de små landsbyer og havnene, og om sommeren kommer mange turister, cyklister og sejlere. Tranebjerg er øens største by. Vejarbejder handler om ledninger, vand, kloak og vejvedligehold, og fordi materiel og afmærkning skal sejles til øen, kræver selv mindre arbejder god planlægning."
+  },
+  {
+    "slug": "skanderborg",
+    "name": "Skanderborg Kommune",
+    "short": "Skanderborg",
+    "kode": "0746",
+    "region": "Region Midtjylland",
+    "website": "https://www.skanderborg.dk/",
+    "towns": [
+      "Skanderborg",
+      "Ry",
+      "Galten",
+      "Hørning",
+      "Stilling",
+      "Skovby"
+    ],
+    "intro": "Skanderborg Kommune ligger i Østjylland mellem Aarhus og Søhøjlandet. Motorvej E45 og jernbanen gennem Skanderborg giver mange pendlere til Aarhus, og byerne Hørning, Galten og Stilling er vokset kraftigt. Kommunen har mange søer og skove, og Smukfest i Dyrehaven giver hvert år en markant trafikspids. Vejarbejder omfatter byudvikling, nye veje og ledninger i de voksende byer og vedligehold af landeveje i det kuperede landskab, hvor sving og bakker begrænser oversigten."
+  },
+  {
+    "slug": "aarhus",
+    "name": "Aarhus Kommune",
+    "short": "Aarhus",
+    "kode": "0751",
+    "region": "Region Midtjylland",
+    "website": "https://www.aarhus.dk/",
+    "towns": [
+      "Aarhus",
+      "Viby J",
+      "Brabrand",
+      "Lystrup",
+      "Tilst",
+      "Hjortshøj"
+    ],
+    "intro": "Aarhus er Danmarks næststørste by, og vejarbejde her foregår ofte midt i tæt trafik. Letbanen kører gennem byen, Ringgaden og Ring 2 bærer store trafikmængder, og havnen er både erhvervshavn og nyt byområde på Aarhus Ø. Motorvej E45 løber vest om byen. Der er mange cyklister og busser, og byen vokser med nye boligområder. Kommunen beder om en afmærkningsplan sammen med ansøgningen om gravetilladelse, og arbejde på det kritiske vejnet kræver dialog med en trafikkoordinator, før der søges."
+  },
+  {
+    "slug": "ikast-brande",
+    "name": "Ikast-Brande Kommune",
+    "short": "Ikast-Brande",
+    "kode": "0756",
+    "region": "Region Midtjylland",
+    "website": "https://www.ikast-brande.dk/",
+    "towns": [
+      "Ikast",
+      "Brande",
+      "Bording",
+      "Nørre Snede",
+      "Engesvang"
+    ],
+    "intro": "Ikast-Brande Kommune ligger midt i Jylland med store hede- og plantageområder og en lang tekstil- og industrihistorie. Motorvejen mellem Herning og Vejle passerer Brande, og motorvejen mod Aarhus går forbi Ikast. Kommunen har store erhvervsområder, der giver lastbiltrafik, og mindre byer som Bording, Engesvang og Nørre Snede. Vejarbejder omfatter ledningsarbejde og fjernvarme i Ikast og Brande, arbejde i erhvervsområderne og vedligehold af lange landevejsstrækninger med høj hastighed. På de lige veje gennem plantagerne kører mange hurtigt, så forvarslingen skal være tydelig."
+  },
+  {
+    "slug": "ringkoebing-skjern",
+    "name": "Ringkøbing-Skjern Kommune",
+    "short": "Ringkøbing-Skjern",
+    "kode": "0760",
+    "region": "Region Midtjylland",
+    "website": "https://www.rksk.dk/",
+    "towns": [
+      "Ringkøbing",
+      "Skjern",
+      "Hvide Sande",
+      "Tarm",
+      "Videbæk",
+      "Søndervig"
+    ],
+    "intro": "Ringkøbing-Skjern er Danmarks største kommune målt på areal og ligger omkring Ringkøbing Fjord ved Vesterhavet. Hvide Sande ligger på den smalle landtange mellem fjord og hav, og Søndervig og kysten tiltrækker et stort antal sommerturister. Indlandet er præget af landbrug, plantager og Skjern Å. Vejnettet består af lange landeveje med høj hastighed og veje i sommerhusområder. Vejarbejder omfatter ledninger, kloak og vejvedligehold, og arbejde langs kysten planlægges ofte uden om højsæsonen."
+  },
+  {
+    "slug": "hedensted",
+    "name": "Hedensted Kommune",
+    "short": "Hedensted",
+    "kode": "0766",
+    "region": "Region Midtjylland",
+    "website": "https://www.hedensted.dk/",
+    "towns": [
+      "Hedensted",
+      "Juelsminde",
+      "Tørring",
+      "Løsning",
+      "Uldum",
+      "Daugård"
+    ],
+    "intro": "Hedensted Kommune ligger mellem Vejle og Horsens, og motorvej E45 løber gennem kommunen ved Hedensted og Løsning. Juelsminde ligger ved Vejle Fjord og Kattegat med havn og sommerhusområder, mens Tørring og Uldum ligger i Gudenådalen mod vest. Kommunen har mange erhvervsvirksomheder langs motorvejen og et stort landbrugsland. Vejarbejder omfatter ledningsarbejde og byudvikling i de voksende byer langs motorvejen og vedligehold af landeveje, hvor tung trafik og landbrugskøretøjer skal kunne komme forbi."
+  },
+  {
+    "slug": "morsoe",
+    "name": "Morsø Kommune",
+    "short": "Morsø",
+    "kode": "0773",
+    "region": "Region Nordjylland",
+    "website": "https://www.morsoe.dk/",
+    "towns": [
+      "Nykøbing Mors",
+      "Erslev",
+      "Karby",
+      "Sejerslev",
+      "Øster Assels"
+    ],
+    "intro": "Morsø Kommune dækker øen Mors i Limfjorden. Sallingsundbroen forbinder øen med Salling, og Vilsundbroen fører trafikken til Thy. Nykøbing Mors er øens eneste større by med havn og handel, og resten af øen består af landbrugsland, små landsbyer og kystskrænter som Hanklit. Vejnettet er domineret af landeveje. Vejarbejder handler om ledninger, kloak, fiber og vejvedligehold. Fordi broerne er de eneste faste forbindelser, skal arbejde på hovedvejene planlægges, så trafikken til og fra øen ikke stopper."
+  },
+  {
+    "slug": "skive",
+    "name": "Skive Kommune",
+    "short": "Skive",
+    "kode": "0779",
+    "region": "Region Midtjylland",
+    "website": "https://www.skive.dk/",
+    "towns": [
+      "Skive",
+      "Balling",
+      "Roslev",
+      "Durup",
+      "Glyngøre",
+      "Jebjerg"
+    ],
+    "intro": "Skive Kommune ligger ved Limfjorden og omfatter Salling og Fur. Skive by ligger for enden af Skive Fjord, og Sallingsundbroen ved Glyngøre forbinder kommunen med Mors. Til Fur sejler en kort færgeoverfart. Store dele af kommunen er landbrugsland med landeveje og små byer. Skive har en erhvervshavn og flere industrivirksomheder. Vejarbejder omfatter ledningsarbejde, fjernvarme og klimatilpasning i Skive og vedligehold af landeveje i Salling, hvor høj hastighed og landbrugstrafik skal indgå i afmærkningen."
+  },
+  {
+    "slug": "thisted",
+    "name": "Thisted Kommune",
+    "short": "Thisted",
+    "kode": "0787",
+    "region": "Region Nordjylland",
+    "website": "https://www.thisted.dk/",
+    "towns": [
+      "Thisted",
+      "Hanstholm",
+      "Hurup",
+      "Snedsted",
+      "Vestervig",
+      "Klitmøller"
+    ],
+    "intro": "Thisted Kommune omfatter Thy og Hannæs og ligger mellem Vesterhavet og Limfjorden. Nationalpark Thy strækker sig langs kysten, og Klitmøller er kendt blandt surfere. Hanstholm har en af landets store fiskerihavne, og fra Agger sejler en færge over Thyborøn Kanal. Vejnettet består af landeveje gennem et åbent og blæsende landskab. Vejarbejder omfatter ledninger, kloak og fiber i byerne og vedligehold af landeveje, hvor tung trafik til havnen og sommerturister præger trafikken."
+  },
+  {
+    "slug": "viborg",
+    "name": "Viborg Kommune",
+    "short": "Viborg",
+    "kode": "0791",
+    "region": "Region Midtjylland",
+    "website": "https://www.viborg.dk/",
+    "towns": [
+      "Viborg",
+      "Bjerringbro",
+      "Stoholm",
+      "Karup",
+      "Møldrup",
+      "Ørum"
+    ],
+    "intro": "Viborg Kommune er en af landets største målt på areal og ligger midt i Jylland. Viborg er en gammel domkirkeby ved søerne, og flere hovedveje mødes her. Ved Karup ligger flyvestationen og den civile lufthavn. Kommunen har mange mindre byer og et stort landbrugsland med lange landeveje. Vejarbejder omfatter ledningsarbejde, fjernvarme og byudvikling i Viborg og Bjerringbro samt vedligehold af landeveje. Viborgs gamle bykerne med stejle, smalle gader kræver ekstra omhu, når der skal afspærres."
+  },
+  {
+    "slug": "broenderslev",
+    "name": "Brønderslev Kommune",
+    "short": "Brønderslev",
+    "kode": "0810",
+    "region": "Region Nordjylland",
+    "website": "https://www.bronderslev.dk/",
+    "towns": [
+      "Brønderslev",
+      "Dronninglund",
+      "Hjallerup",
+      "Asaa",
+      "Flauenskjold"
+    ],
+    "intro": "Brønderslev Kommune ligger i Vendsyssel nord for Aalborg. Motorvejen mod Hirtshals løber gennem kommunen ved Brønderslev og bærer både pendlere og lastbiler til færgehavnen. Dronninglund og Hjallerup ligger mod øst, og Asaa ligger ved Kattegat. Kommunen er præget af landbrug, mindre byer og landeveje. Hjallerup Marked giver hvert år en stor trafikbelastning. Vejarbejder omfatter ledningsarbejde og fjernvarme i byerne, fiber i landdistrikterne og vedligehold af landeveje med høj hastighed. Ved arbejde nær motorvejens tilslutninger skal skilteplanen tage højde for de mange lastbiler mod Hirtshals."
+  },
+  {
+    "slug": "frederikshavn",
+    "name": "Frederikshavn Kommune",
+    "short": "Frederikshavn",
+    "kode": "0813",
+    "region": "Region Nordjylland",
+    "website": "https://www.frederikshavn.dk/",
+    "towns": [
+      "Frederikshavn",
+      "Skagen",
+      "Sæby",
+      "Ålbæk",
+      "Strandby"
+    ],
+    "intro": "Frederikshavn Kommune ligger i den nordøstlige del af Vendsyssel og omfatter Skagen, Sæby og øerne Hirsholmene. Motorvej E45 ender i Frederikshavn, hvor færgerne sejler til Göteborg, Oslo og Læsø. Skagen er et af landets mest besøgte turistmål, og vejen dertil er travl om sommeren. Kommunen har både havnetrafik, tunge transporter og sommerhusområder langs Kattegat. Vejarbejder omfatter ledningsarbejde i byerne, arbejder ved havnene og vedligehold af landeveje, hvor sommerens turisttrafik ofte bestemmer tidspunktet."
+  },
+  {
+    "slug": "vesthimmerland",
+    "name": "Vesthimmerlands Kommune",
+    "short": "Vesthimmerland",
+    "kode": "0820",
+    "region": "Region Nordjylland",
+    "website": "https://www.vesthimmerland.dk/",
+    "towns": [
+      "Aars",
+      "Farsø",
+      "Løgstør",
+      "Aalestrup",
+      "Ranum"
+    ],
+    "intro": "Vesthimmerlands Kommune ligger i det vestlige Himmerland ud mod Limfjorden. Aars er kommunens største by, og Løgstør ligger ved fjorden med Aggersundbroen mod Vendsyssel. Kommunen er præget af landbrug, mindre byer og et stort net af landeveje, og Himmerland Golf & Spa Resort ved Farsø trækker besøgende. Vejarbejder omfatter ledningsarbejde og fjernvarme i byerne, fiber i landdistrikterne og vedligehold af landeveje. På de lange strækninger med høj hastighed skal tavlerne stå i god afstand fra arbejdsstedet."
+  },
+  {
+    "slug": "laesoe",
+    "name": "Læsø Kommune",
+    "short": "Læsø",
+    "kode": "0825",
+    "region": "Region Nordjylland",
+    "website": "https://www.laesoe.dk/",
+    "towns": [
+      "Byrum",
+      "Vesterø Havn",
+      "Østerby Havn"
+    ],
+    "intro": "Læsø Kommune er en ø i Kattegat og en af landets mindste kommuner målt på indbyggere. Al trafik til øen går med færge fra Frederikshavn til Vesterø Havn. Vejnettet består af få landeveje mellem Vesterø Havn, Byrum og Østerby Havn samt smalle veje gennem et fladt landskab med strandenge og klitplantager. Om sommeren kommer mange turister og cyklister. Vejarbejder handler om ledninger, vand og vejvedligehold, og fordi materiel skal med færgen, skal afmærkningen planlægges grundigt på forhånd."
+  },
+  {
+    "slug": "rebild",
+    "name": "Rebild Kommune",
+    "short": "Rebild",
+    "kode": "0840",
+    "region": "Region Nordjylland",
+    "website": "https://www.rebild.dk/",
+    "towns": [
+      "Støvring",
+      "Skørping",
+      "Terndrup",
+      "Haverslev",
+      "Suldrup",
+      "Ravnkilde"
+    ],
+    "intro": "Rebild Kommune ligger syd for Aalborg og rummer Rold Skov og Rebild Bakker, et af landets største skovområder. Motorvej E45 og jernbanen løber gennem Støvring, der er vokset som pendlerby til Aalborg. Skørping og Terndrup ligger i det kuperede skovlandskab, hvor vejene er snoede og oversigten mange steder begrænset. Rebildfesten og friluftslivet giver ekstra trafik. Vejarbejder omfatter byudvikling og ledningsarbejde i Støvring, fjernvarme og fiber i de mindre byer og vedligehold af veje gennem skov og bakker."
+  },
+  {
+    "slug": "mariagerfjord",
+    "name": "Mariagerfjord Kommune",
+    "short": "Mariagerfjord",
+    "kode": "0846",
+    "region": "Region Nordjylland",
+    "website": "https://www.mariagerfjord.dk/",
+    "towns": [
+      "Hobro",
+      "Hadsund",
+      "Arden",
+      "Mariager",
+      "Assens"
+    ],
+    "intro": "Mariagerfjord Kommune ligger omkring Mariager Fjord i det østlige Himmerland. Hobro ligger for enden af fjorden ved motorvej E45, og Hadsund har en bro over fjorden. Mariager er en lille, velbevaret købstad med brolagte gader, og Arden ligger ved jernbanen mod Aalborg. Kommunen har landbrugsland, skove og en kuperet fjordkyst. Vejarbejder omfatter ledningsarbejde og fjernvarme i byerne og vedligehold af landeveje, hvor bakker og sving langs fjorden kræver gennemtænkt tavleplacering."
+  },
+  {
+    "slug": "jammerbugt",
+    "name": "Jammerbugt Kommune",
+    "short": "Jammerbugt",
+    "kode": "0849",
+    "region": "Region Nordjylland",
+    "website": "https://www.jammerbugt.dk/",
+    "towns": [
+      "Aabybro",
+      "Fjerritslev",
+      "Pandrup",
+      "Brovst",
+      "Blokhus",
+      "Hune"
+    ],
+    "intro": "Jammerbugt Kommune ligger i Nordjylland mellem Limfjorden og Jammerbugten. Kysten med Blokhus, Rødhus og Slettestrand har store sommerhusområder, og på dele af stranden ved Blokhus må man køre i bil. Om sommeren øges trafikken markant. Aabybro, Pandrup og Brovst er pendlerbyer for Aalborg, og Fårup Sommerland trækker mange besøgende. Vejnettet består især af landeveje. Vejarbejder omfatter ledningsarbejde i byerne, vand og kloak i sommerhusområderne og vedligehold af landeveje, ofte planlagt uden for højsæsonen."
+  },
+  {
+    "slug": "aalborg",
+    "name": "Aalborg Kommune",
+    "short": "Aalborg",
+    "kode": "0851",
+    "region": "Region Nordjylland",
+    "website": "https://www.aalborg.dk/",
+    "towns": [
+      "Aalborg",
+      "Nørresundby",
+      "Svenstrup",
+      "Nibe",
+      "Vadum",
+      "Storvorde"
+    ],
+    "intro": "Aalborg er Nordjyllands største by og ligger på begge sider af Limfjorden. Limfjordstunnelen på motorvej E45 og Limfjordsbroen forbinder Aalborg og Nørresundby, og trafikken over fjorden er tæt i myldretiden. Kommunen har lufthavn, universitet, havn og et nyt universitetshospital, og byen vokser med nye boligområder. Bymidten har smalle gader og mange cyklister og busser. Vejarbejder spænder fra ledningsarbejde, fjernvarme og byudvikling i Aalborg til vedligehold af landeveje i oplandet omkring Nibe og Storvorde."
+  },
+  {
+    "slug": "hjoerring",
+    "name": "Hjørring Kommune",
+    "short": "Hjørring",
+    "kode": "0860",
+    "region": "Region Nordjylland",
+    "website": "https://www.hjoerring.dk/",
+    "towns": [
+      "Hjørring",
+      "Hirtshals",
+      "Sindal",
+      "Løkken",
+      "Vrå",
+      "Tårs"
+    ],
+    "intro": "Hjørring Kommune ligger i det nordlige Vendsyssel ud mod Skagerrak og Vesterhavet. Hirtshals Havn har færgeruter til Norge, og motorvejen mod havnen bærer mange lastbiler og turister. Løkken og Lønstrup er populære badebyer med kraftig sommertrafik, mens Hjørring er kommunens handelsby. Resten af kommunen er landbrugsland med landeveje og mindre byer. Vejarbejder omfatter ledningsarbejde og fjernvarme i byerne, arbejde ved havnen og vedligehold af landeveje, hvor tung trafik og turister mødes."
+  }
+]

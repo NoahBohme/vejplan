@@ -21,7 +21,7 @@
     <div class="article-grid">
       <article>
         <h1 style="font-size:var(--step-3)">{{ g.h1 }}</h1>
-        <p class="meta">Opdateret {{ g.updated }}. Læsetid ca. {{ (g.words / 200)|round|int }} min.</p>
+        <p class="meta">Opdateret {{ g.updated.strftime("%-d.%-m.%Y") if g.updated.strftime is defined else g.updated }}. Læsetid ca. {{ (g.words / 200)|round|int }} min.</p>
         {% if g.summary %}<div class="tldr"><p>{{ g.summary }}</p></div>{% endif %}
         <div class="prose">{{ g.html|safe }}</div>
         {% if g.faq %}<h2 style="font-size:var(--step-2);margin-top:3rem">Ofte stillede spørgsmål</h2>{{ faq_block(g.faq) }}{% endif %}
