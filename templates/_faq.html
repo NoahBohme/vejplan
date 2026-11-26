@@ -1,0 +1,10 @@
+{% macro faq_block(items) %}
+<div class="faq">
+  {% for f in items %}
+  <details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+  {% endfor %}
+</div>
+{% endmacro %}
+{% macro faq_ld(items) %}
+{% if items %}<script type="application/ld+json">{{ faq_jsonld(items)|safe }}</script>{% endif %}
+{% endmacro %}

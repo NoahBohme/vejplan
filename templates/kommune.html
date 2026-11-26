@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% set what = "Gravetilladelse" if kind == "gravetilladelse" else "Rådighedstilladelse" %}
+{% block title %}{{ what }} i {{ k.short }} – ansøgning og skilteplan | {{ BRAND }}{% endblock %}
+{% block description %}Sådan søger du {{ what|lower }} hos {{ k.name }}: hvad ansøgningen skal indeholde, hvor du søger, og hvordan du laver den skilteplan, kommunen kræver.{% endblock %}
+{% block jsonld %}
+<script type="application/ld+json">{{ json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Forside","item":SITE_URL ~ "/"},
+ {"@type":"ListItem","position":2,"name":what,"item":SITE_URL ~ "/" ~ kind},
+ {"@type":"ListItem","position":3,"name":k.short,"item":SITE_URL ~ "/" ~ kind ~ "/" ~ k.slug}]}, ensure_ascii=False)|safe }}</script>
+{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Brødkrummer"><a href="/">Forside</a> / <a href="/{{ kind }}">{{ what }}</a></nav>
+    <div class="article-grid">
+      <article class="prose">
+        <h1 style="font-size:var(--step-3)">{{ what }} i {{ k.short }}</h1>
+        <p class="lede">{{ k.intro }}</p>
+        {% if kind == "gravetilladelse" %}
+        <h2>Hvornår skal du have gravetilladelse?</h2>
+        <p>Du skal have gravetilladelse, før du graver i eller under en offentlig vej, et fortov, en cykelsti eller rabatten i {{ k.name }}. Det gælder også mindre opgravninger som stikledninger, fiber og brøndarbejde. Er vejen en statsvej, er det Vejdirektoratet og ikke kommunen, der er vejmyndighed.</p>
+        <h2>Sådan søger du</h2>
+        <ol>
+          <li>Indhent ledningsoplysninger via LER, så du kender ledningerne i området.</li>
+          <li>Lav en skilteplan, der viser afmærkningen af arbejdsstedet.</li>
+          <li>Søg gravetilladelse digitalt via vejman.dk, hvor {{ k.short }} modtager ansøgninger som vejmyndighed.</li>
+          <li>Vent på godkendelse, og stil afmærkningen op som godkendt, før arbejdet starter.</li>
+          <li>Meld arbejdet afsluttet, når vejen er retableret.</li>
+        </ol>
+        {% else %}
+        <h2>Hvornår skal du have rådighedstilladelse?</h2>
+        <p>Når du bruger vejarealet til andet end færdsel, fx til stillads, container, skurvogn, lift, kran eller oplag af materialer, skal du have rådighedstilladelse fra {{ k.name }}. Det gælder både kørebane, fortov og parkeringspladser.</p>
+        <h2>Sådan søger du</h2>
+        <ol>
+          <li>Find ud af præcis hvor meget vejareal du skal bruge, og i hvor lang tid.</li>
+          <li>Lav en skilteplan, der viser opstillingen og afmærkningen, og hvordan fodgængere kommer forbi.</li>
+          <li>Søg rådighedstilladelse digitalt via vejman.dk.</li>
+          <li>Stil afmærkningen op som godkendt, og fjern alt, når tilladelsen udløber.</li>
+        </ol>
+        {% endif %}
+        <h2>Skilteplanen</h2>
+        <p>Skilteplanen viser, hvor tavler, kegler og afspærring står, og hvordan trafikken kommer forbi. Den skal følge vejreglerne for afmærkning af vejarbejder. I {{ BRAND }} søger du adressen i {{ k.short }}, vælger en standardplan og henter planen som PDF til ansøgningen.</p>
+        <p><a class="btn red" href="/opret">Lav skilteplanen gratis</a></p>
+        <h2>Kontakt {{ k.name }}</h2>
+        <p>Har du spørgsmål til en konkret sag, så kontakt kommunens vejafdeling via <a href="{{ k.website }}" rel="nofollow noopener">{{ k.website|replace("https://","")|replace("www.","") }}</a>. Kommunen kan stille særlige krav, fx om arbejdstider eller afmærkning nær skoler.</p>
+      </article>
+      <aside class="side">
+        <h2>{{ k.region }}</h2>
+        <ol style="list-style:none;padding:0">{% for n in neighbours %}<li><a href="/{{ kind }}/{{ n.slug }}">{{ what }} {{ n.short }}</a></li>{% endfor %}</ol>
+        <h2>Se også</h2>
+        <ol style="list-style:none;padding:0">
+          <li><a href="/{{ 'raadighedstilladelse' if kind == 'gravetilladelse' else 'gravetilladelse' }}/{{ k.slug }}">{{ 'Rådighedstilladelse' if kind == 'gravetilladelse' else 'Gravetilladelse' }} i {{ k.short }}</a></li>
+          <li><a href="/guides/skilteplan">Hvad er en skilteplan?</a></li>
+          <li><a href="/standardplaner">Standard skilteplaner</a></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+{% endblock %}

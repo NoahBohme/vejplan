@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% from "_plan.html" import plan_svg %}
+{% from "_faq.html" import faq_block, faq_ld %}
+{% block title %}Skilteplan online – skilteplaner til vejarbejde fra {{ kr(PLANS[-1].first) }}/år | {{ BRAND }}{% endblock %}
+{% block description %}Lav skilteplaner og afmærkningsplaner til vejarbejde direkte i browseren. Officielle danske tavler, standardplaner og PDF-eksport. Fra {{ kr(PLANS[-1].first) }}/år. Prøv gratis.{% endblock %}
+{% block canonical %}/{% endblock %}
+{% block jsonld %}
+<script type="application/ld+json">{{ software_jsonld()|safe }}</script>
+{{ faq_ld(faq) }}
+{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Skilteplaner til vejarbejde, tegnet på ti minutter</h1>
+      <p class="lede">Søg adressen, træk de officielle tavler ind på kortet og hent planen som PDF til vejmyndigheden. Alt foregår i browseren.</p>
+      <div class="actions">
+        <a class="btn red" href="/opret">Prøv gratis i {{ TRIAL_DAYS }} dage</a>
+        <a class="btn ghost" href="/proev">Åbn tegneprogrammet</a>
+      </div>
+      <p class="fine">Fra {{ kr(PLANS[-1].first) }} om året ex. moms. Ingen kreditkort for at prøve.</p>
+    </div>
+    {% set p = plans_std[0] %}
+    <figure class="sheet" style="margin:0">
+      {{ plan_svg(p) }}
+      <figcaption class="tblock">
+        <div><b>{{ p.title }}</b><span>Standardplan, {{ p.speed }}</span></div>
+        <div><b>Plan 1/1</b><span>Ikke målfast</span></div>
+        <div><b>{{ BRAND }}</b><span>Tegnet i browseren</span></div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="compare">
+  <div class="wrap">
+    <h2>Det samme værktøj til halv pris</h2>
+    <p style="color:#C9CED1;max-width:56ch">Dedikerede skilteplanprogrammer koster typisk omkring {{ kr(COMPETITOR_PRICE) }} om året for den første bruger. Hos {{ BRAND }} betaler du det halve, og support er med i prisen.</p>
+    <div class="grid">
+      <div><span class="muted">Typisk skilteplanprogram</span><span class="big"><s>{{ kr(COMPETITOR_PRICE) }}</s></span><span class="muted">pr. år, første bruger</span></div>
+      <div><span class="muted">{{ BRAND }}, 1 år</span><span class="big" style="color:var(--yellow)">{{ kr(PLANS[0].first) }}</span><span class="muted">pr. år, første bruger</span></div>
+      <div><span class="muted">{{ BRAND }}, 3 år</span><span class="big">{{ kr(PLANS[-1].first) }}</span><span class="muted">pr. år. Ekstra brugere {{ kr(PLANS[-1].extra) }}</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Fra adresse til godkendelsesklar plan</h2>
+    <ol class="steps">
+      <li><h3>Find stedet</h3><p>Søg på adressen og vælg mellem vejkort og luftfoto som baggrund.</p></li>
+      <li><h3>Vælg et udgangspunkt</h3><p>Start fra en standardplan, fx indsnævring eller vejlukning, eller tegn fra bunden.</p></li>
+      <li><h3>Placér afmærkningen</h3><p>Træk tavler, kegler, bomme og arbejdsområde ind. Mål afstande direkte på kortet.</p></li>
+      <li><h3>Send planen</h3><p>Hent PDF eller PNG med tegningshoved, nordpil og målestok, klar til ansøgningen.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section style="background:var(--sheet);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)">
+  <div class="wrap split">
+    <div>
+      <h2>Bygget til folk, der står ude på vejen</h2>
+      <p class="lede">Formanden skal have en plan, der er til at læse for kommunen og til at stille op efter. Derfor er {{ BRAND }} lavet til at blive brugt uden kursus.</p>
+      <p><a class="btn ghost" href="/funktioner">Se alle funktioner</a></p>
+    </div>
+    <ul class="ticks">
+      <li>Officielle danske færdselstavler fra bekendtgørelsen om vejafmærkning</li>
+      <li>Kegler, afspærringsbomme, advarselslamper og arbejdsområder</li>
+      <li>Afstandsmåling direkte på kortet</li>
+      <li>Vejkort og luftfoto som baggrund</li>
+      <li>Standardplaner til de mest almindelige vejarbejder</li>
+      <li>PDF og PNG med tegningshoved, nordpil og målestok</li>
+      <li>Gem, kopiér og genbrug planer fra tidligere sager</li>
+      <li>Support pr. mail og telefon uden ekstra betaling</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Standardplaner, du kan starte fra</h2>
+    <p class="lede">De mest almindelige situationer er tegnet på forhånd. Vælg en, placér den på adressen, og tilpas den.</p>
+    <div class="plans-list">
+      {% for p in plans_std %}
+      <a href="/standardplaner/{{ p.slug }}">
+        <div class="sheet">{{ plan_svg(p) }}</div>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.summary }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% if featured %}
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Guides til vejarbejde</h2>
+    <ul class="links-cols">
+      {% for g in featured %}<li><a href="/guides/{{ g.slug }}">{{ g.h1 }}</a></li>{% endfor %}
+      <li><a href="/gravetilladelse">Gravetilladelse i din kommune</a></li>
+      <li><a href="/guides">Alle guides</a></li>
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+{% if faq %}
+<section style="padding-top:0">
+  <div class="wrap split">
+    <h2>Spørgsmål vi ofte får</h2>
+    {{ faq_block(faq) }}
+  </div>
+</section>
+{% endif %}
+{% include "_cta.html" %}
+{% endblock %}

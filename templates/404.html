@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Siden findes ikke | {{ BRAND }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<section><div class="wrap narrow">
+  <h1>Vejen er spærret her</h1>
+  <p class="lede">Siden findes ikke, eller den er flyttet. Prøv forsiden eller guiderne.</p>
+  <p><a class="btn" href="/">Til forsiden</a> <a class="btn ghost" href="/guides">Se guides</a></p>
+</div></section>
+{% endblock %}

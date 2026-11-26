@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Funktioner – tegn skilteplaner med officielle tavler | {{ BRAND }}{% endblock %}
+{% block description %}Se hvad du kan i {{ BRAND }}: {{ nsigns }} officielle danske færdselstavler, kegler, afspærring, afstandsmåling, luftfoto, standardplaner og PDF med tegningshoved.{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <h1>Alt hvad en skilteplan skal indeholde</h1>
+    <p class="lede">{{ BRAND }} er lavet til én opgave: at tegne tydelige planer for afmærkning af vejarbejde, hurtigt og korrekt.</p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <h2>Kortet</h2>
+      <p>Søg på en adresse og zoom ind til det enkelte fortov. Skift mellem vejkort, når planen skal være let at læse, og luftfoto, når du skal se kantsten, indkørsler og træer.</p>
+      <h2 style="margin-top:2rem">Tavler og materiel</h2>
+      <p>Tavlerne er de officielle danske færdselstavler, grupperet som i bekendtgørelsen: fareskilte, vigepligt, forbud, påbud, oplysning, afmærkning og undertavler. Søg på kode eller navn, fx "A31" eller "indsnævring". Kegler, bomme, lamper og arbejdsområder tegnes som linjer og flader på kortet.</p>
+      <h2 style="margin-top:2rem">Mål og tekst</h2>
+      <p>Mål afstanden fra varseltavle til arbejdssted direkte på kortet, og skriv noter som gangpassagens bredde eller arbejdstid.</p>
+      <h2 style="margin-top:2rem">Eksport</h2>
+      <p>Planen hentes som PDF i A4 eller A3, eller som PNG. Tegningshovedet indeholder projekt, adresse, firma, dato og tegner, og nordpil og målestok kommer med automatisk.</p>
+    </div>
+    <ul class="ticks">
+      <li>{{ nsigns }} officielle tavler med søgning</li>
+      <li>Rotér og skalér tavler</li>
+      <li>Kegler, bomme og arbejdsområder</li>
+      <li>Advarselslamper</li>
+      <li>Afstandsmåling i meter</li>
+      <li>Tekstfelter på kortet</li>
+      <li>Fortryd og annuller fortryd</li>
+      <li>Standardplaner, der roteres til vejens retning</li>
+      <li>Automatisk gem</li>
+      <li>Kopiér tidligere planer</li>
+      <li>PDF (A4/A3) og PNG</li>
+    </ul>
+  </div>
+</section>
+{% if cats %}
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Tavlebiblioteket</h2>
+    {% for name, items in cats.items() %}
+      <h3 style="margin-top:2rem">{{ name }}</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:.9rem">
+        {% for s in items %}<img src="/static/signs/{{ s.file }}" alt="{{ s.code }} {{ s.name }}" title="{{ s.code }} {{ s.name }}" width="46" height="46" loading="lazy" style="object-fit:contain">{% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% include "_cta.html" %}
+{% endblock %}

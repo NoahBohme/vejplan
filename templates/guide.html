@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "_faq.html" import faq_block, faq_ld %}
+{% block title %}{{ g.title }}{% endblock %}
+{% block description %}{{ g.description }}{% endblock %}
+{% block jsonld %}
+<script type="application/ld+json">{{ json.dumps({
+ "@context":"https://schema.org","@type":"Article","headline":g.h1,"description":g.description,
+ "dateModified":g.updated|string,"inLanguage":"da","mainEntityOfPage":SITE_URL ~ "/guides/" ~ g.slug,
+ "author":{"@type":"Organization","name":BRAND},"publisher":{"@type":"Organization","name":BRAND}
+}, ensure_ascii=False)|safe }}</script>
+<script type="application/ld+json">{{ json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Forside","item":SITE_URL ~ "/"},
+ {"@type":"ListItem","position":2,"name":"Guides","item":SITE_URL ~ "/guides"},
+ {"@type":"ListItem","position":3,"name":g.h1,"item":SITE_URL ~ "/guides/" ~ g.slug}]}, ensure_ascii=False)|safe }}</script>
+{{ faq_ld(g.faq or []) }}
+{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Brødkrummer"><a href="/">Forside</a> / <a href="/guides">Guides</a></nav>
+    <div class="article-grid">
+      <article>
+        <h1 style="font-size:var(--step-3)">{{ g.h1 }}</h1>
+        <p class="meta">Opdateret {{ g.updated }}. Læsetid ca. {{ (g.words / 200)|round|int }} min.</p>
+        {% if g.summary %}<div class="tldr"><p>{{ g.summary }}</p></div>{% endif %}
+        <div class="prose">{{ g.html|safe }}</div>
+        {% if g.faq %}<h2 style="font-size:var(--step-2);margin-top:3rem">Ofte stillede spørgsmål</h2>{{ faq_block(g.faq) }}{% endif %}
+      </article>
+      <aside class="side">
+        {% if g.toc %}<h2>Indhold</h2><ol>{% for t in g.toc %}<li><a href="#{{ t.id }}">{{ t.name }}</a></li>{% endfor %}</ol>{% endif %}
+        <div class="cta-box">
+          <p style="color:#fff;font-weight:700;margin-bottom:.4rem">Tegn planen i {{ BRAND }}</p>
+          <p>Officielle tavler, standardplaner og PDF til kommunen. Fra {{ kr(PLANS[-1].first) }}/år.</p>
+          <a class="btn red sm" href="/opret">Prøv gratis</a>
+        </div>
+        {% if related %}<h2 style="margin-top:2rem">Læs også</h2><ol style="list-style:none;padding:0">{% for r in related %}<li><a href="/guides/{{ r.slug }}">{{ r.h1 }}</a></li>{% endfor %}</ol>{% endif %}
+      </aside>
+    </div>
+  </div>
+</section>
+{% include "_cta.html" %}
+{% endblock %}

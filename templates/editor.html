@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ p.name }} | {{ BRAND }}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/static/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/vendor/leaflet.css">
+<link rel="stylesheet" href="/static/css/site.css?v={{ v }}">
+<link rel="stylesheet" href="/static/css/editor.css?v={{ v }}">
+</head>
+<body class="ed">
+<header class="ed-top">
+  <a class="logo" href="{{ '/' if demo else '/app' }}" title="{{ 'Til forsiden' if demo else 'Mine planer' }}">{% include "_logo.svg" %}</a>
+  <label class="sr" for="pname">Navn på plan</label>
+  <input id="pname" class="ed-name" type="text" value="{{ p.name }}">
+  <div class="ed-search">
+    <label class="sr" for="addr">Søg adresse</label>
+    <input id="addr" type="search" placeholder="Søg adresse, fx Vesterbrogade 12, København" autocomplete="off" value="{{ p.address or '' }}">
+    <ul id="addr-list" class="ed-suggest" role="listbox" hidden></ul>
+  </div>
+  <div class="ed-group" role="group" aria-label="Baggrundskort">
+    <button type="button" data-base="light" aria-pressed="true">Lys</button>
+    <button type="button" data-base="osm" aria-pressed="false">Vejkort</button>
+    <button type="button" data-base="photo" aria-pressed="false">Luftfoto</button>
+  </div>
+  <div class="ed-group">
+    <button type="button" id="undo" title="Fortryd (Ctrl+Z)" disabled>Fortryd</button>
+    <button type="button" id="redo" title="Annuller fortryd (Ctrl+Y)" disabled>Gentag</button>
+  </div>
+  <span id="status" class="ed-status">{{ "Prøvetilstand: planen gemmes ikke" if demo else "Gemt" }}</span>
+  <button type="button" class="btn red sm" id="export-btn">Hent PDF / PNG</button>
+</header>
+
+<aside class="ed-left">
+  <div class="ed-tools" role="toolbar" aria-label="Værktøjer">
+    <button type="button" data-mode="select" aria-pressed="true" title="Vælg og flyt (V)">Vælg</button>
+    <button type="button" data-mode="cones" title="Kegler: klik punkter, dobbeltklik for at slutte (K)">Kegler</button>
+    <button type="button" data-mode="barrier" title="Afspærringsbom: klik punkter, dobbeltklik for at slutte (B)">Bom</button>
+    <button type="button" data-mode="zone" title="Arbejdsområde: klik hjørner, dobbeltklik for at slutte (A)">Område</button>
+    <button type="button" data-mode="lamp" title="Advarselslampe: klik på kortet (L)">Lampe</button>
+    <button type="button" data-mode="text" title="Tekst: klik på kortet (T)">Tekst</button>
+    <button type="button" data-mode="measure" title="Mål afstand: klik punkter, dobbeltklik for at slutte (M)">Mål</button>
+    <button type="button" id="tpl-btn" title="Indsæt standardplan">Standardplan</button>
+  </div>
+  <div class="ed-signs">
+    <label class="sr" for="sign-q">Søg tavle</label>
+    <input id="sign-q" type="search" placeholder="Søg tavle: kode eller navn">
+    <p class="ed-hint">Træk en tavle ind på kortet, eller klik på den og derefter på kortet.</p>
+    <div id="sign-list"></div>
+  </div>
+</aside>
+
+<div id="map" class="ed-map"></div>
+<div id="mode-hint" class="ed-modehint" hidden></div>
+
+<aside class="ed-right" id="props" hidden></aside>
+
+<dialog id="tpl-dialog" class="ed-dialog">
+  <form method="dialog">
+    <h2>Indsæt standardplan</h2>
+    <p>Vælg en plan. Klik derefter på arbejdsstedet på kortet og så et stykke længere fremme i kørselsretningen, så planen drejes efter vejen.</p>
+    <div class="tpl-list">
+      {% for t in plans_std %}
+      <button type="button" class="tpl" data-slug="{{ t.slug }}"><b>{{ t.title }}</b><span>{{ t.summary }}</span></button>
+      {% endfor %}
+    </div>
+    <div class="ed-dialog-actions"><button class="btn ghost sm" value="cancel">Luk</button></div>
+  </form>
+</dialog>
+
+<dialog id="export-dialog" class="ed-dialog">
+  <form method="dialog" id="export-form">
+    <h2>Hent planen</h2>
+    <p>Det udsnit, du ser på kortet, kommer med. Zoom og flyt kortet, før du henter.</p>
+    <div class="ed-fields">
+      <label>Projekt<input name="project" type="text"></label>
+      <label>Adresse<input name="address" type="text"></label>
+      <label>Firma<input name="company" type="text" value="{{ user.company if user else '' }}"></label>
+      <label>Udarbejdet af<input name="author" type="text" value="{{ user.name if user else '' }}"></label>
+      <label>Telefon<input name="phone" type="text" value="{{ user.phone if user else '' }}"></label>
+      <label>Arbejdsperiode<input name="period" type="text" placeholder="Fx 2.-13. december, kl. 7-16"></label>
+      <label>Tegningsnr.<input name="number" type="text" value="1"></label>
+      <label>Format
+        <select name="format">
+          <option value="pdf-a4">PDF, A4 liggende</option>
+          <option value="pdf-a3">PDF, A3 liggende</option>
+          <option value="png">PNG-billede</option>
+        </select>
+      </label>
+    </div>
+    <div class="ed-dialog-actions">
+      <button class="btn ghost sm" value="cancel" formnovalidate>Annuller</button>
+      <button class="btn red sm" value="ok" id="export-go">Hent fil</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+window.VP = {
+  id: {{ p.id }},
+  demo: {{ "true" if demo else "false" }},
+  brand: {{ BRAND|tojson }},
+  data: {{ p.data|safe }},
+  signs: {{ signs|tojson }},
+  plans: {{ plans_std|tojson }},
+};
+</script>
+<script src="/static/vendor/leaflet.js"></script>
+<script src="/static/vendor/html-to-image.js"></script>
+<script src="/static/vendor/jspdf.umd.min.js"></script>
+<script src="/static/js/editor.js?v={{ v }}"></script>
+</body>
+</html>

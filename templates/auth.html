@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}{{ "Opret gratis konto" if mode == "signup" else "Log ind" }} | {{ BRAND }}{% endblock %}
+{% block description %}{{ "Prøv " ~ BRAND ~ " gratis i " ~ TRIAL_DAYS ~ " dage." if mode == "signup" else "Log ind på " ~ BRAND ~ "." }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<div class="wrap">
+  <form class="form-card" method="post">
+    {% if mode == "signup" %}
+      <h1 style="font-size:var(--step-2)">Prøv {{ BRAND }} gratis</h1>
+      <p style="color:var(--ink-2)">{{ TRIAL_DAYS }} dage med alle funktioner. Ingen kreditkort, og prøven stopper af sig selv.</p>
+    {% else %}
+      <h1 style="font-size:var(--step-2)">Log ind</h1>
+    {% endif %}
+    {% if error %}<div class="error" role="alert">{{ error }}</div>{% endif %}
+    {% if mode == "signup" %}
+      <label for="name">Navn</label><input id="name" name="name" type="text" required autocomplete="name" value="{{ form.name or '' }}">
+      <label for="company">Firma</label><input id="company" name="company" type="text" autocomplete="organization" value="{{ form.company or '' }}">
+      <label for="phone">Telefon</label><input id="phone" name="phone" type="tel" autocomplete="tel" value="{{ form.phone or '' }}">
+    {% endif %}
+    <label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email" value="{{ form.email or '' }}">
+    <label for="password">Adgangskode</label><input id="password" name="password" type="password" required minlength="{{ 8 if mode == 'signup' else 1 }}" autocomplete="{{ 'new-password' if mode == 'signup' else 'current-password' }}">
+    <button class="btn red" type="submit">{{ "Opret konto" if mode == "signup" else "Log ind" }}</button>
+    <p style="margin-top:1.2rem;font-size:var(--step--1)">
+      {% if mode == "signup" %}Har du allerede en konto? <a href="/log-ind">Log ind</a>{% else %}Ny her? <a href="/opret">Opret gratis konto</a>{% endif %}
+    </p>
+  </form>
+</div>
+{% endblock %}

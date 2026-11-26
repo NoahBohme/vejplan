@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_plan.html" import plan_svg %}
+{% block title %}Standard skilteplaner – gratis eksempler til vejarbejde | {{ BRAND }}{% endblock %}
+{% block description %}Standardplaner til de mest almindelige vejarbejder: indsnævring, arbejde i fortov, signalregulering, cykelsti spærret, vejlukning og landevej. Brug dem som skabelon.{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <h1>Standard skilteplaner</h1>
+    <p class="lede">Eksempler på afmærkning ved de mest almindelige vejarbejder. Hver plan kan åbnes i {{ BRAND }} og placeres på din adresse som skabelon.</p>
+    <p class="meta" style="max-width:68ch">Planerne er skematiske eksempler. Afstande, hastigheder og tavler skal altid tilpasses stedet og godkendes af vejmyndigheden efter vejreglerne for afmærkning af vejarbejder.</p>
+    <div class="plans-list">
+      {% for p in plans_std %}
+      <a href="/standardplaner/{{ p.slug }}">
+        <div class="sheet">{{ plan_svg(p) }}</div>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.summary }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include "_cta.html" %}
+{% endblock %}

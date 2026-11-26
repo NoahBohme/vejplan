@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% from "_plan.html" import plan_svg %}
+{% block title %}Skilteplan: {{ p.title }} – eksempel og skabelon | {{ BRAND }}{% endblock %}
+{% block description %}{{ p.summary }} Se eksemplet med tavler, kegler og afstande, og brug det som skabelon til din egen skilteplan.{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Brødkrummer"><a href="/">Forside</a> / <a href="/standardplaner">Standardplaner</a></nav>
+    <h1 style="font-size:var(--step-3)">Skilteplan: {{ p.title }}</h1>
+    <p class="lede">{{ p.summary }}</p>
+    <figure class="sheet" style="margin:2rem 0">
+      {{ plan_svg(p) }}
+      <figcaption class="tblock">
+        <div><b>{{ p.title }}</b><span>Standardplan, {{ p.speed }}</span></div>
+        <div><b>Skematisk</b><span>Ikke målfast</span></div>
+        <div><b>{{ BRAND }}</b><span>{{ SITE_URL|replace("https://","") }}</span></div>
+      </figcaption>
+    </figure>
+    <div class="split">
+      <div class="prose">
+        <h2>Hvornår bruges planen?</h2>
+        <p>{{ p.use }}</p>
+        <h2>Tavler i planen</h2>
+        <ul>
+          {% set seen = [] %}
+          {% for f in p.features if f.t == "sign" and f.code not in seen %}{% set _ = seen.append(f.code) %}
+          <li><b>{{ f.code }}</b> {{ sign_name(f.code) }}</li>
+          {% endfor %}
+        </ul>
+        <h2>Tilpas til stedet</h2>
+        <p>Eksemplet viser princippet. På din adresse skal du tage højde for hastighed, oversigt, sideveje, indkørsler, fodgængere og cyklister, og afstanden mellem varseltavle og arbejdssted skal passe til vejens hastighed. Vejmyndigheden kan stille krav ud over det, der står her.</p>
+        <p><a href="/guides/skilteplan">Læs guiden om skilteplaner</a> eller <a href="/guides/regler-for-afmaerkning-af-vejarbejde">reglerne for afmærkning af vejarbejde</a>.</p>
+      </div>
+      <div>
+        <div class="cta-box">
+          <p style="color:#fff;font-weight:700;margin-bottom:.4rem">Brug planen som skabelon</p>
+          <p>Åbn {{ BRAND }}, søg din adresse og vælg "{{ p.title }}". Planen drejes til vejens retning, og du kan rette alt.</p>
+          <a class="btn red sm" href="/proev?skabelon={{ p.slug }}">Åbn i tegneprogrammet</a>
+        </div>
+        <h2 style="font-size:var(--step-1);margin-top:2rem">Andre standardplaner</h2>
+        <ul class="ticks">{% for o in others %}<li><a href="/standardplaner/{{ o.slug }}">{{ o.title }}</a></li>{% endfor %}</ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% include "_cta.html" %}
+{% endblock %}

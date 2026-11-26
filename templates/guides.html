@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Guides til skilteplaner, afmærkning og gravetilladelse | {{ BRAND }}{% endblock %}
+{% block description %}Praktiske guides til skilteplaner, afmærkningsplaner, gravetilladelse, rådighedstilladelse og regler for afmærkning af vejarbejde.{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <h1>Guides</h1>
+    <p class="lede">Praktisk viden om skilteplaner, tilladelser og afmærkning af vejarbejde, skrevet til formænd og projektledere.</p>
+    <div class="plans-list" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+      {% for g in guides %}
+      <a href="/guides/{{ g.slug }}" style="border-top:3px solid var(--ink);padding-top:1rem">
+        <h3 style="margin-top:0">{{ g.h1 }}</h3>
+        <p>{{ g.description }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include "_cta.html" %}
+{% endblock %}

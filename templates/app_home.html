@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Mine skilteplaner | {{ BRAND }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap">
+      <div>
+        <h1 style="font-size:var(--step-3);margin-bottom:.2rem">Mine skilteplaner</h1>
+        <p style="color:var(--ink-2);margin:0">{{ user.name }}{% if user.company %}, {{ user.company }}{% endif %}.
+        {% if trial_left >= 0 %}<span class="badge">Prøveperiode: {{ trial_left }} dage tilbage</span>{% else %}<span class="badge">Prøveperioden er slut</span>{% endif %}
+        <a href="/log-ud" style="margin-left:.6rem">Log ud</a></p>
+      </div>
+      <form method="post" action="/app/ny" style="display:flex;gap:.5rem">
+        <label for="newname" class="visually-hidden" style="position:absolute;left:-9999px">Navn på plan</label>
+        <input id="newname" name="name" type="text" placeholder="Fx Vesterbrogade 12, fiber" style="width:280px">
+        <button class="btn red" type="submit">Ny skilteplan</button>
+      </form>
+    </div>
+    {% if projects %}
+    <div class="table-scroll" style="margin-top:2rem">
+    <table class="proj-table">
+      <thead><tr><th>Plan</th><th>Adresse</th><th>Sidst ændret</th><th></th></tr></thead>
+      <tbody>
+        {% for p in projects %}
+        <tr>
+          <td><a href="/app/p/{{ p.id }}">{{ p.name }}</a></td>
+          <td>{{ p.address or "Ingen adresse endnu" }}</td>
+          <td>{{ p.updated_at.replace("T", " ")[:16] }}</td>
+          <td style="white-space:nowrap;text-align:right">
+            <form method="post" action="/app/p/{{ p.id }}/kopier" style="display:inline"><button class="btn ghost sm">Kopiér</button></form>
+            <form method="post" action="/app/p/{{ p.id }}/slet" style="display:inline" onsubmit="return confirm('Slet planen {{ p.name|e }}? Det kan ikke fortrydes.')"><button class="btn ghost sm">Slet</button></form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    {% else %}
+    <div style="margin-top:3rem;max-width:52ch">
+      <h2 style="font-size:var(--step-2)">Du har ingen planer endnu</h2>
+      <p>Giv planen et navn ovenfor, fx adressen og opgaven, og tryk "Ny skilteplan". Du kan starte fra en standardplan inde i tegneprogrammet.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set what = "Gravetilladelse" if kind == "gravetilladelse" else "Rådighedstilladelse" %}
+{% block title %}{{ what }} i alle 98 kommuner – sådan søger du | {{ BRAND }}{% endblock %}
+{% block description %}Find vejledning om {{ what|lower }} i din kommune. Hvad skal ansøgningen indeholde, hvor søger du, og hvordan laver du skilteplanen?{% endblock %}
+{% block main %}
+<section>
+  <div class="wrap">
+    <h1>{{ what }} i din kommune</h1>
+    <p class="lede">{% if kind == "gravetilladelse" %}Skal du grave i eller ved en offentlig vej, skal du have gravetilladelse fra vejmyndigheden. Ansøgningen skal næsten altid have en skilteplan med.{% else %}Stillads, container, lift eller materialer på vej og fortov kræver rådighedstilladelse fra kommunen. Ofte skal der også en skilteplan med.{% endif %}</p>
+    {% if g %}<p><a href="/guides/{{ g.slug }}">Læs den samlede guide: {{ g.h1 }}</a></p>{% endif %}
+    {% set ns = namespace(r="") %}
+    {% for k in kommuner|sort(attribute="region") %}
+      {% if k.region != ns.r %}{% if ns.r %}</ul>{% endif %}{% set ns.r = k.region %}<h2 style="font-size:var(--step-1);margin-top:2rem">{{ k.region }}</h2><ul class="links-cols" style="margin-top:.5rem">{% endif %}
+      <li><a href="/{{ kind }}/{{ k.slug }}">{{ what }} {{ k.short }}</a></li>
+    {% endfor %}{% if ns.r %}</ul>{% endif %}
+  </div>
+</section>
+{% include "_cta.html" %}
+{% endblock %}
