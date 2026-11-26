@@ -4,7 +4,9 @@
   const VP = window.VP;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-  const SIGNS = Object.fromEntries(VP.signs.map(s => [s.code.toUpperCase(), s]));
+  const SIGNS = Object.fromEntries(VP.signs.map(s => [s.id, s]));
+  const signOf = ref => SIGNS[ref] || SIGNS[String(ref).toLowerCase()] || VP.signs.find(s => s.code.toUpperCase() === String(ref).toUpperCase());
+  const signLabel = s => s.code + (s.variant ? ` ${s.variant}` : "");
   const uid = () => Math.random().toString(36).slice(2, 10);
 
   const state = {
@@ -84,7 +86,7 @@
       const sel = selected === f.id;
       const on = l => { l.on("click", e => { if (mode === "select") { L.DomEvent.stopPropagation(e); select(f.id); } }); return l.addTo(layer); };
       if (f.t === "sign") {
-        const s = SIGNS[f.code.toUpperCase()];
+        const s = signOf(f.code);
         const px = signPx(f);
         const ratio = s ? s.h / s.w : 1;
         const w = ratio > 1 ? px / ratio : px, h = ratio > 1 ? px : px * ratio;
@@ -92,7 +94,7 @@
           className: "vp-sign" + (sel ? " sel" : ""), iconSize: [w, h], iconAnchor: [w / 2, h / 2],
           html: s ? `<img src="/static/signs/${s.file}" alt="${f.code}" style="transform:rotate(${f.rot || 0}deg)">` : `<b>${f.code}</b>`,
         });
-        const m = on(L.marker([f.lat, f.lng], { icon, draggable: mode === "select", title: s ? `${s.code} ${s.name}` : f.code }));
+        const m = on(L.marker([f.lat, f.lng], { icon, draggable: mode === "select", title: s ? `${signLabel(s)} ${s.name}` : f.code }));
         m.on("dragend", e => { const p = e.target.getLatLng(); f.lat = p.lat; f.lng = p.lng; commit(); });
       } else if (f.t === "text") {
         const icon = L.divIcon({ className: "vp-text" + (sel ? " sel" : ""), iconSize: [0, 0],
@@ -158,8 +160,8 @@
     const del = `<div class="btns"><button class="btn ghost sm" data-act="dup">Duplikér</button><button class="btn ghost sm" data-act="del">Slet</button></div>`;
     let html = "";
     if (f.t === "sign") {
-      const s = SIGNS[f.code.toUpperCase()];
-      html = `<h2>${f.code}</h2><p>${s ? escapeHtml(s.name) : ""}</p>${s ? `<img src="/static/signs/${s.file}" alt="">` : ""}
+      const s = signOf(f.code);
+      html = `<h2>${s ? signLabel(s) : f.code}</h2><p>${s ? escapeHtml(s.name) : ""}</p>${s ? `<img src="/static/signs/${s.file}" alt="">` : ""}
         <div class="row"><label for="p-rot">Rotation: <span id="p-rot-v">${f.rot || 0}°</span></label><input id="p-rot" type="range" min="-180" max="180" step="5" value="${f.rot || 0}"></div>
         <div class="row"><label for="p-size">Størrelse</label><input id="p-size" type="range" min="0.5" max="2.5" step="0.1" value="${f.size || 1}"></div>`;
     } else if (f.t === "text") {
@@ -332,15 +334,15 @@
     q = q.trim().toLowerCase();
     const groups = {};
     for (const s of VP.signs) {
-      const hay = `${s.code} ${s.name} ${(s.keywords || []).join(" ")}`.toLowerCase();
+      const hay = `${s.code} ${s.variant || ""} ${s.name} ${(s.keywords || []).join(" ")}`.toLowerCase();
       if (q && !hay.includes(q)) continue;
       (groups[s.category_name || s.category] ||= []).push(s);
     }
     list.innerHTML = Object.entries(groups).map(([cat, items]) => `
       <h3 class="ed-cat">${escapeHtml(cat)}</h3>
-      <div class="ed-grid">${items.map(s => `<button type="button" class="ed-sign" draggable="true" data-code="${s.code}" title="${escapeHtml(s.code + " " + s.name)}" aria-pressed="${pendingSign === s.code}">
-        <img src="/static/signs/${s.file}" alt="" loading="lazy"><span>${s.code}</span></button>`).join("")}</div>`).join("")
-      || `<p class="ed-hint">Ingen tavler matcher "${escapeHtml(q)}". Prøv koden, fx A31, eller et ord som "hastighed".</p>`;
+      <div class="ed-grid">${items.map(s => `<button type="button" class="ed-sign" draggable="true" data-code="${s.id}" title="${escapeHtml(signLabel(s) + " " + s.name)}" aria-pressed="${pendingSign === s.id}">
+        <img src="/static/signs/${s.file}" alt="" loading="lazy"><span>${escapeHtml(signLabel(s))}</span></button>`).join("")}</div>`).join("")
+      || `<p class="ed-hint">Ingen tavler matcher "${escapeHtml(q)}". Prøv koden, fx A39, eller et ord som "hastighed".</p>`;
   }
   renderSigns();
   $("#sign-q").addEventListener("input", e => renderSigns(e.target.value));
@@ -348,7 +350,7 @@
     const b = e.target.closest(".ed-sign"); if (!b) return;
     const code = b.dataset.code;
     if (pendingSign === code) { setMode("select"); return; }
-    setMode("sign", `Klik på kortet for at sætte ${code} ${SIGNS[code.toUpperCase()]?.name || ""}. Du kan sætte flere.`);
+    { const s = signOf(code); setMode("sign", `Klik på kortet for at sætte ${s ? signLabel(s) + " " + s.name : code}. Du kan sætte flere.`); }
     pendingSign = code;
     $$(".ed-sign").forEach(x => x.setAttribute("aria-pressed", x.dataset.code === code));
   });
@@ -433,7 +435,7 @@
       if (f.t === "sign") { n.code = f.code; n.rot = 0; n.size = 1; }
       if (f.t === "text") { n.text = f.text; n.size = 1; }
       if (f.t === "cones") n.spacing = 3;
-      if (f.t === "sign" && !SIGNS[f.code.toUpperCase()]) continue;
+      if (f.t === "sign" && !signOf(f.code)) continue;
       state.features.push(n);
     }
     tplPending = null;
@@ -531,8 +533,8 @@
     g.fillStyle = "#22272B"; g.font = font(500, 10);
     const maxRows = 9, colW = (W - cols[2] - 2 * pad) / (used.length > maxRows ? 2 : 1);
     used.slice(0, maxRows * 2).forEach((code, i) => {
-      const s = SIGNS[code.toUpperCase()];
-      const txt = `${code} ${s ? s.name : ""}`;
+      const s = signOf(code);
+      const txt = s ? `${s.code} ${s.name}${s.variant ? ` (${s.variant})` : ""}` : code;
       const cx = x3 + Math.floor(i / maxRows) * colW, cy = y0 + (40 + (i % maxRows) * 12) * R;
       let t = txt; while (g.measureText(t).width > colW - 8 * R && t.length > 4) t = t.slice(0, -2);
       g.fillText(t === txt ? t : t + "…", cx, cy);

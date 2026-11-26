@@ -24,7 +24,7 @@
         <ul>
           {% set seen = [] %}
           {% for f in p.features if f.t == "sign" and f.code not in seen %}{% set _ = seen.append(f.code) %}
-          <li><b>{{ f.code }}</b> {{ sign_name(f.code) }}</li>
+          <li><b>{{ sign_code(f.code) }}</b> {{ sign_name(f.code) }}</li>
           {% endfor %}
         </ul>
         <h2>Tilpas til stedet</h2>

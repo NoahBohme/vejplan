@@ -1,0 +1,2006 @@
+[
+ {
+  "id": "a11",
+  "code": "A11",
+  "variant": null,
+  "name": "Farligt vejkryds, hvor den krydsende trafik har ubetinget vigepligt",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a11.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "kryds",
+   "vigepligt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A11.svg"
+ },
+ {
+  "id": "a16",
+  "code": "A16",
+  "variant": null,
+  "name": "Rundkørsel",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a16.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "rundkørsel"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A16.svg"
+ },
+ {
+  "id": "a17",
+  "code": "A17",
+  "variant": null,
+  "name": "Fodgængerfelt",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a17.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "fodgængere",
+   "fodgængerfelt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A17.svg"
+ },
+ {
+  "id": "a18",
+  "code": "A18",
+  "variant": null,
+  "name": "Modkørende færdsel",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a18.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "modkørende",
+   "dobbeltrettet"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A18.svg"
+ },
+ {
+  "id": "a19",
+  "code": "A19",
+  "variant": null,
+  "name": "Lyssignal",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a19.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "signal",
+   "lyssignal",
+   "signalregulering",
+   "midlertidigt signal"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A19.svg"
+ },
+ {
+  "id": "a20",
+  "code": "A20",
+  "variant": null,
+  "name": "Kø",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a20.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "kø",
+   "trængsel"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A20.svg"
+ },
+ {
+  "id": "a21",
+  "code": "A21",
+  "variant": null,
+  "name": "Cyklister",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a21.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "cyklister",
+   "cykel"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A21.svg"
+ },
+ {
+  "id": "a22",
+  "code": "A22",
+  "variant": null,
+  "name": "Børn",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a22.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "børn",
+   "skole"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A22.svg"
+ },
+ {
+  "id": "a31",
+  "code": "A31",
+  "variant": null,
+  "name": "Glat vej",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a31.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "glat",
+   "glat vej",
+   "slam"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A31.svg"
+ },
+ {
+  "id": "a33",
+  "code": "A33",
+  "variant": null,
+  "name": "Løse sten",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a33.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "løse sten",
+   "stenslag",
+   "grus"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A33.svg"
+ },
+ {
+  "id": "a35",
+  "code": "A35",
+  "variant": null,
+  "name": "Farlig rabat",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a35.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "rabat",
+   "blød rabat",
+   "høj kant"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A35.svg"
+ },
+ {
+  "id": "a36",
+  "code": "A36",
+  "variant": null,
+  "name": "Bump",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a36.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "bump",
+   "fartdæmpning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A36.svg"
+ },
+ {
+  "id": "a37",
+  "code": "A37",
+  "variant": null,
+  "name": "Ujævn vej",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a37.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "ujævn vej",
+   "huller",
+   "belægning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A37.svg"
+ },
+ {
+  "id": "a39",
+  "code": "A39",
+  "variant": null,
+  "name": "Vejarbejde",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a39.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "vejarbejde",
+   "arbejde",
+   "gravearbejde"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A39.svg"
+ },
+ {
+  "id": "a41-1",
+  "code": "A41.1",
+  "variant": null,
+  "name": "Højresving",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a41-1.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "sving",
+   "kurve"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A41.1.svg"
+ },
+ {
+  "id": "a41-2",
+  "code": "A41.2",
+  "variant": null,
+  "name": "Venstresving",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a41-2.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "sving",
+   "kurve"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A41.2.svg"
+ },
+ {
+  "id": "a42-1",
+  "code": "A42.1",
+  "variant": null,
+  "name": "Flere sving, det første til højre",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a42-1.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "sving",
+   "kurver",
+   "forlægning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A42.1.svg"
+ },
+ {
+  "id": "a42-2",
+  "code": "A42.2",
+  "variant": null,
+  "name": "Flere sving, det første til venstre",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a42-2.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "sving",
+   "kurver",
+   "forlægning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A42.2.svg"
+ },
+ {
+  "id": "a43-1",
+  "code": "A43.1",
+  "variant": null,
+  "name": "Indsnævret vej",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a43-1.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "indsnævring",
+   "indsnævret vej",
+   "vejindsnævring"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A43.1.svg"
+ },
+ {
+  "id": "a43-2",
+  "code": "A43.2",
+  "variant": null,
+  "name": "Indsnævret vej i venstre side",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a43-2.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "indsnævring",
+   "indsnævret vej",
+   "venstre"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A43.2.svg"
+ },
+ {
+  "id": "a43-3",
+  "code": "A43.3",
+  "variant": null,
+  "name": "Indsnævret vej i højre side",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a43-3.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "indsnævring",
+   "indsnævret vej",
+   "højre"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A43.3.svg"
+ },
+ {
+  "id": "a99",
+  "code": "A99",
+  "variant": null,
+  "name": "Anden fare",
+  "category": "A",
+  "category_name": "Fareskilte",
+  "file": "a99.svg",
+  "w": 100.0,
+  "h": 87.9,
+  "keywords": [
+   "anden fare",
+   "fare",
+   "udråbstegn"
+  ],
+  "license": "PD-ineligible, PD-shape",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_A99.svg"
+ },
+ {
+  "id": "b11",
+  "code": "B11",
+  "variant": null,
+  "name": "Ubetinget vigepligt",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b11.svg",
+  "w": 100.0,
+  "h": 87.8,
+  "keywords": [
+   "vigepligt",
+   "haj"
+  ],
+  "license": "PD-Denmark, PD-shape",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B11.svg"
+ },
+ {
+  "id": "b13",
+  "code": "B13",
+  "variant": null,
+  "name": "Stop",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b13.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "stop",
+   "fuld stop"
+  ],
+  "license": "PD-Denmark, PD-shape",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B13.svg"
+ },
+ {
+  "id": "b15",
+  "code": "B15",
+  "variant": null,
+  "name": "Sammenfletning",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b15.svg",
+  "w": 75.0,
+  "h": 100.0,
+  "keywords": [
+   "sammenfletning",
+   "fletning",
+   "lynlås"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B15.svg"
+ },
+ {
+  "id": "b16",
+  "code": "B16",
+  "variant": null,
+  "name": "Hovedvej",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b16.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hovedvej",
+   "forkørselsret"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B16.svg"
+ },
+ {
+  "id": "b17",
+  "code": "B17",
+  "variant": null,
+  "name": "Hovedvej ophører",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b17.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hovedvej",
+   "ophør"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B17.svg"
+ },
+ {
+  "id": "b18",
+  "code": "B18",
+  "variant": null,
+  "name": "Hold tilbage for modkørende",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b18.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "modkørende",
+   "hold tilbage",
+   "indsnævring",
+   "vigepligt"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B18.svg"
+ },
+ {
+  "id": "b19",
+  "code": "B19",
+  "variant": null,
+  "name": "Modkørende færdsel skal holde tilbage",
+  "category": "B",
+  "category_name": "Vigepligtstavler",
+  "file": "b19.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "modkørende",
+   "forkørselsret",
+   "indsnævring"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_B19.svg"
+ },
+ {
+  "id": "c11-1",
+  "code": "C11.1",
+  "variant": null,
+  "name": "Højresving forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c11-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "svingforbud",
+   "højresving"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C11.1.svg"
+ },
+ {
+  "id": "c11-2",
+  "code": "C11.2",
+  "variant": null,
+  "name": "Venstresving forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c11-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "svingforbud",
+   "venstresving"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C11.2.svg"
+ },
+ {
+  "id": "c12",
+  "code": "C12",
+  "variant": null,
+  "name": "Vending forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c12.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "u-vending",
+   "vending"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C12.svg"
+ },
+ {
+  "id": "c19",
+  "code": "C19",
+  "variant": null,
+  "name": "Indkørsel forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c19.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "indkørsel forbudt",
+   "ensrettet",
+   "spærret"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C19.svg"
+ },
+ {
+  "id": "c21",
+  "code": "C21",
+  "variant": null,
+  "name": "Kørsel i begge retninger forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c21.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "lukket vej",
+   "færdsel forbudt",
+   "spærret",
+   "afspærring"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C21.svg"
+ },
+ {
+  "id": "c22-1",
+  "code": "C22.1",
+  "variant": null,
+  "name": "Motorkøretøj, stor knallert, traktor og motorredskab forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c22-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "motorkøretøjer",
+   "biler forbudt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C22.1.svg"
+ },
+ {
+  "id": "c23-1",
+  "code": "C23.1",
+  "variant": null,
+  "name": "Lastbil forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c23-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "lastbil",
+   "tung trafik"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C23.1.svg"
+ },
+ {
+  "id": "c25-1",
+  "code": "C25.1",
+  "variant": null,
+  "name": "Cykel og lille knallert forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c25-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "cykel",
+   "cyklister",
+   "cykling forbudt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C25.1.svg"
+ },
+ {
+  "id": "c26-2",
+  "code": "C26.2",
+  "variant": null,
+  "name": "Fodgængere forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c26-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "fodgængere",
+   "gående forbudt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C26.2.svg"
+ },
+ {
+  "id": "c31",
+  "code": "C31",
+  "variant": null,
+  "name": "Totalvægt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c31.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "vægt",
+   "vægtbegrænsning",
+   "totalvægt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C31.svg"
+ },
+ {
+  "id": "c41",
+  "code": "C41",
+  "variant": null,
+  "name": "Køretøjsbredde",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c41.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "bredde",
+   "breddebegrænsning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C41.svg"
+ },
+ {
+  "id": "c42",
+  "code": "C42",
+  "variant": null,
+  "name": "Køretøjshøjde",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c42.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "højde",
+   "frihøjde",
+   "højdebegrænsning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C42.svg"
+ },
+ {
+  "id": "c51",
+  "code": "C51",
+  "variant": null,
+  "name": "Overhaling forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c51.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "overhaling"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C51.svg"
+ },
+ {
+  "id": "c52",
+  "code": "C52",
+  "variant": null,
+  "name": "Overhaling med lastbil forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c52.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "overhaling",
+   "lastbil"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C52.svg"
+ },
+ {
+  "id": "c53",
+  "code": "C53",
+  "variant": null,
+  "name": "Ophør af overhaling forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c53.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "overhaling",
+   "ophør"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C53.svg"
+ },
+ {
+  "id": "c55-20",
+  "code": "C55",
+  "variant": "20",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-20.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "20 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c55-30",
+  "code": "C55",
+  "variant": "30",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-30.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "30 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c55-40",
+  "code": "C55",
+  "variant": "40",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-40.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "40 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c55-50",
+  "code": "C55",
+  "variant": "50",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-50.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "50 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c55-60",
+  "code": "C55",
+  "variant": "60",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-60.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "60 km/t"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg"
+ },
+ {
+  "id": "c55-70",
+  "code": "C55",
+  "variant": "70",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-70.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "70 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c55-80",
+  "code": "C55",
+  "variant": "80",
+  "name": "Lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c55-80.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "hastighedsbegrænsning",
+   "fart",
+   "80 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C55.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c56-30",
+  "code": "C56",
+  "variant": "30",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-30.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "30 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C56.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c56-40",
+  "code": "C56",
+  "variant": "40",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-40.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "40 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C56.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c56-50",
+  "code": "C56",
+  "variant": "50",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-50.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "50 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C56.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c56-60",
+  "code": "C56",
+  "variant": "60",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-60.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "60 km/t"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+ },
+ {
+  "id": "c56-70",
+  "code": "C56",
+  "variant": "70",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-70.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "70 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C56.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c56-80",
+  "code": "C56",
+  "variant": "80",
+  "name": "Ophør af lokal hastighedsbegrænsning",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c56-80.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "ophør",
+   "fart",
+   "80 km/t"
+  ],
+  "license": "PD-ineligible (afledt af PD-filer)",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg",
+  "note": "Tallet er sammensat af officielle tal-glyffer fra andre PD-tavler på Wikimedia Commons; ringen er fra Denmark road sign C56.",
+  "derived_from": [
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E68.4.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E53.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D55.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C32.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C36.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC57.svg",
+   "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C56.svg"
+  ]
+ },
+ {
+  "id": "c59",
+  "code": "C59",
+  "variant": null,
+  "name": "Ophør af forbud",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c59.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "ophør",
+   "forbud ophører"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C59.svg"
+ },
+ {
+  "id": "c61",
+  "code": "C61",
+  "variant": null,
+  "name": "Standsning forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c61.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "standsning forbudt",
+   "stopforbud",
+   "parkering"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C61.svg"
+ },
+ {
+  "id": "c62",
+  "code": "C62",
+  "variant": null,
+  "name": "Parkering forbudt",
+  "category": "C",
+  "category_name": "Forbudstavler",
+  "file": "c62.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "parkering forbudt",
+   "parkeringsforbud"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_C62.svg"
+ },
+ {
+  "id": "d11-1",
+  "code": "D11.1",
+  "variant": "ligeud",
+  "name": "Påbudt kørselsretning",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d11-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt",
+   "ligeud",
+   "kørselsretning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D11.1.svg"
+ },
+ {
+  "id": "d11-2",
+  "code": "D11.2",
+  "variant": "mod venstre",
+  "name": "Påbudt kørselsretning",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d11-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt",
+   "venstre",
+   "kørselsretning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D11.2.svg"
+ },
+ {
+  "id": "d11-3",
+  "code": "D11.3",
+  "variant": "mod højre",
+  "name": "Påbudt kørselsretning",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d11-3.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt",
+   "højre",
+   "kørselsretning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D11.3.svg"
+ },
+ {
+  "id": "d11-4",
+  "code": "D11.4",
+  "variant": "til venstre",
+  "name": "Påbudt kørselsretning",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d11-4.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt",
+   "venstre",
+   "sving",
+   "kørselsretning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D11.4.svg"
+ },
+ {
+  "id": "d11-5",
+  "code": "D11.5",
+  "variant": "til højre",
+  "name": "Påbudt kørselsretning",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d11-5.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt",
+   "højre",
+   "sving",
+   "kørselsretning"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D11.5.svg"
+ },
+ {
+  "id": "d12",
+  "code": "D12",
+  "variant": null,
+  "name": "Påbudt kørselsretning i rundkørsel",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d12.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "rundkørsel",
+   "påbudt"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D12.svg"
+ },
+ {
+  "id": "d15-2",
+  "code": "D15.2",
+  "variant": "venstre",
+  "name": "Påbudt passage",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d15-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt passage",
+   "hold venstre",
+   "forhindring",
+   "afspærring"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D15.2.svg"
+ },
+ {
+  "id": "d15-3",
+  "code": "D15.3",
+  "variant": "højre",
+  "name": "Påbudt passage",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d15-3.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "påbudt passage",
+   "hold højre",
+   "forhindring",
+   "afspærring"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D15.3.svg"
+ },
+ {
+  "id": "d16",
+  "code": "D16",
+  "variant": null,
+  "name": "Valgfri passage",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d16.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "valgfri passage",
+   "forhindring"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D16.svg"
+ },
+ {
+  "id": "d21",
+  "code": "D21",
+  "variant": null,
+  "name": "Cykelsti",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d21.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "cykelsti",
+   "cyklister"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D21.svg"
+ },
+ {
+  "id": "d22",
+  "code": "D22",
+  "variant": null,
+  "name": "Gangsti",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d22.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "gangsti",
+   "fodgængere",
+   "gående"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D22.svg"
+ },
+ {
+  "id": "d26",
+  "code": "D26",
+  "variant": null,
+  "name": "Delt sti",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d26.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "delt sti",
+   "cyklister",
+   "fodgængere"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D26.svg"
+ },
+ {
+  "id": "d27",
+  "code": "D27",
+  "variant": null,
+  "name": "Fællessti",
+  "category": "D",
+  "category_name": "Påbudstavler",
+  "file": "d27.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "fællessti",
+   "cyklister",
+   "fodgængere"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_D27.svg"
+ },
+ {
+  "id": "e16-1",
+  "code": "E16.1",
+  "variant": null,
+  "name": "Vognbaneforløb med sammenfletning",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e16-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "vognbaneforløb",
+   "sammenfletning",
+   "vognbanereduktion"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E16_1.svg"
+ },
+ {
+  "id": "e16-2",
+  "code": "E16.2",
+  "variant": null,
+  "name": "Vognbaneforløb med vognbaneskift",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e16-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "vognbaneforløb",
+   "vognbaneskift",
+   "vognbanereduktion"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E16_2.svg"
+ },
+ {
+  "id": "e17",
+  "code": "E17",
+  "variant": null,
+  "name": "Fodgængerfelt",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e17.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "fodgængerfelt",
+   "fodgængere",
+   "overgang"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E17.svg"
+ },
+ {
+  "id": "e18",
+  "code": "E18",
+  "variant": null,
+  "name": "Blind vej",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e18.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "blind vej",
+   "ingen gennemkørsel"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E18.svg"
+ },
+ {
+  "id": "e19-h",
+  "code": "E19",
+  "variant": "højre",
+  "name": "Ensrettet færdsel",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e19-h.svg",
+  "w": 100.0,
+  "h": 33.2,
+  "keywords": [
+   "ensrettet",
+   "envejskørsel"
+  ],
+  "license": "PD-Denmark, PD-shape",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E19-R.svg"
+ },
+ {
+  "id": "e19-v",
+  "code": "E19",
+  "variant": "venstre",
+  "name": "Ensrettet færdsel",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e19-v.svg",
+  "w": 100.0,
+  "h": 33.2,
+  "keywords": [
+   "ensrettet",
+   "envejskørsel"
+  ],
+  "license": "PD-Denmark, PD-shape",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E19-L.svg"
+ },
+ {
+  "id": "e21-1",
+  "code": "E21.1",
+  "variant": null,
+  "name": "Anbefalet rute for cyklister",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e21-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "cyklister",
+   "omkørsel",
+   "rute"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E21.1.svg"
+ },
+ {
+  "id": "e21-2",
+  "code": "E21.2",
+  "variant": null,
+  "name": "Anbefalet rute for vandrere",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e21-2.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "fodgængere",
+   "gående",
+   "omkørsel",
+   "rute"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E21.2.svg"
+ },
+ {
+  "id": "e33-1",
+  "code": "E33.1",
+  "variant": null,
+  "name": "Parkering",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e33-1.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "parkering",
+   "p-plads"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E33.1.svg"
+ },
+ {
+  "id": "e39",
+  "code": "E39",
+  "variant": null,
+  "name": "Anbefalet hastighed",
+  "category": "E",
+  "category_name": "Oplysningstavler",
+  "file": "e39.svg",
+  "w": 100.0,
+  "h": 99.9,
+  "keywords": [
+   "anbefalet hastighed",
+   "fart",
+   "hastighed"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_E39.svg"
+ },
+ {
+  "id": "f14",
+  "code": "F14",
+  "variant": null,
+  "name": "Midlertidig pilvejviser",
+  "category": "F",
+  "category_name": "Vejvisning",
+  "file": "f14.svg",
+  "w": 100.0,
+  "h": 21.3,
+  "keywords": [
+   "midlertidig",
+   "vejvisning",
+   "omkørsel",
+   "gul"
+  ],
+  "license": "PD-ineligible",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_F14.svg"
+ },
+ {
+  "id": "f34-1",
+  "code": "F34.1",
+  "variant": null,
+  "name": "Omkørselsrute",
+  "category": "F",
+  "category_name": "Vejvisning",
+  "file": "f34-1.svg",
+  "w": 86.0,
+  "h": 100.0,
+  "keywords": [
+   "omkørsel",
+   "omkørselsrute",
+   "motorvej"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_F34_1.svg"
+ },
+ {
+  "id": "f34-2",
+  "code": "F34.2",
+  "variant": null,
+  "name": "Pilvejviser for omkørselsrute",
+  "category": "F",
+  "category_name": "Vejvisning",
+  "file": "f34-2.svg",
+  "w": 100.0,
+  "h": 14.3,
+  "keywords": [
+   "omkørsel",
+   "omkørselsrute",
+   "vejvisning"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_F34_2.svg"
+ },
+ {
+  "id": "u1-blaa",
+  "code": "U1",
+  "variant": "blå",
+  "name": "Afstand til det sted, hvorfra hovedtavlens angivelse gælder",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u1-blaa.svg",
+  "w": 100.0,
+  "h": 45.5,
+  "keywords": [
+   "afstand",
+   "undertavle",
+   "meter"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U1_2.svg"
+ },
+ {
+  "id": "u1-hvid",
+  "code": "U1",
+  "variant": "hvid",
+  "name": "Afstand til det sted, hvorfra hovedtavlens angivelse gælder",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u1-hvid.svg",
+  "w": 100.0,
+  "h": 45.5,
+  "keywords": [
+   "afstand",
+   "undertavle",
+   "meter"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U1_1.svg"
+ },
+ {
+  "id": "u2-blaa",
+  "code": "U2",
+  "variant": "blå",
+  "name": "Angivelsen gælder for en vejstrækning",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u2-blaa.svg",
+  "w": 100.0,
+  "h": 45.5,
+  "keywords": [
+   "strækning",
+   "undertavle",
+   "meter"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U2_2.svg"
+ },
+ {
+  "id": "u2-hvid",
+  "code": "U2",
+  "variant": "hvid",
+  "name": "Angivelsen gælder for en vejstrækning",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u2-hvid.svg",
+  "w": 100.0,
+  "h": 45.5,
+  "keywords": [
+   "strækning",
+   "undertavle",
+   "meter"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U2_1.svg"
+ },
+ {
+  "id": "u3-hvid",
+  "code": "U3",
+  "variant": "hvid",
+  "name": "Angivelsen gælder kun i et vist tidsrum",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u3-hvid.svg",
+  "w": 100.0,
+  "h": 79.5,
+  "keywords": [
+   "tidsrum",
+   "klokkeslæt",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U3_3.svg"
+ },
+ {
+  "id": "u4-blaa",
+  "code": "U4",
+  "variant": "blå",
+  "name": "Angivelsen gælder kun for bestemte færdselsarter",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u4-blaa.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "gælder for",
+   "lastbil",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U4_2.svg"
+ },
+ {
+  "id": "u4-hvid",
+  "code": "U4",
+  "variant": "hvid",
+  "name": "Angivelsen gælder kun for bestemte færdselsarter",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u4-hvid.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "gælder for",
+   "lastbil",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U4_1.svg"
+ },
+ {
+  "id": "u5-blaa",
+  "code": "U5",
+  "variant": "blå",
+  "name": "Angivelsen gælder ikke for den angivne færdselsart",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u5-blaa.svg",
+  "w": 100.0,
+  "h": 79.5,
+  "keywords": [
+   "undtaget",
+   "cyklister",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U5_2.svg"
+ },
+ {
+  "id": "u5-hvid",
+  "code": "U5",
+  "variant": "hvid",
+  "name": "Angivelsen gælder ikke for den angivne færdselsart",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u5-hvid.svg",
+  "w": 100.0,
+  "h": 79.5,
+  "keywords": [
+   "undtaget",
+   "cyklister",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U5_1.svg"
+ },
+ {
+  "id": "u6-blaa",
+  "code": "U6",
+  "variant": "blå",
+  "name": "Angivelsen gælder en tilstødende vej",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u6-blaa.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "sidevej",
+   "pil",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U6_4.svg"
+ },
+ {
+  "id": "u6-hvid",
+  "code": "U6",
+  "variant": "hvid",
+  "name": "Angivelsen gælder en tilstødende vej",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "u6-hvid.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "sidevej",
+   "pil",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_U6_3.svg"
+ },
+ {
+  "id": "ua41",
+  "code": "UA41",
+  "variant": null,
+  "name": "Hastighedsangivelse",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "ua41.svg",
+  "w": 100.0,
+  "h": 100.0,
+  "keywords": [
+   "hastighed",
+   "undertavle",
+   "sving"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UA41.svg"
+ },
+ {
+  "id": "ua43",
+  "code": "UA43",
+  "variant": null,
+  "name": "Fri bredde",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "ua43.svg",
+  "w": 100.0,
+  "h": 44.0,
+  "keywords": [
+   "bredde",
+   "fri bredde",
+   "indsnævring",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UA43.svg"
+ },
+ {
+  "id": "ua43-1",
+  "code": "UA43.1",
+  "variant": null,
+  "name": "2 minus 1 vej (undertavle til A 43,1)",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "ua43-1.svg",
+  "w": 100.0,
+  "h": 44.0,
+  "keywords": [
+   "smal vej",
+   "2-1 vej",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UA43_1.svg"
+ },
+ {
+  "id": "ub11-1",
+  "code": "UB11.1",
+  "variant": null,
+  "name": "Forvarsling for stop",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "ub11-1.svg",
+  "w": 100.0,
+  "h": 85.7,
+  "keywords": [
+   "stop",
+   "forvarsling",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UB11_1.svg"
+ },
+ {
+  "id": "uc20-2",
+  "code": "UC20.2",
+  "variant": null,
+  "name": "Ærindekørsel tilladt",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "uc20-2.svg",
+  "w": 100.0,
+  "h": 42.7,
+  "keywords": [
+   "ærindekørsel",
+   "undtaget",
+   "lokal trafik",
+   "undertavle"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC20.2.svg"
+ },
+ {
+  "id": "uc60-2",
+  "code": "UC60.2",
+  "variant": null,
+  "name": "Restriktionen begynder ved tavlen",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "uc60-2.svg",
+  "w": 66.7,
+  "h": 100.0,
+  "keywords": [
+   "pil",
+   "begynder",
+   "standsning",
+   "parkering",
+   "undertavle"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC60.2.svg"
+ },
+ {
+  "id": "uc60-3",
+  "code": "UC60.3",
+  "variant": null,
+  "name": "Restriktionen ophører ved tavlen",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "uc60-3.svg",
+  "w": 66.7,
+  "h": 100.0,
+  "keywords": [
+   "pil",
+   "ophører",
+   "standsning",
+   "parkering",
+   "undertavle"
+  ],
+  "license": "PD-Denmark",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UC60.3.svg"
+ },
+ {
+  "id": "ud21-1",
+  "code": "UD21.1",
+  "variant": null,
+  "name": "Dobbeltrettet cykeltrafik",
+  "category": "U",
+  "category_name": "Undertavler",
+  "file": "ud21-1.svg",
+  "w": 100.0,
+  "h": 44.0,
+  "keywords": [
+   "dobbeltrettet",
+   "cykelsti",
+   "undertavle"
+  ],
+  "license": "PD-sign",
+  "source": "https://commons.wikimedia.org/wiki/File:Denmark_road_sign_UD21_1.svg"
+ }
+]

@@ -169,14 +169,25 @@ ASSET_VERSION = str(int(time.time()))
 templates.env.globals["v"] = ASSET_VERSION
 
 
-def sign_file(code: str):
-    s = next((s for s in signs() if s["code"].lower() == code.lower()), None)
+def _sign(ref: str):
+    """Look a sign up by id (c55-50) or official code (C55)."""
+    ref = ref.lower()
+    return next((s for s in signs() if s["id"] == ref), None) or next((s for s in signs() if s["code"].lower() == ref), None)
+
+
+def sign_file(ref: str):
+    s = _sign(ref)
     return f"/static/signs/{s['file']}" if s else None
 
 
-def sign_name(code: str):
-    s = next((s for s in signs() if s["code"].lower() == code.lower()), None)
-    return s["name"] if s else code
+def sign_name(ref: str):
+    s = _sign(ref)
+    return s["name"] + (f" ({s['variant']})" if s and s.get("variant") and s["code"].startswith("C5") else "") if s else ref
+
+
+def sign_code(ref: str):
+    s = _sign(ref)
+    return s["code"] if s else ref
 
 
 def faq_jsonld(items):
@@ -196,7 +207,7 @@ def software_jsonld():
     }, ensure_ascii=False)
 
 
-templates.env.globals.update(sign_file=sign_file, sign_name=sign_name, faq_jsonld=faq_jsonld, software_jsonld=software_jsonld)
+templates.env.globals.update(sign_file=sign_file, sign_name=sign_name, sign_code=sign_code, faq_jsonld=faq_jsonld, software_jsonld=software_jsonld)
 
 
 @app.middleware("http")
