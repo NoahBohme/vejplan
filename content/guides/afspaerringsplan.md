@@ -119,4 +119,4 @@ Har du et arbejde, der står over natten eller weekenden, så tegn gerne både d
 
 I {{ brand }} tegner du arbejdsområdet som en flade på kortet og sætter kegler, cylindre, spærrebomme og lygter langs kanten. Målværktøjet viser den fri bredde og længden på begrænsningslinjen, og tavlerne før arbejdsstedet trækkes ind fra den officielle tavleoversigt. Resultatet er én samlet plan, der kan bruges, uanset om kommunen kalder den afspærringsplan, skilteplan eller afmærkningsplan.
 
-[Prøv {{ brand }} gratis i 14 dage](/app) eller [se priser](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

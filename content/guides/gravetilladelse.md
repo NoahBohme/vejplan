@@ -125,4 +125,4 @@ Ved uopsættelige reparationer på ledninger, fx et vandledningsbrud, må du gå
 
 Den del af ansøgningen, der oftest giver rettelser, er afmærkningsplanen. I {{ brand }} søger du adressen frem, starter fra en [standardplan](/guides/skilteplan-skabelon) for fx fortovsarbejde eller indsnævring, tilpasser tavler og afspærring og eksporterer en PDF med tegningshoved, klar til at vedhæfte.
 
-[Prøv {{ brand }} gratis i 14 dage](/app) eller [se priser](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

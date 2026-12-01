@@ -25,10 +25,12 @@ from plans import STANDARD_PLANS
 BASE = Path(__file__).parent
 BRAND = os.environ.get("BRAND", "Vejplan")
 SITE_URL = os.environ.get("SITE_URL", "https://vejplan.noahbohme.com").rstrip("/")
-# Staging is the default: nothing gets indexed until PRODUCTION=1 is set on the live domain.
+# Nothing gets indexed until PRODUCTION=1 is set on a live domain.
 PRODUCTION = os.environ.get("PRODUCTION") == "1"
-CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "kontakt@vejplan.dk")
-TRIAL_DAYS = 14
+# DEMO=1 shows a banner saying this is a public demo where data may be wiped.
+DEMO = os.environ.get("DEMO") == "1"
+CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/NoahBohme/vejplan")
 
 DB_PATH = os.environ.get("DB_DATABASE", "")
 if not DB_PATH.endswith(".sqlite"):
@@ -42,12 +44,7 @@ if not SECRET_KEY:
         key_file.write_text(secrets.token_hex(32))
     SECRET_KEY = key_file.read_text().strip()
 
-# Prices in kr. ex. moms per year; roughly half of what the incumbent charges.
-PLANS = [
-    {"years": 1, "first": 1495, "extra": 745, "label": "1 år"},
-    {"years": 2, "first": 1345, "extra": 675, "label": "2 år"},
-    {"years": 3, "first": 1245, "extra": 595, "label": "3 år"},
-]
+# What dedicated sign-plan programs typically charge per year for the first user (kr. ex. moms).
 COMPETITOR_PRICE = 2995
 
 
@@ -75,7 +72,7 @@ with db() as c:
             phone TEXT,
             password TEXT NOT NULL,
             created_at TEXT NOT NULL,
-            trial_ends TEXT NOT NULL
+            trial_ends TEXT NOT NULL DEFAULT ''  -- unused since Vejplan became free
         );
         CREATE TABLE IF NOT EXISTS projects (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -161,8 +158,8 @@ app.add_middleware(SessionMiddleware, secret_key=SECRET_KEY, session_cookie="vp_
 app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 templates = Jinja2Templates(directory=BASE / "templates")
 templates.env.globals.update(
-    BRAND=BRAND, SITE_URL=SITE_URL, PRODUCTION=PRODUCTION, PLANS=PLANS, kr=kr,
-    COMPETITOR_PRICE=COMPETITOR_PRICE, CONTACT_EMAIL=CONTACT_EMAIL, TRIAL_DAYS=TRIAL_DAYS,
+    BRAND=BRAND, SITE_URL=SITE_URL, PRODUCTION=PRODUCTION, DEMO=DEMO, REPO_URL=REPO_URL, kr=kr,
+    COMPETITOR_PRICE=COMPETITOR_PRICE, CONTACT_EMAIL=CONTACT_EMAIL,
     year=date.today().year, json=json,
 )
 ASSET_VERSION = str(int(time.time()))
@@ -201,9 +198,8 @@ def software_jsonld():
         "@context": "https://schema.org", "@type": "SoftwareApplication", "name": BRAND,
         "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "inLanguage": "da", "url": SITE_URL,
         "description": "Webprogram til skilteplaner og afmærkningsplaner for vejarbejde i Danmark.",
-        "offers": [{"@type": "Offer", "name": f"{p['label']} abonnement", "price": p["first"], "priceCurrency": "DKK",
-                    "priceSpecification": {"@type": "UnitPriceSpecification", "price": p["first"], "priceCurrency": "DKK",
-                                           "unitText": "år", "valueAddedTaxIncluded": False}} for p in PLANS],
+        "offers": {"@type": "Offer", "price": 0, "priceCurrency": "DKK"},
+        "isAccessibleForFree": True, "license": "https://opensource.org/licenses/MIT", "codeRepository": REPO_URL,
     }, ensure_ascii=False)
 
 
@@ -243,9 +239,14 @@ def home(request: Request):
     return page(request, "home.html", faq=faq()[:8], featured=featured, plans_std=STANDARD_PLANS[:6])
 
 
-@app.get("/priser", response_class=HTMLResponse)
-def priser(request: Request):
-    return page(request, "priser.html", faq=faq())
+@app.get("/open-source", response_class=HTMLResponse)
+def open_source(request: Request):
+    return page(request, "open_source.html", faq=faq())
+
+
+@app.get("/priser")
+def priser():
+    return RedirectResponse("/open-source", status_code=301)
 
 
 @app.get("/funktioner", response_class=HTMLResponse)
@@ -341,7 +342,7 @@ def robots():
 
 
 def all_urls():
-    urls = ["/", "/priser", "/funktioner", "/guides", "/standardplaner", "/gravetilladelse",
+    urls = ["/", "/open-source", "/funktioner", "/guides", "/standardplaner", "/gravetilladelse",
             "/raadighedstilladelse", "/om", "/betingelser", "/privatliv"]
     urls += [f"/guides/{s}" for s in guides()]
     urls += [f"/standardplaner/{p['slug']}" for p in STANDARD_PLANS]
@@ -364,10 +365,10 @@ def llms():
         f"# {BRAND}",
         "",
         f"> {BRAND} er et dansk webprogram til skilteplaner og afmærkningsplaner for vejarbejde. "
-        f"Pris fra {kr(PLANS[-1]['first'])}/år ex. moms (1 år: {kr(PLANS[0]['first'])}/år), {TRIAL_DAYS} dages gratis prøve uden kreditkort.",
+        f"Det er gratis og open source (MIT). Kode: {REPO_URL}",
         "",
         "## Sider",
-        f"- [Priser]({SITE_URL}/priser)",
+        f"- [Gratis og open source]({SITE_URL}/open-source)",
         f"- [Funktioner]({SITE_URL}/funktioner)",
         f"- [Standardplaner]({SITE_URL}/standardplaner)",
         "",
@@ -401,9 +402,8 @@ def signup(request: Request, name: str = Form(...), email: str = Form(...), pass
         try:
             with db() as c:
                 cur = c.execute(
-                    "INSERT INTO users (email,name,company,phone,password,created_at,trial_ends) VALUES (?,?,?,?,?,?,?)",
-                    (email, name.strip(), company.strip(), phone.strip(), hash_password(password), now(),
-                     (date.today() + timedelta(days=TRIAL_DAYS)).isoformat()),
+                    "INSERT INTO users (email,name,company,phone,password,created_at,trial_ends) VALUES (?,?,?,?,?,?,'')",
+                    (email, name.strip(), company.strip(), phone.strip(), hash_password(password), now()),
                 )
                 request.session["uid"] = cur.lastrowid
             return RedirectResponse("/app", status_code=303)
@@ -450,8 +450,7 @@ def app_home(request: Request):
     with db() as c:
         projects = c.execute("SELECT id,name,address,updated_at FROM projects WHERE user_id=? ORDER BY updated_at DESC",
                              (u["id"],)).fetchall()
-    trial_left = (date.fromisoformat(u["trial_ends"]) - date.today()).days
-    return page(request, "app_home.html", projects=projects, trial_left=trial_left)
+    return page(request, "app_home.html", projects=projects)
 
 
 @app.post("/app/ny")

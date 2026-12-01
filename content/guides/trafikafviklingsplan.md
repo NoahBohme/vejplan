@@ -132,4 +132,4 @@ Trafikken påvirkes ikke kun af, hvordan du afspærrer, men også af hvornår:
 
 Når løsningen er valgt, skal den på en plan. I {{ brand }} finder du adressen, tegner arbejdsområdet, måler den fri bredde og sætter de officielle tavler op, fx B 18/B 19 og A 19, eller en omkørsel med midlertidig vejvisning. Du kan starte fra en standardplan og eksportere planen som PDF med tegningshoved. Se også [eksempler på skilteplaner](/guides/skilteplan-eksempler).
 
-[Prøv {{ brand }} gratis i 14 dage](/app), eller [se priserne](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

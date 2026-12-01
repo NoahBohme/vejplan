@@ -141,4 +141,4 @@ Trafikværn bruges, hvor arbejdsområdet skal beskyttes mod påkørsel, typisk v
 
 I {{ brand }} tegner du kegler, spærrebomme og afspærringslinjer direkte på kortet og måler længder og bredder, så sagsbehandleren kan se afstande og fri bredde på planen. Planen eksporteres som PDF eller PNG med tegningshoved.
 
-[Prøv {{ brand }} gratis i 14 dage](/app), eller [se priserne](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

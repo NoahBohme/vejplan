@@ -123,4 +123,4 @@ Vejdirektoratet kan give en kommunal vejmyndighed dispensation fra bestemmelsern
 4. Søg [gravetilladelse](/guides/gravetilladelse) eller [rådighedstilladelse](/guides/raadighedstilladelse) med planen vedhæftet.
 5. Afmærk efter planen, kontrollér dagligt, og ryd op, når I er færdige.
 
-{{ brand }} hjælper med trin 2 og 3: du tegner planen i browseren med de officielle færdselstavler, starter fra standardplaner og eksporterer en PDF med tegningshoved. Reglerne og vejmyndighedens godkendelse er stadig afgørende, men værktøjet gør det lettere at lave en plan, der er tydelig og korrekt opbygget. [Prøv {{ brand }} gratis i 14 dage](/app), eller [se priserne](/priser).
+{{ brand }} hjælper med trin 2 og 3: du tegner planen i browseren med de officielle færdselstavler, starter fra standardplaner og eksporterer en PDF med tegningshoved. Reglerne og vejmyndighedens godkendelse er stadig afgørende, men værktøjet gør det lettere at lave en plan, der er tydelig og korrekt opbygget. [Åbn {{ brand }} gratis](/proev). Det er open source og kræver ingen konto.

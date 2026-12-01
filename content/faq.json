@@ -29,15 +29,15 @@
   },
   {
     "q": "Hvad koster {{ brand }}?",
-    "a": "Fra 1.495 kr. om året ekskl. moms for den første bruger. Vælger du en treårig aftale, er prisen 1.245 kr. om året. Ekstra brugere koster fra 595 kr. om året. Se alle detaljer på prissiden."
+    "a": "{{ brand }} er gratis. Der er ingen abonnement, ingen brugerbetaling og ingen skjulte tilkøb. Programmet er open source under MIT-licensen, så du kan også køre det på jeres egen server."
   },
   {
-    "q": "Kan jeg prøve {{ brand }} gratis?",
-    "a": "Ja. Du kan bruge {{ brand }} gratis i 14 dage, og der kræves ikke kreditkort for at komme i gang."
+    "q": "Skal jeg oprette en konto?",
+    "a": "Nej. Du kan tegne og hente planer som PDF uden konto. Opretter du en gratis konto, kan du gemme planerne og åbne dem igen senere."
   },
   {
-    "q": "Kan flere i firmaet bruge samme konto?",
-    "a": "Ja. Abonnementet starter med én bruger, og du kan tilføje kolleger fra 595 kr. om året pr. ekstra bruger."
+    "q": "Kan hele firmaet bruge {{ brand }}?",
+    "a": "Ja. Alle kan oprette en gratis konto, og der er ingen grænse for antallet af brugere eller planer. Vil I have planerne på jeres egen server, kan I installere {{ brand }} selv ud fra koden på GitHub."
   },
   {
     "q": "Skal jeg have et kursus for at lave en skilteplan?",

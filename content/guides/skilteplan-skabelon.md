@@ -117,4 +117,4 @@ I {{ brand }} findes standardplaner for de mest almindelige situationer. Du søg
 
 En skabelon gør ikke planen korrekt af sig selv. Den skal stadig følge vejreglerne og godkendes af vejmyndigheden. Men den fjerner en stor del af det gentagne arbejde.
 
-[Prøv {{ brand }} gratis i 14 dage](/app) uden kreditkort, eller [se priserne](/priser). Læs også, hvad du skal kigge efter, når du vælger [skilteplan-program](/guides/skilteplan-program).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

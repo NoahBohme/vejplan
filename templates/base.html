@@ -20,25 +20,25 @@
 {% block head %}{% endblock %}
 <script type="application/ld+json">{{ json.dumps({
   "@context": "https://schema.org", "@type": "Organization", "name": BRAND, "url": SITE_URL,
-  "logo": SITE_URL ~ "/static/img/icon.svg", "email": CONTACT_EMAIL, "areaServed": "DK"
+  "logo": SITE_URL ~ "/static/img/icon.svg", "sameAs": [REPO_URL], "areaServed": "DK"
 }, ensure_ascii=False)|safe }}</script>
 {% block jsonld %}{% endblock %}
 </head>
 <body>
-{% if not PRODUCTION %}<div class="staging">Staging. Siden er ikke offentlig og indekseres ikke.</div>{% endif %}
+{% if DEMO %}<div class="staging">Demo af {{ BRAND }}, som er gratis og open source. Planer gemt her kan blive slettet. <a href="{{ REPO_URL }}" style="color:#fff">Hent koden på GitHub</a></div>{% elif not PRODUCTION %}<div class="staging">Testversion. Siden indekseres ikke.</div>{% endif %}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/">{% include "_logo.svg" %}<span>{{ BRAND }}</span></a>
     <button class="btn ghost sm nav-toggle" aria-expanded="false" aria-controls="nav" onclick="const n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
     <nav class="nav" id="nav" aria-label="Hovedmenu">
-      {% for href, label in [("/funktioner","Funktioner"),("/standardplaner","Standardplaner"),("/guides","Guides"),("/gravetilladelse","Gravetilladelse"),("/priser","Priser")] %}
+      {% for href, label in [("/funktioner","Funktioner"),("/standardplaner","Standardplaner"),("/guides","Guides"),("/gravetilladelse","Gravetilladelse"),("/open-source","Open source")] %}
       <a href="{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}>{{ label }}</a>
       {% endfor %}
       {% if user %}
       <a class="btn sm" href="/app">Mine planer</a>
       {% else %}
       <a href="/log-ind">Log ind</a>
-      <a class="btn sm red" href="/opret">Prøv gratis</a>
+      <a class="btn sm red" href="/proev">Åbn programmet</a>
       {% endif %}
     </nav>
   </div>
@@ -50,16 +50,17 @@
   <div class="wrap cols">
     <div>
       <a class="logo" href="/" style="color:#fff">{% include "_logo.svg" %}<span>{{ BRAND }}</span></a>
-      <p style="margin-top:1rem;max-width:34ch">Skilteplaner og afmærkningsplaner til vejarbejde, lavet i browseren. Fra {{ kr(PLANS[-1].first) }} om året ex. moms.</p>
-      <p><a href="mailto:{{ CONTACT_EMAIL }}">{{ CONTACT_EMAIL }}</a></p>
+      <p style="margin-top:1rem;max-width:34ch">Skilteplaner og afmærkningsplaner til vejarbejde, lavet i browseren. Gratis og open source under MIT-licensen.</p>
+      <p><a href="{{ REPO_URL }}">Koden på GitHub</a></p>
     </div>
     <div>
       <h2>Produkt</h2>
       <ul>
         <li><a href="/funktioner">Funktioner</a></li>
         <li><a href="/standardplaner">Standardplaner</a></li>
-        <li><a href="/priser">Priser</a></li>
-        <li><a href="/proev">Prøv uden konto</a></li>
+        <li><a href="/open-source">Gratis og open source</a></li>
+        <li><a href="/proev">Åbn uden konto</a></li>
+        <li><a href="{{ REPO_URL }}">GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -82,7 +83,7 @@
       </ul>
     </div>
   </div>
-  <div class="wrap" style="margin-top:2.5rem;color:#8C9499">© {{ year }} {{ BRAND }}. Alle priser er ex. moms.</div>
+  <div class="wrap" style="margin-top:2.5rem;color:#8C9499">{{ BRAND }} er open source under MIT-licensen. Tavlerne er officielle danske færdselstavler i public domain.</div>
 </footer>
 </body>
 </html>

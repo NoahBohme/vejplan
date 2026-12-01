@@ -24,6 +24,7 @@
 
   // ------------------------------------------------------------ map
   const map = L.map("map", { zoomControl: true, doubleClickZoom: false, maxZoom: 21, zoomSnap: 0.25, preferCanvas: false });
+  window.vpMap = map; // handy for debugging and scripted screenshots
   const bases = {
     osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 21, maxNativeZoom: 19, crossOrigin: true,

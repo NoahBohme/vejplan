@@ -30,8 +30,8 @@
         {% if g.toc %}<h2>Indhold</h2><ol>{% for t in g.toc %}<li><a href="#{{ t.id }}">{{ t.name }}</a></li>{% endfor %}</ol>{% endif %}
         <div class="cta-box">
           <p style="color:#fff;font-weight:700;margin-bottom:.4rem">Tegn planen i {{ BRAND }}</p>
-          <p>Officielle tavler, standardplaner og PDF til kommunen. Fra {{ kr(PLANS[-1].first) }}/år.</p>
-          <a class="btn red sm" href="/opret">Prøv gratis</a>
+          <p>Officielle tavler, standardplaner og PDF til kommunen. Gratis og open source.</p>
+          <a class="btn red sm" href="/proev">Åbn programmet</a>
         </div>
         {% if related %}<h2 style="margin-top:2rem">Læs også</h2><ol style="list-style:none;padding:0">{% for r in related %}<li><a href="/guides/{{ r.slug }}">{{ r.h1 }}</a></li>{% endfor %}</ol>{% endif %}
       </aside>

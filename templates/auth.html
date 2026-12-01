@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% block title %}{{ "Opret gratis konto" if mode == "signup" else "Log ind" }} | {{ BRAND }}{% endblock %}
-{% block description %}{{ "Prøv " ~ BRAND ~ " gratis i " ~ TRIAL_DAYS ~ " dage." if mode == "signup" else "Log ind på " ~ BRAND ~ "." }}{% endblock %}
+{% block description %}{{ "Opret en gratis konto på " ~ BRAND ~ "." if mode == "signup" else "Log ind på " ~ BRAND ~ "." }}{% endblock %}
 {% block head %}<meta name="robots" content="noindex">{% endblock %}
 {% block main %}
 <div class="wrap">
   <form class="form-card" method="post">
     {% if mode == "signup" %}
-      <h1 style="font-size:var(--step-2)">Prøv {{ BRAND }} gratis</h1>
-      <p style="color:var(--ink-2)">{{ TRIAL_DAYS }} dage med alle funktioner. Ingen kreditkort, og prøven stopper af sig selv.</p>
+      <h1 style="font-size:var(--step-2)">Opret gratis konto</h1>
+      <p style="color:var(--ink-2)">Med en konto kan du gemme dine planer og åbne dem igen. {{ BRAND }} er gratis, og der er intet abonnement.</p>{% if DEMO %}<p style="color:var(--ink-2);font-size:var(--step--1)">Dette er en demo. Planer kan blive slettet uden varsel.</p>{% endif %}
     {% else %}
       <h1 style="font-size:var(--step-2)">Log ind</h1>
     {% endif %}

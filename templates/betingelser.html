@@ -4,9 +4,8 @@
 {% block main %}
 <section><div class="wrap narrow prose">
   <h1>Betingelser</h1>
-  <p><b>Udkast til staging.</b> Endelige betingelser skrives før lancering.</p>
-  <h2>Prøveperiode</h2><p>De første {{ TRIAL_DAYS }} dage er gratis og uden binding. Der kræves ikke betalingskort.</p>
-  <h2>Abonnement</h2><p>Abonnementet løber i 1, 2 eller 3 år og faktureres forud for hele perioden. Priserne er ex. moms.</p>
+  <h2>Pris</h2><p>{{ BRAND }} er gratis. Koden er open source under MIT-licensen og leveres, som den er, uden garanti.</p>
+  {% if DEMO %}<h2>Demo</h2><p>Denne installation er en demo. Konti og planer kan blive slettet uden varsel, så gem dine PDF-filer lokalt.</p>{% endif %}
   <h2>Ansvar for planerne</h2><p>{{ BRAND }} er et tegneværktøj. Brugeren er ansvarlig for, at planen følger vejreglerne og vejmyndighedens krav, og at afmærkningen stilles op som godkendt.</p>
 </div></section>
 {% endblock %}

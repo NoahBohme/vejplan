@@ -129,4 +129,4 @@ Uanset eksemplet skal planen også have:
 - periode, arbejdstider og kontaktperson,
 - en beskrivelse af, hvordan afmærkningen reduceres uden for arbejdstid.
 
-I {{ brand }} findes standardplaner for de mest almindelige situationer, så du kan starte fra et eksempel som ovenfor, søge din adresse frem og tilpasse tavler, afspærring og mål til stedet. Planen eksporteres som PDF eller PNG med tegningshoved. Se også [skabeloner til skilteplaner](/guides/skilteplan-skabelon), eller [prøv {{ brand }} gratis i 14 dage](/app).
+I {{ brand }} findes standardplaner for de mest almindelige situationer, så du kan starte fra et eksempel som ovenfor, søge din adresse frem og tilpasse tavler, afspærring og mål til stedet. Planen eksporteres som PDF eller PNG med tegningshoved. Se også [skabeloner til skilteplaner](/guides/skilteplan-skabelon), eller [åbn {{ brand }} gratis](/proev).

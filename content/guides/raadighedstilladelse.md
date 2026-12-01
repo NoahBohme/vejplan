@@ -107,4 +107,4 @@ Tilladelsen gælder for den periode og det areal, der står i den. Trækker arbe
 
 Med {{ brand }} søger du adressen frem, placerer containeren eller stilladset på kortet, trækker de officielle tavler ind og tegner afspærring og mål. Planen eksporteres som PDF med tegningshoved, klar til at vedhæfte ansøgningen om råden over vejareal. Det er vejmyndigheden, der godkender planen, men en tydelig tegning med korrekte tavler gør sagsbehandlingen lettere.
 
-[Prøv {{ brand }} gratis i 14 dage](/app), eller [se priserne](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

@@ -8,7 +8,7 @@
       <div>
         <h1 style="font-size:var(--step-3);margin-bottom:.2rem">Mine skilteplaner</h1>
         <p style="color:var(--ink-2);margin:0">{{ user.name }}{% if user.company %}, {{ user.company }}{% endif %}.
-        {% if trial_left >= 0 %}<span class="badge">Prøveperiode: {{ trial_left }} dage tilbage</span>{% else %}<span class="badge">Prøveperioden er slut</span>{% endif %}
+        {% if DEMO %}<span class="badge">Demo: planer kan blive slettet</span>{% endif %}
         <a href="/log-ud" style="margin-left:.6rem">Log ud</a></p>
       </div>
       <form method="post" action="/app/ny" style="display:flex;gap:.5rem">

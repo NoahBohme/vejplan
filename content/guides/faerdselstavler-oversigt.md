@@ -151,4 +151,4 @@ Ved vejarbejde skal tavlerne være retroreflekterende, og underkanten af den ned
 
 En plan med forkerte tavlenumre eller hjemmelavede symboler giver ofte spørgsmål fra vejmyndigheden. I {{ brand }} vælger du blandt de officielle danske færdselstavler og trækker dem direkte ind på kortet ved arbejdsstedet, så tavlenumrene på planen svarer til bekendtgørelsen.
 
-[Prøv {{ brand }} gratis i 14 dage](/app), eller [se priserne](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

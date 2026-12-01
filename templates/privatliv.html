@@ -4,9 +4,8 @@
 {% block main %}
 <section><div class="wrap narrow prose">
   <h1>Privatlivspolitik</h1>
-  <p><b>Udkast til staging.</b></p>
   <p>Vi gemmer navn, firma, e-mail, telefonnummer og dine planer for at kunne levere tjenesten. Data gemmes på servere i EU og deles ikke med andre. Adressesøgning sendes til en geokodningstjeneste baseret på OpenStreetMap. Kortfliser hentes fra OpenStreetMap og Esri.</p>
   <p>Vi bruger kun en nødvendig cookie til at holde dig logget ind.</p>
-  <p>Skriv til <a href="mailto:{{ CONTACT_EMAIL }}">{{ CONTACT_EMAIL }}</a> for indsigt eller sletning.</p>
+  {% if CONTACT_EMAIL %}<p>Skriv til <a href="mailto:{{ CONTACT_EMAIL }}">{{ CONTACT_EMAIL }}</a> for indsigt eller sletning.</p>{% endif %}
 </div></section>
 {% endblock %}

@@ -5,12 +5,12 @@ h1: "Skilteplan program – sådan vælger du værktøj til afmærkningsplaner"
 slug: skilteplan-program
 keywords: [skilteplan program, program til skilteplan, afmærkningsplan program, skilteplan software, gratis skilteplan program, tegne skilteplan]
 updated: 2026-11-26
-summary: "Skilteplaner kan laves i Word, PowerPoint eller Paint, i et CAD-program eller i et webværktøj lavet til afmærkningsplaner. Kontorprogrammer er gratis, men langsomme og giver ofte uklare planer; CAD er præcist, men dyrt og kræver uddannelse. Et dedikeret webværktøj med kort, officielle færdselstavler og skabeloner er typisk hurtigst for formænd og projektledere. {{ brand }} koster fra 1.495 kr. om året ekskl. moms for den første bruger."
+summary: "Skilteplaner kan laves i Word, PowerPoint eller Paint, i et CAD-program eller i et webværktøj lavet til afmærkningsplaner. Kontorprogrammer er gratis, men langsomme og giver ofte uklare planer; CAD er præcist, men dyrt og kræver uddannelse. Et dedikeret webværktøj med kort, officielle færdselstavler og skabeloner er typisk hurtigst for formænd og projektledere. {{ brand }} er et gratis open source-alternativ."
 faq:
   - q: "Findes der et gratis program til skilteplaner?"
     a: "Du kan lave en skilteplan gratis i fx PowerPoint, Paint eller et gratis tegneprogram med et skærmbillede af et kort som baggrund. Det kræver dog, at du selv finder korrekte tavlebilleder og holder styr på mål og afstande, og resultatet bliver ofte mindre tydeligt. Tjek også kortets brugsvilkår, før du bruger det som baggrund."
   - q: "Hvad koster et program til skilteplaner?"
-    a: "Dedikerede webværktøjer til skilteplaner koster typisk omkring 3.000 kr. om året pr. bruger. {{ brand }} koster 1.495 kr. om året ekskl. moms for den første bruger, 1.245 kr. om året ved en treårig aftale, og ekstra brugere fra 595 kr. om året."
+    a: "Dedikerede webværktøjer til skilteplaner koster typisk omkring 3.000 kr. om året pr. bruger. {{ brand }} er gratis og open source: der er ingen licens, ingen brugerbetaling og ingen binding."
   - q: "Godkender kommunen kun planer fra bestemte programmer?"
     a: "Nej. Vejmyndigheden vurderer planens indhold, ikke hvilket program den er lavet i. Planen skal følge reglerne for afmærkning af vejarbejder og være tydelig. Nogle vejmyndigheder har dog krav til filformat, fx PDF."
   - q: "Skal jeg bruge CAD til skilteplaner?"
@@ -64,7 +64,7 @@ Et webværktøj lavet til opgaven kombinerer et kort med et bibliotek af færdse
 
 | | Word / PowerPoint / Paint | CAD | Webværktøj til skilteplaner |
 |---|---|---|---|
-| Pris | Typisk allerede betalt | Dyr licens pr. bruger | Typisk ca. 3.000 kr./år pr. bruger. {{ brand }}: 1.495 kr./år |
+| Pris | Typisk allerede betalt | Dyr licens pr. bruger | Typisk ca. 3.000 kr./år pr. bruger. {{ brand }}: gratis |
 | Læringstid | Lav | Høj | Lav |
 | Tid pr. plan | Lang | Mellem til lang | Kort |
 | Kortgrundlag | Skærmbillede | Skal importeres | Indbygget adressesøgning og kort |
@@ -100,7 +100,7 @@ Laver du derimod en enkelt skilteplan om året til en container i en villavej, k
 - **Er der skabeloner** til de almindelige situationer: fortov, cykelsti, indsnævring, lukning med omkørsel?
 - **Hvordan ser eksporten ud?** PDF i A4 eller A3 med tegningshoved?
 - **Hvad koster ekstra brugere**, og kan kolleger se og genbruge hinandens planer?
-- **Kan jeg prøve det gratis**, uden at give kreditkortoplysninger?
+- **Kan jeg prøve det gratis**, uden at give kreditkortoplysninger? Og hvad sker der med mine planer, hvis firmaet bag lukker? Med open source kan du altid køre programmet selv.
 - **Hvor bliver data opbevaret**, og kan jeg få mine planer ud igen?
 
 ## Det gør programmet ikke for dig
@@ -111,11 +111,11 @@ Intet program godkender en skilteplan. Det er stadig dit ansvar, at afmærkninge
 
 {{ brand }} er et webværktøj til skilteplaner og afmærkningsplaner. Du søger adressen frem, trækker officielle danske færdselstavler ind på kortet, tegner afspærring, kegler, tekst og mål og kan starte fra en standardplan. Planen eksporteres som PDF eller PNG med tegningshoved.
 
-| Abonnement | Pris ekskl. moms |
+| | {{ brand }} |
 |---|---|
-| Første bruger | 1.495 kr./år |
-| Første bruger, treårig aftale | 1.245 kr./år |
-| Ekstra brugere | Fra 595 kr./år |
-| Prøveperiode | 14 dage gratis, uden kreditkort |
+| Pris | Gratis, også for flere brugere |
+| Licens | Open source (MIT) |
+| Konto | Ikke nødvendig for at tegne og eksportere |
+| Drift | Brug demoen, eller kør det på jeres egen server |
 
-[Prøv {{ brand }} gratis](/app), eller [se alle priser](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

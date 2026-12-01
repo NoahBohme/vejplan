@@ -143,4 +143,4 @@ At undlade at få planen godkendt eller at afmærke i strid med godkendelsen kan
 
 Det er stadig vejreglerne, der bestemmer, hvad der er korrekt afmærkning, og vejmyndigheden, der godkender planen. Men med de rigtige tavler i korrekt udformning og en tydelig tegning er der færre ting, sagsbehandleren skal spørge ind til.
 
-[Prøv {{ brand }} gratis i 14 dage](/app) uden kreditkort, eller [se priserne](/priser). Prisen starter ved 1.495 kr. om året ekskl. moms for den første bruger.
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

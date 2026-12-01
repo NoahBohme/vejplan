@@ -109,4 +109,4 @@ Og planen skal godkendes af vejmyndigheden: kommunen på kommuneveje og private 
 
 I {{ brand }} laver du én plan, der dækker både tavler, afspærring og omkørsel. Du søger adressen frem, trækker officielle tavler ind på kortet, tegner afspærring og mål og skriver selv titlen i tegningshovedet, så den matcher det, kommunen beder om. Planen eksporteres som PDF eller PNG.
 
-[Prøv {{ brand }} gratis i 14 dage](/app) uden kreditkort, eller [se priserne](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

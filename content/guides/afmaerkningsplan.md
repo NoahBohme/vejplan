@@ -110,4 +110,4 @@ I {{ brand }} tegner du afmærkningsplanen direkte på et kort over adressen. Du
 
 {{ brand }} godkender ikke planer, og planen skal stadig følge vejreglerne. Værktøjet sørger for, at det, sagsbehandleren ser, er tydeligt og bruger de rigtige tavler.
 
-[Start en gratis prøveperiode på 14 dage](/app) eller [se priser](/priser).
+[Åbn {{ brand }} gratis](/proev) – ingen konto, intet abonnement. {{ brand }} er open source, så du kan også [hente koden på GitHub](https://github.com/NoahBohme/vejplan) og køre det selv.

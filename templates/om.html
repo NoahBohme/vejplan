@@ -1,12 +1,12 @@
 {% extends "base.html" %}
 {% block title %}Om {{ BRAND }}{% endblock %}
-{% block description %}{{ BRAND }} er et dansk webprogram til skilteplaner og afmærkningsplaner for vejarbejde, til halv pris af de etablerede alternativer.{% endblock %}
+{% block description %}{{ BRAND }} er et gratis open source-program til skilteplaner og afmærkningsplaner for vejarbejde.{% endblock %}
 {% block main %}
 <section><div class="wrap narrow prose">
   <h1>Om {{ BRAND }}</h1>
   <p class="lede">Vi laver et enkelt program til skilteplaner, fordi det ikke burde koste tusindvis af kroner om året at tegne, hvor keglerne skal stå.</p>
-  <p>Entreprenører, el-installatører, kloakmestre og forsyningsselskaber laver hver uge skilteplaner til gravetilladelser og rådighedstilladelser. Mange tegner stadig i Paint eller PowerPoint, mens de dedikerede programmer koster omkring {{ kr(COMPETITOR_PRICE) }} om året pr. bruger. {{ BRAND }} giver de samme muligheder til en pris, som også giver mening for den lille virksomhed.</p>
-  <p>Programmet kører i browseren på pc, Mac og tablet, og planerne gemmes sikkert på servere i EU.</p>
-  <p>Skriv til os på <a href="mailto:{{ CONTACT_EMAIL }}">{{ CONTACT_EMAIL }}</a>.</p>
+  <p>Entreprenører, el-installatører, kloakmestre og forsyningsselskaber laver hver uge skilteplaner til gravetilladelser og rådighedstilladelser. Mange tegner stadig i Paint eller PowerPoint, mens de dedikerede programmer koster omkring {{ kr(COMPETITOR_PRICE) }} om året pr. bruger. {{ BRAND }} er gratis, og koden ligger åbent på GitHub under MIT-licensen.</p>
+  <p>Programmet kører i browseren på pc, Mac og tablet. Vil I have planerne på egen server, kan I installere {{ BRAND }} selv.</p>
+  <p>Fejl, idéer og rettelser er velkomne som issues eller pull requests på <a href="{{ REPO_URL }}">GitHub</a>.</p>
 </div></section>
 {% endblock %}

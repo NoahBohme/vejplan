@@ -1,0 +1,14 @@
+services:
+  vejplan:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - vejplan-data:/data
+    environment:
+      BRAND: Vejplan
+      SITE_URL: http://localhost:8000
+      # SECRET_KEY: skift-mig   # optional; generated and stored in /data otherwise
+    restart: unless-stopped
+volumes:
+  vejplan-data:
